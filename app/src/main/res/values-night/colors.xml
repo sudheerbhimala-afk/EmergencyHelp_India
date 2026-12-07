@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- V3 Dark-Only Palette: Pure Black & Charcoal (ZERO Blue) -->
+    <color name="app_background">#FF000000</color>
+    <color name="neu_background">#FF000000</color>
+    <color name="neu_surface">#141416</color>
+    <color name="neu_surface_inset">#1A1A1E</color>
+    <color name="neu_shadow_light">#00000000</color>
+    <color name="neu_shadow_dark">#00000000</color>
+    <color name="neu_border_subtle">#26262A</color>
+
+    <!-- Surfaces & Card Outlines -->
+    <color name="card_surface">#141416</color>
+    <color name="card_surface_secondary">#1C1C20</color>
+    <color name="card_border">#26262A</color>
+
+    <!-- Ad Container Space -->
+    <color name="ad_container_bg">#0A0A0C</color>
+    <color name="ad_border">#1F1F23</color>
+    <color name="ad_text">#71717A</color>
+
+    <!-- V3 Warm Amber / Gold, Emerald Green & Crimson Accents -->
+    <color name="accent_saffron">#FBBF24</color>
+    <color name="accent_saffron_light">#2B1D05</color>
+    <color name="accent_saffron_dark">#F59E0B</color>
+
+    <color name="accent_green">#22C55E</color>
+    <color name="accent_green_light">#092615</color>
+    <color name="accent_green_dark">#16A34A</color>
+
+    <color name="accent_maroon">#EF4444</color>
+    <color name="accent_maroon_light">#2E0F12</color>
+
+    <color name="accent_plum">#C026D3</color>
+    <color name="accent_plum_light">#2A0E31</color>
+
+    <color name="accent_rose">#F43F5E</color>
+    <color name="accent_rose_light">#2E0D17</color>
+
+    <!-- Brand Primaries (Amber-Gold & Emerald - ZERO Blue) -->
+    <color name="primary">#FBBF24</color>
+    <color name="primary_variant">#F59E0B</color>
+    <color name="color_secondary">#22C55E</color>
+
+    <!-- Emergency SOS Colors -->
+    <color name="emergency_red">#EF4444</color>
+    <color name="emergency_red_dark">#DC2626</color>
+    <color name="emergency_red_deep">#3D0D0D</color>
+    <color name="emergency_red_soft">#2B0B0B</color>
+
+    <!-- Typography (Crisp White & Muted Gray) -->
+    <color name="text_primary">#F9FAFB</color>
+    <color name="text_secondary">#9CA3AF</color>
+    <color name="text_tertiary">#6B7280</color>
+    <color name="divider_color">#26262A</color>
+
+    <!-- Bottom Nav -->
+    <color name="nav_bar_bg">#0C0C0E</color>
+
+    <!-- Universal Accents -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="ripple_color">#26FBBF24</color>
+</resources>

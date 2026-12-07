@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginBottom="12dp"
+    android:background="@drawable/bg_neu_card_selector"
+    android:clickable="true"
+    android:focusable="true"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Top Row: Name, Subtitle & Badge -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvMetroName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                tools:text="Bengaluru (Urban &amp; Rural)" />
+
+            <TextView
+                android:id="@+id/tvMetroSub"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textColor="@color/accent_saffron"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                tools:text="Karnataka • STD: 080" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvMetroBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_neu_badge"
+            android:paddingStart="8dp"
+            android:paddingTop="3dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="3dp"
+            android:text="METRO"
+            android:textColor="@color/accent_green"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:background="@color/divider_color" />
+
+    <!-- 1. DEOC (District Emergency Operation Centre) -->
+    <LinearLayout
+        android:id="@+id/layoutDeoc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:src="@drawable/ic_disaster"
+            tools:ignore="ContentDescription" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="District Disaster Centre (DEOC)"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/tvDeoc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                tools:text="080-1077 / 080-22942444" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btnCallDeoc"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:background="@drawable/bg_neu_circle_btn_selector"
+            android:contentDescription="Call DEOC"
+            android:padding="7dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_phone" />
+    </LinearLayout>
+
+    <!-- 2. Police HQ / Highway Patrol -->
+    <LinearLayout
+        android:id="@+id/layoutPolice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:src="@drawable/ic_shield"
+            tools:ignore="ContentDescription" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvPoliceLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Police Control Room"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/tvPolice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/emergency_red"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                tools:text="112 / 080-22942222" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btnCallPolice"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:background="@drawable/bg_neu_circle_btn_selector"
+            android:contentDescription="Call Police"
+            android:padding="7dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_phone" />
+    </LinearLayout>
+
+    <!-- 3. Civic / Municipal / Helpline -->
+    <LinearLayout
+        android:id="@+id/layoutMunicipal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:src="@drawable/ic_hospital"
+            tools:ignore="ContentDescription" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvMunicipalLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Civic / Municipal Control"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/tvMunicipal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                tools:text="1533 / 080-22660000 (BBMP)" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btnCallMunicipal"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:background="@drawable/bg_neu_circle_btn_selector"
+            android:contentDescription="Call Municipal"
+            android:padding="7dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_phone" />
+    </LinearLayout>
+
+    <!-- 4. Utility / Expressway Helpline -->
+    <LinearLayout
+        android:id="@+id/layoutUtility"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:src="@drawable/ic_traffic"
+            tools:ignore="ContentDescription" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvUtilityLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Expressway Help / Utility"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/tvUtility"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/accent_green"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                tools:text="1033 (NH-44 Corridor)" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btnCallUtility"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:background="@drawable/bg_neu_circle_btn_selector"
+            android:contentDescription="Call Utility/Expy"
+            android:padding="7dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_phone" />
+    </LinearLayout>
+
+    <!-- Notes / Coverage info footer -->
+    <TextView
+        android:id="@+id/tvMetroNotes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:textColor="@color/text_tertiary"
+        android:textSize="11sp"
+        tools:text="District portal: bangaloreurban.nic.in" />
+
+</LinearLayout>

@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">Emergency Help - India</string>
+    <string name="app_tagline">National Lifeline &amp; Personal Safety Network</string>
+    <string name="app_version_label">Version 3.0 (v3)</string>
+    <string name="app_version_name">v3.0</string>
+
+    <!-- Quick SOS -->
+    <string name="sos_title">EMERGENCY SOS</string>
+    <string name="sos_sub">Tap for instant 112 call &amp; SMS beacon</string>
+    <string name="sos_calling_112">Calling 112…</string>
+    <string name="sos_beacon_active">SOS Beacon Active</string>
+    <string name="sos_alarm_toggle">Siren Alarm</string>
+    <string name="sos_strobe_toggle">SOS Strobe Light</string>
+
+    <!-- Search & Filters -->
+    <string name="search_hint">Search helpline, state, city or service…</string>
+    <string name="category_all">All Helplines</string>
+    <string name="category_police">Police &amp; Safety</string>
+    <string name="category_medical">Medical &amp; Ambulance</string>
+    <string name="category_women">Women &amp; Child</string>
+    <string name="category_cyber">Cyber Crime &amp; Fraud</string>
+    <string name="category_travel">Highway &amp; Rail</string>
+    <string name="category_disaster">Disaster &amp; Relief</string>
+
+    <!-- Master Directory Scope Switcher -->
+    <string name="scope_national">All-India (47)</string>
+    <string name="scope_states">States &amp; UTs (36)</string>
+    <string name="scope_metros">Metros &amp; Expy (23)</string>
+
+    <!-- Department Directory Labels -->
+    <string name="universal_formula_badge">UNIVERSAL DISTRICT FORMULA (ALL 780+ DISTRICTS)</string>
+    <string name="universal_formula_title">Universal District Dialing Standard</string>
+    <string name="universal_formula_desc">For ANY district in India: Dial &lt;STD Code&gt; + 1077 for 24x7 District Disaster Control (DEOC) or &lt;STD Code&gt; + 100 for District Police HQ.</string>
+    <string name="dept_police">Police</string>
+    <string name="dept_ambulance">Ambulance</string>
+    <string name="dept_fire">Fire</string>
+    <string name="dept_disaster">Disaster (SEOC)</string>
+    <string name="dept_highway">Highway Patrol</string>
+    <string name="dept_electricity">Electricity DISCOM</string>
+    <string name="dept_women_child">Women &amp; Child</string>
+    <string name="dept_forest_cm">Forest / CM Help</string>
+    <string name="dept_portal">Official Portal</string>
+    <string name="action_open">Portal</string>
+
+    <!-- Bottom Navigation / Tabs -->
+    <string name="tab_helplines">Helplines</string>
+    <string name="tab_first_aid">First Aid</string>
+    <string name="tab_contacts">ICE Contacts</string>
+    <string name="tab_nearby">Nearby Help</string>
+
+    <!-- Actions -->
+    <string name="action_call">Call</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_share">Share</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_add_contact">Add Emergency Contact</string>
+    <string name="action_send_sms">Send SOS SMS</string>
+
+    <!-- Theme selection -->
+    <string name="theme_title">Display &amp; Neumorphic Theme</string>
+    <string name="theme_light">Light Neumorphic</string>
+    <string name="theme_dark">Dark Neumorphic</string>
+    <string name="theme_system">System Default</string>
+
+    <!-- Location & Nearby -->
+    <string name="location_fetching">Locating GPS position…</string>
+    <string name="location_unknown">Location permission required</string>
+    <string name="nearby_hospitals">Find Nearby Hospitals</string>
+    <string name="nearby_police">Find Nearby Police Stations</string>
+    <string name="nearby_pharmacies">Find 24/7 Pharmacies</string>
+    <string name="nearby_fire_stations">Find Fire Stations</string>
+
+    <!-- Prompts & Messages -->
+    <string name="copied_to_clipboard">Copied %1$s to clipboard</string>
+    <string name="sos_sms_sent">Emergency SMS sent with your GPS location</string>
+    <string name="sos_countdown_msg">Triggering Emergency SOS in %1$d seconds…</string>
+    <string name="contact_added">Emergency contact saved</string>
+    <string name="contact_deleted">Contact removed</string>
+
+    <!-- About Dialog -->
+    <string name="about_title">Emergency Help - India</string>
+    <string name="about_version">Version 3.0 (v3)</string>
+    <string name="about_desc">A dedicated offline-ready emergency assistance suite tailored for citizens and travelers in India. Engineered with a high-contrast dark interface for clarity and calmness in high-stress situations.\n\nAll critical numbers (112, 100, 101, 108, 1091, 1098, 1930) are pre-loaded and accessible with no internet required.</string>
+</resources>
