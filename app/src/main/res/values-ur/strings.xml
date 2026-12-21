@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">ہنگامی امداد - بھارت</string>
+    <string name="app_tagline">قومی ہیلپ لائن اور ذاتی تحفظ</string>
+    <string name="app_version_label">ورژن 4.0 (v4)</string>
+    <string name="app_version_name">v4.0</string>
+
+    <string name="sos_title">ہنگامی SOS</string>
+    <string name="sos_sub">112 کال اور GPS پیغام کے لیے فوراً ٹیپ کریں</string>
+    <string name="sos_calling_112">112 پر کال کی جا رہی ہے…</string>
+    <string name="sos_beacon_active">SOS الرٹ فعال ہے</string>
+    <string name="sos_alarm_toggle">سائرن الارم</string>
+    <string name="sos_strobe_toggle">SOS فلیش لائٹ</string>
+
+    <string name="search_hint">ہیلپ لائن، ریاست، شہر یا سروس تلاش کریں…</string>
+    <string name="category_all">تمام خدمات</string>
+    <string name="category_police">پولیس اور تحفظ</string>
+    <string name="category_medical">طبی اور ایمبولینس</string>
+    <string name="category_women">خواتین اور بچے</string>
+    <string name="category_cyber">سائبر کرائم</string>
+    <string name="category_travel">ہائی وے اور ریل</string>
+    <string name="category_disaster">آفات سے بچاؤ</string>
+
+    <string name="scope_national">کل بھارت (47)</string>
+    <string name="scope_states">ریاستیں اور UT (36)</string>
+    <string name="scope_metros">میٹرو اور ایکسپریس وے (23)</string>
+
+    <string name="universal_formula_badge">عالمی ضلعی معیار (780+ اضلاع)</string>
+    <string name="universal_formula_title">ضلعی ڈائلنگ معیار</string>
+    <string name="universal_formula_desc">بھارت کے کسی بھی ضلع کے لیے: آفات کنٹرول کے لیے &lt;STD کوڈ&gt; + 1077 یا ضلعی پولیس کے لیے &lt;STD کوڈ&gt; + 100 ڈائل کریں۔</string>
+    <string name="dept_police">پولیس</string>
+    <string name="dept_ambulance">ایمبولینس</string>
+    <string name="dept_fire">فائر بریگیڈ</string>
+    <string name="dept_disaster">آفات (SEOC)</string>
+    <string name="dept_highway">ہائی وے پٹرول</string>
+    <string name="dept_electricity">بجلی کا محکمہ</string>
+    <string name="dept_women_child">خواتین و بچے</string>
+    <string name="dept_forest_cm">جنگلات / CM مدد</string>
+    <string name="dept_portal">سرکاری پورٹل</string>
+    <string name="action_open">پورٹل</string>
+
+    <string name="tab_helplines">ہیلپ لائن</string>
+    <string name="tab_first_aid">ابتدائی طبی امداد</string>
+    <string name="tab_contacts">ICE رابطے</string>
+    <string name="tab_nearby">قریبی مدد</string>
+
+    <string name="action_call">کال کریں</string>
+    <string name="action_copy">کاپی</string>
+    <string name="action_share">شیئر</string>
+    <string name="action_cancel">منسوخ</string>
+    <string name="action_save">محفوظ کریں</string>
+    <string name="action_delete">حذف کریں</string>
+    <string name="action_add_contact">ہنگامی رابطہ شامل کریں</string>
+    <string name="action_send_sms">SOS SMS بھیجیں</string>
+
+    <string name="location_fetching">GPS لوکیشن تلاش کی جا رہی ہے…</string>
+    <string name="location_unknown">لوکیشن کی اجازت درکار ہے</string>
+    <string name="nearby_hospitals">قریبی اسپتال تلاش کریں</string>
+    <string name="nearby_police">قریبی تھانے تلاش کریں</string>
+    <string name="nearby_pharmacies">24/7 میڈیکل اسٹور تلاش کریں</string>
+    <string name="nearby_fire_stations">فائر اسٹیشن تلاش کریں</string>
+
+    <string name="copied_to_clipboard">%1$s کلپ بورڈ پر کاپی ہو گیا</string>
+    <string name="sos_sms_sent">آپ کی GPS لوکیشن کے ساتھ ہنگامی SMS بھیج دیا گیا</string>
+    <string name="sos_countdown_msg">%1$d سیکنڈ میں ہنگامی SOS شروع ہو رہا ہے…</string>
+    <string name="contact_added">ہنگامی رابطہ محفوظ ہو گیا</string>
+    <string name="contact_deleted">رابطہ حذف کر دیا گیا</string>
+
+    <string name="settings_title">ایپ کی معلومات اور زبان</string>
+    <string name="about_title">ہنگامی امداد - بھارت</string>
+    <string name="about_version">ورژن 4.0 (v4)</string>
+    <string name="about_desc">بھارت کے شہریوں اور مسافروں کے لیے تیار کردہ آف لائن ہنگامی امدادی ایپ۔ مشکل حالات میں واضح نظر آنے کے لیے ڈارک انٹرفیس۔\n\nتمام اہم نمبرز (112, 100, 101, 108, 1091, 1098, 1930) انٹرنیٹ کے بغیر بھی دستیاب ہیں۔</string>
+    <string name="about_highlights_title">اہم خصوصیات (ورژن 4.0)</string>
+    <string name="about_highlights_body">• 8 مرکزی وزارتوں کی 47 کل بھارتی ہیلپ لائنز\n• 36 ریاستوں اور UT کے 9 محکموں کی ڈائریکٹری\n• 780+ اضلاع کے لیے ڈائنامک STD کوڈز اور ضلعی پورٹلز\n• 18 میٹرو اور 5 ایکسپریس وے کنٹرول رومز\n• فون کانٹیکٹ پکر اور GPS SMS کے ساتھ ICE رابطے\n• آف لائن سائرن، SOS ٹارچ اور ابتدائی طبی امداد</string>
+    <string name="language_label">ایپ کی زبان (بھارتی روپے کے نوٹ کی زبانیں)</string>
+    <string name="language_hint">اپنی پسندیدہ زبان منتخب کریں اور پوری ایپ پر لاگو کرنے کے لیے \'مکمل\' پر ٹیپ کریں۔</string>
+    <string name="action_done">مکمل</string>
+
+    <string name="india_gps_ready">بھارت • GPS تیار</string>
+    <string name="siren_short">سائرن</string>
+    <string name="torch_short">ٹارچ</string>
+    <string name="first_aid_title">آف لائن ابتدائی طبی امداد</string>
+    <string name="first_aid_subtitle">تیار رہیں، جان بچائیں۔ 100% آف لائن طبی ہدایات۔</string>
+    <string name="ice_title">ذاتی ICE رابطے</string>
+    <string name="ice_subtitle">ہنگامی صورتحال میں آپ کی لائیو GPS لوکیشن کے ساتھ فوری SOS پیغام ان اہل خانہ یا دوستوں کو بھیجا جائے گا۔</string>
+    <string name="add_contact_short">رابطہ شامل کریں</string>
+    <string name="no_ice_contacts">ابھی تک کوئی ICE رابطہ شامل نہیں کیا گیا۔</string>
+    <string name="no_ice_contacts_hint">اہل خانہ یا دوستوں کو شامل کرنے کے لیے اوپر \'رابطہ شامل کریں\' پر ٹیپ کریں۔</string>
+    <string name="nearby_subtitle">قریبی تھانے، اسپتال اور دیگر امدادی خدمات تلاش کریں۔</string>
+    <string name="quick_access">فوری رسائی</string>
+    <string name="nearby_hospitals_sub">سرکاری اسپتال، ٹراما سینٹرز اور ICU</string>
+    <string name="nearby_police_sub">تھانے، پولیس چوکیاں اور ٹریفک پوسٹس</string>
+    <string name="nearby_pharmacies_sub">24 گھنٹے کھلے میڈیکل اسٹورز</string>
+    <string name="nearby_fire_sub">فائر بریگیڈ اسٹیشنز اور ریسکیو ہیڈکوارٹرز</string>
+    <string name="cat_all">تمام خدمات</string>
+    <string name="cat_police">پولیس اور تحفظ</string>
+    <string name="cat_medical">طبی اور صحت</string>
+    <string name="cat_disaster">آگ اور آفات</string>
+    <string name="cat_women_child">خواتین و بچے</string>
+    <string name="cat_travel">ہائی وے اور ریل</string>
+    <string name="cat_cyber">سائبر اور بینکنگ</string>
+    <string name="cat_utilities">شہری سہولیات</string>
+    <string name="cat_wildlife">جنگلات اور جنگلی حیات</string>
+</resources>

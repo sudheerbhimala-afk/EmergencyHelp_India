@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">ਐਮਰਜੈਂਸੀ ਮਦਦ - ਭਾਰਤ</string>
+    <string name="app_tagline">ਰਾਸ਼ਟਰੀ ਹੈਲਪਲਾਈਨ ਅਤੇ ਨਿੱਜੀ ਸੁਰੱਖਿਆ</string>
+    <string name="app_version_label">ਵਰਜ਼ਨ 4.0 (v4)</string>
+    <string name="app_version_name">v4.0</string>
+
+    <string name="sos_title">ਐਮਰਜੈਂਸੀ SOS</string>
+    <string name="sos_sub">112 ਕਾਲ ਅਤੇ GPS ਸੁਨੇਹੇ ਲਈ ਤੁਰੰਤ ਟੈਪ ਕਰੋ</string>
+    <string name="sos_calling_112">112 \'ਤੇ ਕਾਲ ਹੋ ਰਹੀ ਹੈ…</string>
+    <string name="sos_beacon_active">SOS ਅਲਰਟ ਚਾਲੂ ਹੈ</string>
+    <string name="sos_alarm_toggle">ਸਾਇਰਨ ਅਲਾਰਮ</string>
+    <string name="sos_strobe_toggle">SOS ਫਲੈਸ਼ ਲਾਈਟ</string>
+
+    <string name="search_hint">ਹੈਲਪਲਾਈਨ, ਰਾਜ, ਸ਼ਹਿਰ ਜਾਂ ਸੇਵਾ ਖੋਜੋ…</string>
+    <string name="category_all">ਸਾਰੀਆਂ ਸੇਵਾਵਾਂ</string>
+    <string name="category_police">ਪੁਲਿਸ ਅਤੇ ਸੁਰੱਖਿਆ</string>
+    <string name="category_medical">ਮੈਡੀਕਲ ਅਤੇ ਐਂਬੂਲੈਂਸ</string>
+    <string name="category_women">ਔਰਤਾਂ ਅਤੇ ਬੱਚੇ</string>
+    <string name="category_cyber">ਸਾਈਬਰ ਅਪਰਾਧ</string>
+    <string name="category_travel">ਹਾਈਵੇ ਅਤੇ ਰੇਲ</string>
+    <string name="category_disaster">ਆਫ਼ਤ ਪ੍ਰਬੰਧਨ</string>
+
+    <string name="scope_national">ਸਾਰਾ ਭਾਰਤ (47)</string>
+    <string name="scope_states">ਰਾਜ ਅਤੇ UT (36)</string>
+    <string name="scope_metros">ਮੈਟਰੋ ਅਤੇ ਐਕਸਪ੍ਰੈਸਵੇ (23)</string>
+
+    <string name="universal_formula_badge">ਸਰਵ-ਵਿਆਪਕ ਜ਼ਿਲ੍ਹਾ ਮਿਆਰ (780+ ਜ਼ਿਲ੍ਹੇ)</string>
+    <string name="universal_formula_title">ਜ਼ਿਲ੍ਹਾ ਡਾਇਲਿੰਗ ਮਿਆਰ</string>
+    <string name="universal_formula_desc">ਭਾਰਤ ਦੇ ਕਿਸੇ ਵੀ ਜ਼ਿਲ੍ਹੇ ਲਈ: ਆਫ਼ਤ ਕੰਟਰੋਲ ਲਈ &lt;STD ਕੋਡ&gt; + 1077 ਜਾਂ ਜ਼ਿਲ੍ਹਾ ਪੁਲਿਸ ਲਈ &lt;STD ਕੋਡ&gt; + 100 ਡਾਇਲ ਕਰੋ।</string>
+    <string name="dept_police">ਪੁਲਿਸ</string>
+    <string name="dept_ambulance">ਐਂਬੂਲੈਂਸ</string>
+    <string name="dept_fire">ਫਾਇਰ ਬ੍ਰਿਗੇਡ</string>
+    <string name="dept_disaster">ਆਫ਼ਤ (SEOC)</string>
+    <string name="dept_highway">ਹਾਈਵੇ ਪੈਟਰੋਲ</string>
+    <string name="dept_electricity">ਬਿਜਲੀ ਵਿਭਾਗ</string>
+    <string name="dept_women_child">ਔਰਤਾਂ ਅਤੇ ਬੱਚੇ</string>
+    <string name="dept_forest_cm">ਜੰਗਲਾਤ / CM ਮਦਦ</string>
+    <string name="dept_portal">ਅਧਿਕਾਰਤ ਪੋਰਟਲ</string>
+    <string name="action_open">ਪੋਰਟਲ</string>
+
+    <string name="tab_helplines">ਹੈਲਪਲਾਈਨ</string>
+    <string name="tab_first_aid">ਮੁੱਢਲੀ ਸਹਾਇਤਾ</string>
+    <string name="tab_contacts">ICE ਸੰਪਰਕ</string>
+    <string name="tab_nearby">ਨੇੜਲੀ ਮਦਦ</string>
+
+    <string name="action_call">ਕਾਲ</string>
+    <string name="action_copy">ਕਾਪੀ</string>
+    <string name="action_share">ਸਾਂਝਾ ਕਰੋ</string>
+    <string name="action_cancel">ਰੱਦ ਕਰੋ</string>
+    <string name="action_save">ਸੰਭਾਲੋ</string>
+    <string name="action_delete">ਹਟਾਓ</string>
+    <string name="action_add_contact">ਐਮਰਜੈਂਸੀ ਸੰਪਰਕ ਜੋੜੋ</string>
+    <string name="action_send_sms">SOS SMS ਭੇਜੋ</string>
+
+    <string name="location_fetching">GPS ਲੋਕੇਸ਼ਨ ਲੱਭੀ ਜਾ ਰਹੀ ਹੈ…</string>
+    <string name="location_unknown">ਲੋਕੇਸ਼ਨ ਦੀ ਇਜਾਜ਼ਤ ਲੋੜੀਂਦੀ ਹੈ</string>
+    <string name="nearby_hospitals">ਨੇੜਲੇ ਹਸਪਤਾਲ ਲੱਭੋ</string>
+    <string name="nearby_police">ਨੇੜਲੇ ਪੁਲਿਸ ਸਟੇਸ਼ਨ ਲੱਭੋ</string>
+    <string name="nearby_pharmacies">24/7 ਮੈਡੀਕਲ ਸਟੋਰ ਲੱਭੋ</string>
+    <string name="nearby_fire_stations">ਫਾਇਰ ਸਟੇਸ਼ਨ ਲੱਭੋ</string>
+
+    <string name="copied_to_clipboard">%1$s ਕਲਿੱਪਬੋਰਡ \'ਤੇ ਕਾਪੀ ਹੋ ਗਿਆ</string>
+    <string name="sos_sms_sent">ਤੁਹਾਡੀ GPS ਲੋਕੇਸ਼ਨ ਸਮੇਤ ਐਮਰਜੈਂਸੀ SMS ਭੇਜਿਆ ਗਿਆ</string>
+    <string name="sos_countdown_msg">%1$d ਸਕਿੰਟਾਂ ਵਿੱਚ ਐਮਰਜੈਂਸੀ SOS ਸ਼ੁਰੂ ਹੋਵੇਗਾ…</string>
+    <string name="contact_added">ਐਮਰਜੈਂਸੀ ਸੰਪਰਕ ਸੰਭਾਲਿਆ ਗਿਆ</string>
+    <string name="contact_deleted">ਸੰਪਰਕ ਹਟਾਇਆ ਗਿਆ</string>
+
+    <string name="settings_title">ਐਪ ਜਾਣਕਾਰੀ ਅਤੇ ਭਾਸ਼ਾ</string>
+    <string name="about_title">ਐਮਰਜੈਂਸੀ ਮਦਦ - ਭਾਰਤ</string>
+    <string name="about_version">ਵਰਜ਼ਨ 4.0 (v4)</string>
+    <string name="about_desc">ਭਾਰਤ ਦੇ ਨਾਗਰਿਕਾਂ ਅਤੇ ਯਾਤਰੀਆਂ ਲਈ ਤਿਆਰ ਕੀਤੀ ਗਈ ਆਫ਼ਲਾਈਨ ਐਮਰਜੈਂਸੀ ਮਦਦ ਐਪ। ਸੰਕਟ ਵੇਲੇ ਸਾਫ਼ ਦਿਖਣ ਲਈ ਡਾਰਕ ਡਿਜ਼ਾਈਨ।\n\nਸਾਰੇ ਜ਼ਰੂਰੀ ਨੰਬਰ (112, 100, 101, 108, 1091, 1098, 1930) ਇੰਟਰਨੈੱਟ ਤੋਂ ਬਿਨਾਂ ਵੀ ਉਪਲਬਧ ਹਨ।</string>
+    <string name="about_highlights_title">ਮੁੱਖ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ (ਵਰਜ਼ਨ 4.0)</string>
+    <string name="about_highlights_body">• 8 ਕੇਂਦਰੀ ਮੰਤਰਾਲਿਆਂ ਦੀਆਂ 47 ਆਲ-ਇੰਡੀਆ ਹੈਲਪਲਾਈਨਾਂ\n• 36 ਰਾਜਾਂ ਅਤੇ UT ਦੇ 9 ਵਿਭਾਗਾਂ ਦੀ ਡਾਇਰੈਕਟਰੀ\n• 780+ ਜ਼ਿਲ੍ਹਿਆਂ ਲਈ ਡਾਇਨਾਮਿਕ STD ਕੋਡ ਅਤੇ ਜ਼ਿਲ੍ਹਾ ਪੋਰਟਲ\n• 18 ਮੈਟਰੋ ਅਤੇ 5 ਐਕਸਪ੍ਰੈਸਵੇ ਕੰਟਰੋਲ ਰੂਮ\n• ਫ਼ੋਨ ਕਾਂਟੈਕਟ ਪਿਕਰ ਅਤੇ GPS SMS ਨਾਲ ICE ਸੰਪਰਕ\n• ਆਫ਼ਲਾਈਨ ਸਾਇਰਨ, SOS ਟਾਰਚ ਅਤੇ ਮੁੱਢਲੀ ਸਹਾਇਤਾ ਗਾਈਡ</string>
+    <string name="language_label">ਐਪ ਭਾਸ਼ਾ (ਭਾਰਤੀ ਰੁਪਏ ਦੇ ਨੋਟ ਦੀਆਂ ਭਾਸ਼ਾਵਾਂ)</string>
+    <string name="language_hint">ਆਪਣੀ ਮਨਪਸੰਦ ਭਾਸ਼ਾ ਚੁਣੋ ਅਤੇ ਪੂਰੀ ਐਪ \'ਤੇ ਲਾਗੂ ਕਰਨ ਲਈ \'ਹੋ ਗਿਆ\' ਦਬਾਓ।</string>
+    <string name="action_done">ਹੋ ਗਿਆ</string>
+
+    <string name="india_gps_ready">ਭਾਰਤ • GPS ਤਿਆਰ</string>
+    <string name="siren_short">ਸਾਇਰਨ</string>
+    <string name="torch_short">ਟਾਰਚ</string>
+    <string name="first_aid_title">ਆਫ਼ਲਾਈਨ ਮੁੱਢਲੀ ਸਹਾਇਤਾ</string>
+    <string name="first_aid_subtitle">ਤਿਆਰ ਰਹੋ, ਜਾਨ ਬਚਾਓ। 100% ਆਫ਼ਲਾਈਨ ਡਾਕਟਰੀ ਨਿਰਦੇਸ਼।</string>
+    <string name="ice_title">ਨਿੱਜੀ ICE ਸੰਪਰਕ</string>
+    <string name="ice_subtitle">ਸੰਕਟ ਵੇਲੇ ਤੁਹਾਡੀ ਲਾਈਵ GPS ਲੋਕੇਸ਼ਨ ਸਮੇਤ ਤੁਰੰਤ SOS ਸੁਨੇਹਾ ਇਨ੍ਹਾਂ ਪਰਿਵਾਰਕ ਮੈਂਬਰਾਂ ਜਾਂ ਦੋਸਤਾਂ ਨੂੰ ਭੇਜਿਆ ਜਾਵੇਗਾ।</string>
+    <string name="add_contact_short">ਸੰਪਰਕ ਜੋੜੋ</string>
+    <string name="no_ice_contacts">ਅਜੇ ਕੋਈ ICE ਸੰਪਰਕ ਨਹੀਂ ਜੋੜਿਆ ਗਿਆ।</string>
+    <string name="no_ice_contacts_hint">ਪਰਿਵਾਰ ਜਾਂ ਦੋਸਤਾਂ ਨੂੰ ਜੋੜਨ ਲਈ ਉੱਪਰ \'ਸੰਪਰਕ ਜੋੜੋ\' \'ਤੇ ਟੈਪ ਕਰੋ।</string>
+    <string name="nearby_subtitle">ਨੇੜਲੇ ਪੁਲਿਸ ਸਟੇਸ਼ਨ, ਹਸਪਤਾਲ ਅਤੇ ਹੋਰ ਮਦਦ ਸੇਵਾਵਾਂ ਲੱਭੋ।</string>
+    <string name="quick_access">ਤੁਰੰਤ ਪਹੁੰਚ</string>
+    <string name="nearby_hospitals_sub">ਸਰਕਾਰੀ ਹਸਪਤਾਲ, ਟਰਾਮਾ ਸੈਂਟਰ ਅਤੇ ICU</string>
+    <string name="nearby_police_sub">ਥਾਣੇ, ਪੁਲਿਸ ਚੌਕੀਆਂ ਅਤੇ ਟ੍ਰੈਫਿਕ ਪੋਸਟਾਂ</string>
+    <string name="nearby_pharmacies_sub">24 ਘੰਟੇ ਖੁੱਲ੍ਹੇ ਮੈਡੀਕਲ ਸਟੋਰ</string>
+    <string name="nearby_fire_sub">ਫਾਇਰ ਬ੍ਰਿਗੇਡ ਸਟੇਸ਼ਨ ਅਤੇ ਬਚਾਅ ਮੁੱਖ ਦਫ਼ਤਰ</string>
+    <string name="cat_all">ਸਾਰੀਆਂ ਸੇਵਾਵਾਂ</string>
+    <string name="cat_police">ਪੁਲਿਸ ਅਤੇ ਸੁਰੱਖਿਆ</string>
+    <string name="cat_medical">ਮੈਡੀਕਲ ਅਤੇ ਸਿਹਤ</string>
+    <string name="cat_disaster">ਅੱਗ ਅਤੇ ਆਫ਼ਤ</string>
+    <string name="cat_women_child">ਔਰਤਾਂ ਅਤੇ ਬੱਚੇ</string>
+    <string name="cat_travel">ਹਾਈਵੇ ਅਤੇ ਰੇਲ</string>
+    <string name="cat_cyber">ਸਾਈਬਰ ਅਤੇ ਬੈਂਕਿੰਗ</string>
+    <string name="cat_utilities">ਨਾਗਰિક ਸੇਵਾਵਾਂ</string>
+    <string name="cat_wildlife">ਜੰਗਲਾਤ ਅਤੇ ਜੰਗਲੀ ਜੀਵ</string>
+</resources>

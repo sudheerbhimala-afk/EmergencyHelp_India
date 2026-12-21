@@ -6,6 +6,8 @@ import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import com.example.emergencyhelp_india.data.model.EmergencyHelpline
 import com.example.emergencyhelp_india.databinding.ItemEmergencyCardBinding
+import com.example.emergencyhelp_india.util.EmergencyActionHelper
+import com.example.emergencyhelp_india.util.LocalizedContentHelper
 
 class EmergencyCardAdapter(
     private var items: List<EmergencyHelpline>,
@@ -14,11 +16,18 @@ class EmergencyCardAdapter(
     private val onShareClicked: (EmergencyHelpline) -> Unit
 ) : RecyclerView.Adapter<EmergencyCardAdapter.HelplineViewHolder>() {
 
+    private var detectedStdCode: String? = null
+
     inner class HelplineViewHolder(val binding: ItemEmergencyCardBinding) :
         RecyclerView.ViewHolder(binding.root)
 
     fun updateList(newList: List<EmergencyHelpline>) {
         items = newList
+        notifyDataSetChanged()
+    }
+
+    fun updateDetectedStdCode(stdCode: String?) {
+        detectedStdCode = stdCode?.takeIf { it.isNotBlank() }
         notifyDataSetChanged()
     }
 
@@ -34,10 +43,18 @@ class EmergencyCardAdapter(
     override fun onBindViewHolder(holder: HelplineViewHolder, position: Int) {
         val item = items[position]
         holder.binding.apply {
-            tvName.text = item.name
-            tvHindiName.text = item.hindiName
+            val (primaryName, secondaryName, localizedDesc) =
+                LocalizedContentHelper.getHelplineTexts(root.context, item)
+            tvName.text = primaryName
+            if (!secondaryName.isNullOrBlank()) {
+                tvHindiName.visibility = View.VISIBLE
+                tvHindiName.text = secondaryName
+            } else {
+                tvHindiName.visibility = View.GONE
+            }
             tvNumber.text = item.number
-            tvDescription.text = item.description
+            tvDescription.text = localizedDesc
+            EmergencyActionHelper.makeLinksClickable(tvDescription)
             ivIcon.setImageResource(item.iconRes)
 
             tvBadge.text = "${item.priorityLevel.uppercase()} • ${item.operatingHours}"
@@ -51,7 +68,11 @@ class EmergencyCardAdapter(
 
             if (item.alternateContact.isNotBlank()) {
                 tvAlternateContact.visibility = View.VISIBLE
-                tvAlternateContact.text = "Alt: ${item.alternateContact}"
+                val resolvedAlt = detectedStdCode?.let {
+                    item.alternateContact.replace("<STD Code>", it)
+                } ?: item.alternateContact
+                tvAlternateContact.text = "Alt: $resolvedAlt"
+                EmergencyActionHelper.makeLinksClickable(tvAlternateContact)
             } else {
                 tvAlternateContact.visibility = View.GONE
             }

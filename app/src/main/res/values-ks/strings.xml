@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">ہنگامی مدد - بھارت</string>
+    <string name="app_tagline">قومی ہیلپ لائن تہٕ ذاتی حفاظت</string>
+    <string name="app_version_label">ورژن 4.0 (v4)</string>
+    <string name="app_version_name">v4.0</string>
+
+    <string name="sos_title">ہنگامی SOS</string>
+    <string name="sos_sub">112 کال تہٕ GPS پیغام باپتھ فوری ٹَیپ کٔریو</string>
+    <string name="sos_calling_112">112 پؠٹھ کال گژھان…</string>
+    <string name="sos_beacon_active">SOS الرٹ چھُ چالو</string>
+    <string name="sos_alarm_toggle">سائرن الارم</string>
+    <string name="sos_strobe_toggle">SOS فلیش لائٹ</string>
+
+    <string name="search_hint">ہیلپ لائن، ریاست، شہر یا سروس ژھانڈیو…</string>
+    <string name="category_all">تمام خدمات</string>
+    <string name="category_police">پولیس تہٕ حفاظت</string>
+    <string name="category_medical">طبی تہٕ ایمبولینس</string>
+    <string name="category_women">زنانہٕ تہٕ بچہٕ</string>
+    <string name="category_cyber">سائبر جرم</string>
+    <string name="category_travel">ہائی وے تہٕ ریل</string>
+    <string name="category_disaster">آفت امداد</string>
+
+    <string name="scope_national">پورا بھارت (47)</string>
+    <string name="scope_states">ریاستہٕ تہٕ UT (36)</string>
+    <string name="scope_metros">میٹرو تہٕ ایکسپریس وے (23)</string>
+
+    <string name="universal_formula_badge">عالمی ضلعی معیار (780+ ضلعہٕ)</string>
+    <string name="universal_formula_title">ضلعی ڈائلنگ معیار</string>
+    <string name="universal_formula_desc">بھارتکس کُنہِ تہِ ضلعس باپتھ: آفت کنٹرول باپتھ &lt;STD کوڈ&gt; + 1077 یا ضلعی پولیس باپتھ &lt;STD کوڈ&gt; + 100 ڈائل کٔریو۔</string>
+    <string name="dept_police">پولیس</string>
+    <string name="dept_ambulance">ایمبولینس</string>
+    <string name="dept_fire">فائر بریگیڈ</string>
+    <string name="dept_disaster">آفت (SEOC)</string>
+    <string name="dept_highway">ہائی وے گشت</string>
+    <string name="dept_electricity">بجلی محکمہٕ</string>
+    <string name="dept_women_child">زنانہٕ تہٕ بچہٕ</string>
+    <string name="dept_forest_cm">جنگلات / CM مدد</string>
+    <string name="dept_portal">سرکاری پورٹل</string>
+    <string name="action_open">پورٹل</string>
+
+    <string name="tab_helplines">ہیلپ لائن</string>
+    <string name="tab_first_aid">ابتدائی طبی امداد</string>
+    <string name="tab_contacts">ICE رابطہٕ</string>
+    <string name="tab_nearby">نزدیٖکی مدد</string>
+
+    <string name="action_call">کال کٔریو</string>
+    <string name="action_copy">کاپی</string>
+    <string name="action_share">شیئر</string>
+    <string name="action_cancel">منسوخ</string>
+    <string name="action_save">محفوظ</string>
+    <string name="action_delete">مٹٲیو</string>
+    <string name="action_add_contact">ہنگامی رابطہٕ یوج کٔریو</string>
+    <string name="action_send_sms">SOS SMS سوزو</string>
+
+    <string name="location_fetching">GPS لوکیشن ژھانڈان…</string>
+    <string name="location_unknown">لوکیشن اجازت چھِ ضروری</string>
+    <string name="nearby_hospitals">نزدیٖکی ہسپتال ژھانڈیو</string>
+    <string name="nearby_police">نزدیٖکی تھانہٕ ژھانڈیو</string>
+    <string name="nearby_pharmacies">24/7 میڈیکل سٹور ژھانڈیو</string>
+    <string name="nearby_fire_stations">فائر اسٹیشن ژھانڈیو</string>
+
+    <string name="copied_to_clipboard">%1$s کلپ بورڈس پؠٹھ کاپی گوٚو</string>
+    <string name="sos_sms_sent">تُہندِ GPS لوکیشن سٟتؠ ہنگامی SMS سۅزنہٕ آو</string>
+    <string name="sos_countdown_msg">%1$d سیکنڈن منز ہنگامی SOS شروع گژھان…</string>
+    <string name="contact_added">ہنگامی رابطہٕ محفوظ گوٚو</string>
+    <string name="contact_deleted">رابطہٕ مٹاونہٕ آو</string>
+
+    <string name="settings_title">ایپ جانکٲری تہٕ زبان</string>
+    <string name="about_title">ہنگامی مدد - بھارت</string>
+    <string name="about_version">ورژن 4.0 (v4)</string>
+    <string name="about_desc">بھارتکؠن شہرین تہٕ مسافرن باپتھ تیار کٔرمٕژ آف لائن ہنگامی مدد ایپ۔ مشکل وقتس منز صاف دِشنہٕ باپتھ ڈارک انٹرفیس۔\n\nتمام ضروری نمبر (112, 100, 101, 108, 1091, 1098, 1930) انٹرنیٹ بغٲر تہِ دستیاب چھِ۔</string>
+    <string name="about_highlights_title">اہم خصوصیات (ورژن 4.0)</string>
+    <string name="about_highlights_body">• 8 مرکزی وزارتن ہنز 47 آل انڈیا ہیلپ لائنہٕ\n• 36 ریاستن تہٕ UT ہنز 9 محکمن ہنز ڈائریکٹری\n• 780+ ضلعن باپتھ ڈائنامک STD کوڈ تہٕ ضلعی پورٹل\n• 18 میٹرو تہٕ 5 ایکسپریس وے کنٹرول روم\n• فون کانٹیکٹ پکر تہٕ GPS SMS سٟتؠ ICE رابطہٕ\n• آف لائن سائرن، SOS ٹارچ تہٕ ابتدائی طبی امداد</string>
+    <string name="language_label">ایپ زبان (بھارتی روپیہ نوٹن ہنز زبانہٕ)</string>
+    <string name="language_hint">پانن پسندیدہ زبان ژٲریو تہٕ پورٕ ایپ پؠٹھ لاگو کرنہٕ باپتھ \'مکمل\' دباویو۔</string>
+    <string name="action_done">مکمل</string>
+
+    <string name="india_gps_ready">بھارت • GPS تیار</string>
+    <string name="siren_short">سائرن</string>
+    <string name="torch_short">ٹارچ</string>
+    <string name="first_aid_title">آف لائن ابتدائی طبی امداد</string>
+    <string name="first_aid_subtitle">تیار روزو، جان بچاوو۔ 100% آف لائن طبی ہدایات۔</string>
+    <string name="ice_title">ذاتی ICE رابطہٕ</string>
+    <string name="ice_subtitle">ہنگامی حالتس منز تُہندِ لائیو GPS لوکیشن سٟتؠ فوری SOS پیغام یہنزِ گہرٕ والؠن یا دوستن سۅزنہٕ ییہِ۔</string>
+    <string name="add_contact_short">رابطہٕ یوج کٔریو</string>
+    <string name="no_ice_contacts">وُنیُک تام کانہہ ICE رابطہٕ یوج کٔرمُت چھُ نہٕ۔</string>
+    <string name="no_ice_contacts_hint">گہرٕ والؠن یا دوستن یوج کرنہٕ باپتھ پؠٹھ \'رابطہٕ یوج کٔریو\' دباویو۔</string>
+    <string name="nearby_subtitle">نزدیٖکی تھانہٕ، ہسپتال تہٕ باقی امدادی خدمات ژھانڈیو۔</string>
+    <string name="quick_access">فوری رسائی</string>
+    <string name="nearby_hospitals_sub">سرکاری ہسپتال، ٹراما سینٹر تہٕ ICU</string>
+    <string name="nearby_police_sub">تھانہٕ، پولیس چوکی تہٕ ٹریفک پوسٹ</string>
+    <string name="nearby_pharmacies_sub">24 گنٹہٕ کھُلؠو میڈیکل سٹور</string>
+    <string name="nearby_fire_sub">فائر بریگیڈ اسٹیشن تہٕ ریسکیو ہیڈکوارٹر</string>
+    <string name="cat_all">تمام خدمات</string>
+    <string name="cat_police">پولیس تہٕ حفاظت</string>
+    <string name="cat_medical">طبی تہٕ صحت</string>
+    <string name="cat_disaster">نار تہٕ آفت</string>
+    <string name="cat_women_child">زنانہٕ تہٕ بچہٕ</string>
+    <string name="cat_travel">ہائی وے تہٕ ریل</string>
+    <string name="cat_cyber">سائبر تہٕ بینکنگ</string>
+    <string name="cat_utilities">شہری سہولیات</string>
+    <string name="cat_wildlife">جنگلات تہٕ جنگلی حیات</string>
+</resources>

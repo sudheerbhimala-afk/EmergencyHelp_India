@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">அவசர உதவி - இந்தியா</string>
+    <string name="app_tagline">தேசிய உதவி எண் &amp; தனிநபர் பாதுகாப்பு</string>
+    <string name="app_version_label">பதிப்பு 4.0 (v4)</string>
+    <string name="app_version_name">v4.0</string>
+
+    <string name="sos_title">அவசர SOS</string>
+    <string name="sos_sub">112 அழைப்பு &amp; GPS தகவலுக்கு உடனே தட்டவும்</string>
+    <string name="sos_calling_112">112-க்கு அழைக்கிறது…</string>
+    <string name="sos_beacon_active">SOS எச்சரிக்கை செயலில்</string>
+    <string name="sos_alarm_toggle">சைரன் ஒலி</string>
+    <string name="sos_strobe_toggle">SOS ஒளி விளக்கு</string>
+
+    <string name="search_hint">உதவி எண், மாநிலம், நகரம் தேடுக…</string>
+    <string name="category_all">அனைத்து சேவைகள்</string>
+    <string name="category_police">காவல்துறை &amp; பாதுகாப்பு</string>
+    <string name="category_medical">மருத்துவம் &amp; ஆம்புலன்ஸ்</string>
+    <string name="category_women">பெண்கள் &amp; குழந்தைகள்</string>
+    <string name="category_cyber">சைபர் குற்றம்</string>
+    <string name="category_travel">நெடுஞ்சாலை &amp; ரயில்</string>
+    <string name="category_disaster">பேரிடர் உதவி</string>
+
+    <string name="scope_national">அகில இந்தியா (47)</string>
+    <string name="scope_states">மாநிலங்கள் &amp; UT (36)</string>
+    <string name="scope_metros">மெட்ரோ &amp; விரைவுச்சாலை (23)</string>
+
+    <string name="universal_formula_badge">அனைத்து மாவட்ட தரநிலை (780+ மாவட்டங்கள்)</string>
+    <string name="universal_formula_title">மாவட்ட அழைப்பு முறை</string>
+    <string name="universal_formula_desc">இந்தியாவின் எந்த மாவட்டத்திற்கும்: பேரிடர் கட்டுப்பாட்டிற்கு &lt;STD குறியீடு&gt; + 1077 அல்லது மாவட்ட காவல்துறைக்கு &lt;STD குறியீடு&gt; + 100 அழைக்கவும்.</string>
+    <string name="dept_police">காவல்துறை</string>
+    <string name="dept_ambulance">ஆம்புலன்ஸ்</string>
+    <string name="dept_fire">தீயணைப்பு</string>
+    <string name="dept_disaster">பேரிடர் (SEOC)</string>
+    <string name="dept_highway">நெடுஞ்சாலை ரோந்து</string>
+    <string name="dept_electricity">மின்சார வாரியம்</string>
+    <string name="dept_women_child">பெண்கள் &amp; குழந்தைகள்</string>
+    <string name="dept_forest_cm">வனம் / முதல்வர் உதவி</string>
+    <string name="dept_portal">அதிகாரப்பூர்வ தளம்</string>
+    <string name="action_open">தளம்</string>
+
+    <string name="tab_helplines">உதவி எண்கள்</string>
+    <string name="tab_first_aid">முதலுதவி</string>
+    <string name="tab_contacts">ICE தொடர்புகள்</string>
+    <string name="tab_nearby">அருகிலுள்ள உதவி</string>
+
+    <string name="action_call">அழை</string>
+    <string name="action_copy">நகல்</string>
+    <string name="action_share">பகிர்</string>
+    <string name="action_cancel">ரத்து</string>
+    <string name="action_save">சேமி</string>
+    <string name="action_delete">நீக்கு</string>
+    <string name="action_add_contact">அவசர தொடர்பு சேர்</string>
+    <string name="action_send_sms">SOS SMS அனுப்பு</string>
+
+    <string name="location_fetching">GPS இருப்பிடம் கண்டறிகிறது…</string>
+    <string name="location_unknown">இருப்பிட அனுமதி தேவை</string>
+    <string name="nearby_hospitals">அருகிலுள்ள மருத்துவமனைகள்</string>
+    <string name="nearby_police">அருகிலுள்ள காவல் நிலையங்கள்</string>
+    <string name="nearby_pharmacies">24/7 மருந்தகங்கள்</string>
+    <string name="nearby_fire_stations">தீயணைப்பு நிலையங்கள்</string>
+
+    <string name="copied_to_clipboard">%1$s நகலெடுக்கப்பட்டது</string>
+    <string name="sos_sms_sent">உங்கள் GPS இருப்பிடத்துடன் அவசர SMS அனுப்பப்பட்டது</string>
+    <string name="sos_countdown_msg">%1$d வினாடிகளில் அவசர SOS தொடங்கும்…</string>
+    <string name="contact_added">அவசர தொடர்பு சேமிக்கப்பட்டது</string>
+    <string name="contact_deleted">தொடர்பு நீக்கப்பட்டது</string>
+
+    <string name="settings_title">செயலி தகவல் &amp; மொழி</string>
+    <string name="about_title">அவசர உதவி - இந்தியா</string>
+    <string name="about_version">பதிப்பு 4.0 (v4)</string>
+    <string name="about_desc">இந்திய குடிமக்கள் மற்றும் பயணிகளுக்காக உருவாக்கப்பட்ட ஆஃப்லைன் அவசர உதவி செயலி. அவசர நேரங்களில் தெளிவாகப் பயன்படுத்த இருண்ட திரை வடிவமைப்பு.\n\nமுக்கிய எண்கள் (112, 100, 101, 108, 1091, 1098, 1930) இணையம் இல்லாமலும் செயல்படும்.</string>
+    <string name="about_highlights_title">சிறப்பம்சங்கள் (பதிப்பு 4.0)</string>
+    <string name="about_highlights_body">• 8 மத்திய அமைச்சகங்களின் 47 அகில இந்திய எண்கள்\n• 36 மாநிலங்கள் &amp; UT-களின் 9 துறை விவரங்கள்\n• 780+ மாவட்டங்களுக்கான STD குறியீடுகள் &amp; இணையதளங்கள்\n• 18 மெட்ரோ &amp; 5 விரைவுச்சாலை கட்டுப்பாட்டு அறைகள்\n• தொலைபேசி தொடர்புத் தேர்வு &amp; GPS SMS உடன் ICE தொடர்புகள்\n• ஆஃப்லைன் சைரன், SOS டார்ச் &amp; முதலுதவி கையேடு</string>
+    <string name="language_label">செயலி மொழி (இந்திய ரூபாய் நோட்டு மொழிகள்)</string>
+    <string name="language_hint">உங்கள் மொழியைத் தேர்ந்தெடுத்து, முழு செயலியிலும் மாற்ற \'முடிந்தது\' என்பதைத் தட்டவும்.</string>
+    <string name="action_done">முடிந்தது</string>
+
+    <string name="india_gps_ready">இந்தியா • GPS தயார்</string>
+    <string name="siren_short">சைரன்</string>
+    <string name="torch_short">டார்ச்</string>
+    <string name="first_aid_title">ஆஃப்லைன் முதலுதவி கையேடு</string>
+    <string name="first_aid_subtitle">தயாராக இருங்கள், உயிர் காப்போம். 100% ஆஃப்லைன் மருத்துவ வழிகாட்டி.</string>
+    <string name="ice_title">தனிநபர் ICE தொடர்புகள்</string>
+    <string name="ice_subtitle">அவசர காலத்தில் உங்கள் நேரடி GPS இருப்பிடத்துடன் SOS குறுஞ்செய்தி இந்த நம்பிக்கைக்குரிய நபர்களுக்கு அனுப்பப்படும்.</string>
+    <string name="add_contact_short">தொடர்பு சேர்</string>
+    <string name="no_ice_contacts">ICE தொடர்புகள் இன்னும் சேர்க்கப்படவில்லை.</string>
+    <string name="no_ice_contacts_hint">குடும்பம் அல்லது நண்பர்களைச் சேர்க்க மேலே \'தொடர்பு சேர்\' தட்டவும்.</string>
+    <string name="nearby_subtitle">அருகிலுள்ள காவல் நிலையங்கள், மருத்துவமனைகள் மற்றும் உதவி சேவைகளைக் கண்டறியவும்.</string>
+    <string name="quick_access">விரைவு அணுகல்</string>
+    <string name="nearby_hospitals_sub">அரசு மருத்துவமனைகள், அவசர சிகிச்சை &amp; ICU</string>
+    <string name="nearby_police_sub">காவல் நிலையங்கள் &amp; போக்குவரத்து சாவடிகள்</string>
+    <string name="nearby_pharmacies_sub">24 மணி நேர மருந்தகங்கள்</string>
+    <string name="nearby_fire_sub">தீயணைப்பு நிலையங்கள் &amp; மீட்பு தலைமையகம்</string>
+    <string name="cat_all">அனைத்து சேவைகள்</string>
+    <string name="cat_police">காவல்துறை &amp; பாதுகாப்பு</string>
+    <string name="cat_medical">மருத்துவம் &amp; நலம்</string>
+    <string name="cat_disaster">தீ &amp; பேரிடர்</string>
+    <string name="cat_women_child">பெண்கள் &amp; குழந்தைகள்</string>
+    <string name="cat_travel">நெடுஞ்சாலை &amp; ரயில்</string>
+    <string name="cat_cyber">சைபர் &amp; வங்கி</string>
+    <string name="cat_utilities">மின்சாரம் &amp; நகராட்சி</string>
+    <string name="cat_wildlife">வனம் &amp; வனவிலங்கு</string>
+</resources>

@@ -64,11 +64,32 @@
         </LinearLayout>
     </LinearLayout>
 
+    <!-- Pick from Phone Contacts -->
+    <Button
+        android:id="@+id/btnPickFromPhone"
+        style="@style/Widget.MaterialComponents.Button"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_neu_btn_dark"
+        android:drawableStart="@drawable/ic_contacts"
+        android:drawablePadding="8dp"
+        android:drawableTint="@color/accent_saffron"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:text="Pick from Phone Contacts"
+        android:textAllCaps="false"
+        android:textColor="@color/accent_saffron"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
     <!-- Name input -->
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="18dp"
+        android:layout_marginTop="14dp"
         android:text="Full Name / Nickname"
         android:textColor="@color/text_primary"
         android:textSize="13sp"

@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">ತುರ್ತು ಸಹಾಯ - ಭಾರತ</string>
+    <string name="app_tagline">ರಾಷ್ಟ್ರೀಯ ಸಹಾಯವಾಣಿ ಮತ್ತು ವೈಯಕ್ತಿಕ ಸುರಕ್ಷತೆ</string>
+    <string name="app_version_label">ಆವೃತ್ತಿ 4.0 (v4)</string>
+    <string name="app_version_name">v4.0</string>
+
+    <string name="sos_title">ತುರ್ತು SOS</string>
+    <string name="sos_sub">112 ಕರೆ ಮತ್ತು GPS ಸಂದೇಶಕ್ಕಾಗಿ ತಕ್ಷಣ ಒತ್ತಿರಿ</string>
+    <string name="sos_calling_112">112ಕ್ಕೆ ಕರೆ ಮಾಡಲಾಗುತ್ತಿದೆ…</string>
+    <string name="sos_beacon_active">SOS ಎಚ್ಚರಿಕೆ ಸಕ್ರಿಯವಾಗಿದೆ</string>
+    <string name="sos_alarm_toggle">ಸೈರನ್ ಅಲಾರಂ</string>
+    <string name="sos_strobe_toggle">SOS ಟಾರ್ಚ್ ಲೈಟ್</string>
+
+    <string name="search_hint">ಸಹಾಯವಾಣಿ, ರಾಜ್ಯ, ನಗರ ಅಥವಾ ಸೇವೆ ಹುಡುಕಿ…</string>
+    <string name="category_all">ಎಲ್ಲಾ ಸೇವೆಗಳು</string>
+    <string name="category_police">ಪೊಲೀಸ್ ಮತ್ತು ಸುರಕ್ಷತೆ</string>
+    <string name="category_medical">ವೈದ್ಯಕೀಯ ಮತ್ತು ಆಂಬ್ಯುಲೆನ್ಸ್</string>
+    <string name="category_women">ಮಹಿಳೆ ಮತ್ತು ಮಕ್ಕಳು</string>
+    <string name="category_cyber">ಸೈಬರ್ ಅಪರಾಧ</string>
+    <string name="category_travel">ಹೆದ್ದಾರಿ ಮತ್ತು ರೈಲು</string>
+    <string name="category_disaster">ವಿಪತ್ತು ನಿರ್ವಹಣೆ</string>
+
+    <string name="scope_national">ಅಖಿಲ ಭಾರತ (47)</string>
+    <string name="scope_states">ರಾಜ್ಯ ಮತ್ತು UT (36)</string>
+    <string name="scope_metros">ಮೆಟ್ರೋ ಮತ್ತು ಎಕ್ಸ್‌ಪ್ರೆಸ್‌ವೇ (23)</string>
+
+    <string name="universal_formula_badge">ಸಾರ್ವತ್ರಿಕ ಜಿಲ್ಲಾ ಮಾನದಂಡ (780+ ಜಿಲ್ಲೆಗಳು)</string>
+    <string name="universal_formula_title">ಜಿಲ್ಲಾ ಡಯಲಿಂಗ್ ಮಾನದಂಡ</string>
+    <string name="universal_formula_desc">ಭಾರತದ ಯಾವುದೇ ಜಿಲ್ಲೆಗೆ: ವಿಪತ್ತು ನಿಯಂತ್ರಣಕ್ಕೆ &lt;STD ಕೋಡ್&gt; + 1077 ಅಥವಾ ಜಿಲ್ಲಾ ಪೊಲೀಸ್‌ಗೆ &lt;STD ಕೋಡ್&gt; + 100 ಡಯಲ್ ಮಾಡಿ.</string>
+    <string name="dept_police">ಪೊಲೀಸ್</string>
+    <string name="dept_ambulance">ಆಂಬ್ಯುಲೆನ್ಸ್</string>
+    <string name="dept_fire">ಅಗ್ನಿಶಾಮಕ</string>
+    <string name="dept_disaster">ವಿಪತ್ತು (SEOC)</string>
+    <string name="dept_highway">ಹೆದ್ದಾರಿ ಗಸ್ತು</string>
+    <string name="dept_electricity">ವಿದ್ಯುತ್ ಇಲಾಖೆ</string>
+    <string name="dept_women_child">ಮಹಿಳೆ ಮತ್ತು ಮಕ್ಕಳು</string>
+    <string name="dept_forest_cm">ಅರಣ್ಯ / CM ಸಹಾಯ</string>
+    <string name="dept_portal">ಅಧಿಕೃತ ಪೋರ್ಟಲ್</string>
+    <string name="action_open">ಪೋರ್ಟಲ್</string>
+
+    <string name="tab_helplines">ಸಹಾಯವಾಣಿ</string>
+    <string name="tab_first_aid">ಪ್ರಥಮ ಚಿಕಿತ್ಸೆ</string>
+    <string name="tab_contacts">ICE ಸಂಪರ್ಕಗಳು</string>
+    <string name="tab_nearby">ಹತ್ತಿರದ ಸಹಾಯ</string>
+
+    <string name="action_call">ಕರೆ</string>
+    <string name="action_copy">ನಕಲು</string>
+    <string name="action_share">ಹಂಚಿ</string>
+    <string name="action_cancel">ರದ್ದು</string>
+    <string name="action_save">ಉಳಿಸಿ</string>
+    <string name="action_delete">ಅಳಿಸಿ</string>
+    <string name="action_add_contact">ತುರ್ತು ಸಂಪರ್ಕ ಸೇರಿಸಿ</string>
+    <string name="action_send_sms">SOS SMS ಕಳುಹಿಸಿ</string>
+
+    <string name="location_fetching">GPS ಸ್ಥಳ ಪತ್ತೆ ಮಾಡಲಾಗುತ್ತಿದೆ…</string>
+    <string name="location_unknown">ಸ್ಥಳದ ಅನುಮತಿ ಅಗತ್ಯವಿದೆ</string>
+    <string name="nearby_hospitals">ಹತ್ತಿರದ ಆಸ್ಪತ್ರೆಗಳು</string>
+    <string name="nearby_police">ಹತ್ತಿರದ ಪೊಲೀಸ್ ಠಾಣೆಗಳು</string>
+    <string name="nearby_pharmacies">24/7 ಮೆಡಿಕಲ್ ಸ್ಟೋರ್‌ಗಳು</string>
+    <string name="nearby_fire_stations">ಅಗ್ನಿಶಾಮಕ ಕೇಂದ್ರಗಳು</string>
+
+    <string name="copied_to_clipboard">%1$s ನಕಲಿಸಲಾಗಿದೆ</string>
+    <string name="sos_sms_sent">ನಿಮ್ಮ GPS ಸ್ಥಳದೊಂದಿಗೆ ತುರ್ತು SMS ಕಳುಹಿಸಲಾಗಿದೆ</string>
+    <string name="sos_countdown_msg">%1$d ಸೆಕೆಂಡುಗಳಲ್ಲಿ ತುರ್ತು SOS ಆರಂಭವಾಗುತ್ತದೆ…</string>
+    <string name="contact_added">ತುರ್ತು ಸಂಪರ್ಕ ಉಳಿಸಲಾಗಿದೆ</string>
+    <string name="contact_deleted">ಸಂಪರ್ಕ ಅಳಿಸಲಾಗಿದೆ</string>
+
+    <string name="settings_title">ಆ್ಯಪ್ ಮಾಹಿತಿ ಮತ್ತು ಭಾಷೆ</string>
+    <string name="about_title">ತುರ್ತು ಸಹಾಯ - ಭಾರತ</string>
+    <string name="about_version">ಆವೃತ್ತಿ 4.0 (v4)</string>
+    <string name="about_desc">ಭಾರತದ ನಾಗರಿಕರು ಮತ್ತು ಪ್ರಯಾಣಿಕರಿಗಾಗಿ ಸಿದ್ಧಪಡಿಸಿದ ಆಫ್‌ಲೈನ್ ತುರ್ತು ಸಹಾಯ ಆ್ಯಪ್. ತುರ್ತು ಸಂದರ್ಭದಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ಕಾಣಲು ಡಾರ್ಕ್ ವಿನ್ಯಾಸ.\n\nಎಲ್ಲಾ ಪ್ರಮುಖ ಸಂಖ್ಯೆಗಳು (112, 100, 101, 108, 1091, 1098, 1930) ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದೆಯೂ ಲಭ್ಯವಿವೆ.</string>
+    <string name="about_highlights_title">ಮುಖ್ಯಾಂಶಗಳು (ಆವೃತ್ತಿ 4.0)</string>
+    <string name="about_highlights_body">• 8 ಕೇಂದ್ರ ಸಚಿವಾಲಯಗಳ 47 ಅಖಿಲ ಭಾರತ ಸಹಾಯವಾಣಿಗಳು\n• 36 ರಾಜ್ಯಗಳು ಮತ್ತು UTಗಳ 9 ಇಲಾಖೆಗಳ ಮಾಹಿತಿ\n• 780+ ಜಿಲ್ಲೆಗಳಿಗೆ ಡೈನಾಮಿಕ್ STD ಕೋಡ್ ಮತ್ತು ಜಿಲ್ಲಾ ಪೋರ್ಟಲ್\n• 18 ಮೆಟ್ರೋ ಮತ್ತು 5 ಎಕ್ಸ್‌ಪ್ರೆಸ್‌ವೇ 24x7 ನಿಯಂತ್ರಣ ಕೊಠಡಿ\n• ಫೋನ್ ಸಂಪರ್ಕ ಆಯ್ಕೆ ಮತ್ತು GPS SMS ಸಹಿತ ICE ಸಂಪರ್ಕಗಳು\n• ಆಫ್‌ಲೈನ್ ಸೈರನ್, SOS ಟಾರ್ಚ್ ಮತ್ತು ಪ್ರಥಮ ಚಿಕಿತ್ಸೆ</string>
+    <string name="language_label">ಆ್ಯಪ್ ಭಾಷೆ (ಭಾರತೀಯ ನೋಟಿನ ಭಾಷೆಗಳು)</string>
+    <string name="language_hint">ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಮತ್ತು ಆ್ಯಪ್‌ಗೆ ಅನ್ವಯಿಸಲು \'ಮುಗಿದಿದೆ\' ಒತ್ತಿರಿ.</string>
+    <string name="action_done">ಮುಗಿದಿದೆ</string>
+
+    <string name="india_gps_ready">ಭಾರತ • GPS ಸಿದ್ಧ</string>
+    <string name="siren_short">ಸೈರನ್</string>
+    <string name="torch_short">ಟಾರ್ಚ್</string>
+    <string name="first_aid_title">ಆಫ್‌ಲೈನ್ ಪ್ರಥಮ ಚಿಕಿತ್ಸೆ</string>
+    <string name="first_aid_subtitle">ಸಿದ್ಧರಾಗಿರಿ, ಜೀವ ಉಳಿಸಿ. 100% ಆಫ್‌ಲೈನ್ ವೈದ್ಯಕೀಯ ಮಾರ್ಗದರ್ಶಿ.</string>
+    <string name="ice_title">ವೈಯಕ್ತಿಕ ICE ಸಂಪರ್ಕಗಳು</string>
+    <string name="ice_subtitle">ತುರ್ತು ಪರಿಸ್ಥಿತಿಯಲ್ಲಿ ನಿಮ್ಮ ನೇರ GPS ಸ್ಥಳದೊಂದಿಗೆ SOS ಸಂದೇಶವನ್ನು ಈ ಕುಟುಂಬ ಅಥವಾ ಸ್ನೇಹಿತರಿಗೆ ಕಳುಹಿಸಲಾಗುತ್ತದೆ.</string>
+    <string name="add_contact_short">ಸಂಪರ್ಕ ಸೇರಿಸಿ</string>
+    <string name="no_ice_contacts">ಇನ್ನೂ ಯಾವುದೇ ICE ಸಂಪರ್ಕ ಸೇರಿಸಿಲ್ಲ.</string>
+    <string name="no_ice_contacts_hint">ಕುಟುಂಬ ಅಥವಾ ಸ್ನೇಹಿತರನ್ನು ಸೇರಿಸಲು ಮೇಲಿನ \'ಸಂಪರ್ಕ ಸೇರಿಸಿ\' ಒತ್ತಿರಿ.</string>
+    <string name="nearby_subtitle">ಹತ್ತಿರದ ಪೊಲೀಸ್ ಠಾಣೆಗಳು, ಆಸ್ಪತ್ರೆಗಳು ಮತ್ತು ಇತರ ಸಹಾಯ ಸೇವೆಗಳನ್ನು ಹುಡುಕಿ.</string>
+    <string name="quick_access">ತ್ವರಿತ ಪ್ರವೇಶ</string>
+    <string name="nearby_hospitals_sub">ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆಗಳು, ಟ್ರಾಮಾ ಸೆಂಟರ್ ಮತ್ತು ICU</string>
+    <string name="nearby_police_sub">ಪೊಲೀಸ್ ಠಾಣೆಗಳು ಮತ್ತು ಟ್ರಾಫಿಕ್ ಪೋಸ್ಟ್‌ಗಳು</string>
+    <string name="nearby_pharmacies_sub">24 ಗಂಟೆಗಳ ಮೆಡಿಕಲ್ ಸ್ಟೋರ್‌ಗಳು</string>
+    <string name="nearby_fire_sub">ಅಗ್ನಿಶಾಮಕ ಠಾಣೆಗಳು ಮತ್ತು ರಕ್ಷಣಾ ಕೇಂದ್ರ</string>
+    <string name="cat_all">ಎಲ್ಲಾ ಸೇವೆಗಳು</string>
+    <string name="cat_police">ಪೊಲೀಸ್ ಮತ್ತು ಸುರಕ್ಷತೆ</string>
+    <string name="cat_medical">ವೈದ್ಯಕೀಯ ಮತ್ತು ಆರೋಗ್ಯ</string>
+    <string name="cat_disaster">ಅಗ್ನಿಶಾಮಕ ಮತ್ತು ವಿಪತ್ತು</string>
+    <string name="cat_women_child">ಮಹಿಳೆ ಮತ್ತು ಮಕ್ಕಳು</string>
+    <string name="cat_travel">ಹೆದ್ದಾರಿ ಮತ್ತು ರೈಲು</string>
+    <string name="cat_cyber">ಸೈಬರ್ ಮತ್ತು ಬ್ಯಾಂಕಿಂಗ್</string>
+    <string name="cat_utilities">ವಿದ್ಯುತ್ ಮತ್ತು ನಾಗರಿಕ</string>
+    <string name="cat_wildlife">ಅರಣ್ಯ ಮತ್ತು ವನ್ಯಜೀವಿ</string>
+</resources>

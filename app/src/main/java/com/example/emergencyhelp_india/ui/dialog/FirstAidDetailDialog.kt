@@ -4,9 +4,11 @@ import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import com.example.emergencyhelp_india.R
 import com.example.emergencyhelp_india.data.model.FirstAidGuide
 import com.example.emergencyhelp_india.databinding.DialogFirstAidDetailBinding
 import com.example.emergencyhelp_india.util.EmergencyActionHelper
+import com.example.emergencyhelp_india.util.LocalizedContentHelper
 import com.google.android.material.bottomsheet.BottomSheetDialogFragment
 
 class FirstAidDetailDialog(
@@ -29,11 +31,18 @@ class FirstAidDetailDialog(
         super.onViewCreated(view, savedInstanceState)
 
         binding.apply {
-            tvDetailTitle.text = guide.title
-            tvDetailHindiTitle.text = guide.hindiTitle
-            tvDetailSummary.text = guide.summary
+            val (title, subtitle, summary) =
+                LocalizedContentHelper.getFirstAidTexts(requireContext(), guide)
+            tvDetailTitle.text = title
+            if (!subtitle.isNullOrBlank()) {
+                tvDetailHindiTitle.visibility = View.VISIBLE
+                tvDetailHindiTitle.text = subtitle
+            } else {
+                tvDetailHindiTitle.visibility = View.GONE
+            }
+            tvDetailSummary.text = summary
 
-            btnDetailCallEmergency.text = "Call ${guide.emergencyNumber}"
+            btnDetailCallEmergency.text = "${getString(R.string.action_call)} ${guide.emergencyNumber}"
             btnDetailCallEmergency.setOnClickListener {
                 EmergencyActionHelper.dialNumber(requireContext(), guide.emergencyNumber)
             }
@@ -54,18 +63,21 @@ class FirstAidDetailDialog(
                 stepsText.append("${index + 1}. $step\n\n")
             }
             tvDetailSteps.text = stepsText.toString().trim()
+            EmergencyActionHelper.makeLinksClickable(tvDetailSteps)
 
             val dosText = StringBuilder()
             guide.dos.forEach { doItem ->
                 dosText.append("✔ $doItem\n\n")
             }
             tvDetailDos.text = dosText.toString().trim()
+            EmergencyActionHelper.makeLinksClickable(tvDetailDos)
 
             val dontsText = StringBuilder()
             guide.donts.forEach { dontItem ->
                 dontsText.append("✖ $dontItem\n\n")
             }
             tvDetailDonts.text = dontsText.toString().trim()
+            EmergencyActionHelper.makeLinksClickable(tvDetailDonts)
 
             btnDetailDismiss.setOnClickListener {
                 dismiss()

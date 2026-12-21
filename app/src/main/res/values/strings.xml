@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">Emergency Help - India</string>
     <string name="app_tagline">National Lifeline &amp; Personal Safety Network</string>
-    <string name="app_version_label">Version 3.0 (v3)</string>
-    <string name="app_version_name">v3.0</string>
+    <string name="app_version_label">Version 4.0 (v4)</string>
+    <string name="app_version_name">v4.0</string>
 
     <!-- Quick SOS -->
     <string name="sos_title">EMERGENCY SOS</string>
@@ -21,6 +21,15 @@
     <string name="category_cyber">Cyber Crime &amp; Fraud</string>
     <string name="category_travel">Highway &amp; Rail</string>
     <string name="category_disaster">Disaster &amp; Relief</string>
+    <string name="cat_all">All Services</string>
+    <string name="cat_police">Police &amp; Security</string>
+    <string name="cat_medical">Medical &amp; Health</string>
+    <string name="cat_disaster">Fire &amp; Disaster</string>
+    <string name="cat_women_child">Women &amp; Child</string>
+    <string name="cat_travel">Highways &amp; Rails</string>
+    <string name="cat_cyber">Cyber &amp; Banking</string>
+    <string name="cat_utilities">Utilities &amp; Civic</string>
+    <string name="cat_wildlife">Forest &amp; Wildlife</string>
 
     <!-- Master Directory Scope Switcher -->
     <string name="scope_national">All-India (47)</string>
@@ -79,8 +88,32 @@
     <string name="contact_added">Emergency contact saved</string>
     <string name="contact_deleted">Contact removed</string>
 
-    <!-- About Dialog -->
+    <!-- About / Settings Screen -->
+    <string name="settings_title">App Info &amp; Language</string>
     <string name="about_title">Emergency Help - India</string>
-    <string name="about_version">Version 3.0 (v3)</string>
+    <string name="about_version">Version 4.0 (v4)</string>
     <string name="about_desc">A dedicated offline-ready emergency assistance suite tailored for citizens and travelers in India. Engineered with a high-contrast dark interface for clarity and calmness in high-stress situations.\n\nAll critical numbers (112, 100, 101, 108, 1091, 1098, 1930) are pre-loaded and accessible with no internet required.</string>
+    <string name="about_highlights_title">Key Highlights (Version 4.0)</string>
+    <string name="about_highlights_body">• 47 All-India Helplines across 8 Union Ministries &amp; Categories\n• Complete State &amp; UT Directory: 36 States/UTs across 9 Departments\n• Dynamic STD Codes &amp; District Portals across 780+ Districts\n• 18 Metro Control Rooms &amp; 5 Expressways with 24x7 Patrol\n• High-Contrast Dark UI with Amber-Gold &amp; Crimson Accents\n• ICE Emergency Contacts with Phone Picker &amp; GPS SMS Beacon\n• Offline Siren Generator, SOS Torch Strobe &amp; First Aid Manual</string>
+    <string name="language_label">App Language (Indian Rupee Note Languages)</string>
+    <string name="language_hint">Select your preferred language and tap Done to apply across the entire app.</string>
+    <string name="action_done">Done</string>
+
+    <!-- Main UI Labels -->
+    <string name="india_gps_ready">India • GPS Ready</string>
+    <string name="siren_short">Siren</string>
+    <string name="torch_short">Torch</string>
+    <string name="first_aid_title">Offline First Aid Manual</string>
+    <string name="first_aid_subtitle">Be prepared. It saves lives. 100% offline medical protocols.</string>
+    <string name="ice_title">Personal ICE Contacts</string>
+    <string name="ice_subtitle">These trusted family members or friends will receive an immediate SOS text containing your live GPS location.</string>
+    <string name="add_contact_short">Add Contact</string>
+    <string name="no_ice_contacts">No ICE contacts saved yet.</string>
+    <string name="no_ice_contacts_hint">Tap \'Add Contact\' above to add your family or close friends.</string>
+    <string name="nearby_subtitle">Find nearby police stations, hospitals and other help services.</string>
+    <string name="quick_access">Quick Access</string>
+    <string name="nearby_hospitals_sub">Government civil hospitals, trauma centers &amp; ICU</string>
+    <string name="nearby_police_sub">Thanas, police stations &amp; traffic posts</string>
+    <string name="nearby_pharmacies_sub">24 hours medical stores &amp; emergency chemist</string>
+    <string name="nearby_fire_sub">City fire brigade stations &amp; rescue headquarters</string>
 </resources>

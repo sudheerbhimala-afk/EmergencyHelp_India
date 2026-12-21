@@ -6,7 +6,16 @@ import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.telephony.SmsManager
+import android.text.SpannableString
+import android.text.Spanned
+import android.text.method.LinkMovementMethod
+import android.text.style.URLSpan
+import android.text.util.Linkify
+import android.view.View
+import android.widget.TextView
 import android.widget.Toast
+import androidx.core.content.ContextCompat
+import com.example.emergencyhelp_india.BuildConfig
 import com.example.emergencyhelp_india.R
 import com.example.emergencyhelp_india.data.model.PersonalContact
 
@@ -32,7 +41,7 @@ object EmergencyActionHelper {
     }
 
     fun shareHelpline(context: Context, name: String, number: String, description: String) {
-        val shareText = "🚨 Emergency Helpline (India):\n$name: $number\n$description\n\nShared via Emergency Help - India (v2.0)"
+        val shareText = "🚨 Emergency Helpline (India):\n$name: $number\n$description\n\nShared via Emergency Help - India (v${BuildConfig.VERSION_NAME})"
         val sendIntent = Intent().apply {
             action = Intent.ACTION_SEND
             putExtra(Intent.EXTRA_TEXT, shareText)
@@ -56,7 +65,7 @@ object EmergencyActionHelper {
             "Location unavailable at this moment."
         }
 
-        val message = "🚨 EMERGENCY SOS! I need immediate help! $locationPart - Sent via Emergency Help - India v2"
+        val message = "🚨 EMERGENCY SOS! I need immediate help! $locationPart - Sent via Emergency Help - India v${BuildConfig.VERSION_NAME}"
 
         var sentCount = 0
         try {
@@ -120,5 +129,45 @@ object EmergencyActionHelper {
         } catch (e: Exception) {
             Toast.makeText(context, "Cannot open browser: ${e.message}", Toast.LENGTH_SHORT).show()
         }
+    }
+
+    fun makeLinksClickable(textView: TextView) {
+        val text = textView.text?.toString().orEmpty()
+        if (text.isBlank() || text.contains("[district]")) {
+            textView.movementMethod = null
+            return
+        }
+        val spannable = SpannableString(text)
+        Linkify.addLinks(spannable, Linkify.WEB_URLS or Linkify.EMAIL_ADDRESSES)
+        val spans = spannable.getSpans(0, spannable.length, URLSpan::class.java)
+        if (spans.isEmpty()) {
+            textView.movementMethod = null
+            return
+        }
+        for (span in spans) {
+            val start = spannable.getSpanStart(span)
+            val end = spannable.getSpanEnd(span)
+            val url = span.url
+            spannable.removeSpan(span)
+            spannable.setSpan(object : URLSpan(url) {
+                override fun onClick(widget: View) {
+                    if (url.startsWith("mailto:", ignoreCase = true)) {
+                        try {
+                            val emailIntent = Intent(Intent.ACTION_SENDTO, Uri.parse(url)).apply {
+                                flags = Intent.FLAG_ACTIVITY_NEW_TASK
+                            }
+                            widget.context.startActivity(emailIntent)
+                        } catch (e: Exception) {
+                            Toast.makeText(widget.context, "No email app available", Toast.LENGTH_SHORT).show()
+                        }
+                    } else {
+                        openWebUrl(widget.context, url)
+                    }
+                }
+            }, start, end, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+        }
+        textView.text = spannable
+        textView.movementMethod = LinkMovementMethod.getInstance()
+        textView.setLinkTextColor(ContextCompat.getColor(textView.context, R.color.accent_saffron))
     }
 }

@@ -30,7 +30,7 @@ object FirstAidRepository {
                 "Do NOT perform rescue breaths if you are not trained; hands-only compressions are vital."
             ),
             iconRes = R.drawable.ic_ambulance,
-            videoUrl = "https://www.youtube.com/watch?v=pk53b_eweyA",
+            videoUrl = "https://www.youtube.com/watch?v=M4ACYp75mjU",
             videoTitle = "Watch CPR Video Guide (Hands-Only CPR Demo)"
         ),
         FirstAidGuide(
@@ -82,7 +82,7 @@ object FirstAidRepository {
                 "Do NOT apply ice, herbal remedies, potassium permanganate, or electric shock."
             ),
             iconRes = R.drawable.ic_warning,
-            videoUrl = "https://www.youtube.com/watch?v=p4vWbYwG750",
+            videoUrl = "https://www.youtube.com/watch?v=DFFzJIy-ak8",
             videoTitle = "Watch Snake Bite First Aid Guide (St John Ambulance)"
         ),
         FirstAidGuide(
@@ -108,7 +108,7 @@ object FirstAidRepository {
                 "Do NOT loosen or remove tourniquet once placed except by trained doctors."
             ),
             iconRes = R.drawable.ic_first_aid,
-            videoUrl = "https://www.youtube.com/watch?v=NxO5LhppPFE",
+            videoUrl = "https://www.youtube.com/watch?v=p9KHec6xfuw",
             videoTitle = "Watch Severe Bleeding First Aid Guide (St John Ambulance)"
         ),
         FirstAidGuide(
@@ -159,7 +159,7 @@ object FirstAidRepository {
                 "Do NOT peel away clothing stuck to charred skin."
             ),
             iconRes = R.drawable.ic_fire,
-            videoUrl = "https://www.youtube.com/watch?v=EaJmzB8YgS0",
+            videoUrl = "https://www.youtube.com/watch?v=dQozahCH8IE",
             videoTitle = "Watch Burns & Scalds First Aid Guide (St John Ambulance)"
         ),
         FirstAidGuide(
@@ -185,7 +185,7 @@ object FirstAidRepository {
                 "Do NOT suture the bite wound immediately unless strictly required."
             ),
             iconRes = R.drawable.ic_shield,
-            videoUrl = "https://www.youtube.com/watch?v=0tWwQ0oWkX0",
+            videoUrl = "https://www.youtube.com/watch?v=lYQP0oX8zaU",
             videoTitle = "Watch Animal & Dog Bite First Aid Guide (WHO / Mayo Clinic)"
         ),
         FirstAidGuide(
@@ -210,7 +210,7 @@ object FirstAidRepository {
                 "Do NOT use damp wood, metal rods, or wet ropes."
             ),
             iconRes = R.drawable.ic_warning,
-            videoUrl = "https://www.youtube.com/watch?v=1oW_lQ2h4-w",
+            videoUrl = "https://www.youtube.com/shorts/2JIDRqzy0Wk",
             videoTitle = "Watch Electric Shock First Aid Guide (St John Ambulance)"
         )
     )

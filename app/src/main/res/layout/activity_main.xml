@@ -80,21 +80,21 @@
                     android:layout_marginTop="2dp"
                     android:ellipsize="end"
                     android:maxLines="1"
-                    android:text="India • GPS Ready"
+                    android:text="@string/india_gps_ready"
                     android:textColor="@color/text_secondary"
                     android:textSize="12sp" />
             </LinearLayout>
 
-            <!-- About App Button (Theme toggle removed for V3 dark-only) -->
+            <!-- Settings & Language Button -->
             <ImageButton
                 android:id="@+id/btnAboutApp"
                 android:layout_width="38dp"
                 android:layout_height="38dp"
                 android:background="@drawable/bg_neu_circle_btn_selector"
-                android:contentDescription="About App"
+                android:contentDescription="@string/settings_title"
                 android:padding="8dp"
                 android:scaleType="fitCenter"
-                android:src="@drawable/ic_info"
+                android:src="@drawable/ic_settings"
                 app:tint="@color/text_primary" />
         </LinearLayout>
 
@@ -213,7 +213,7 @@
                                             android:layout_width="wrap_content"
                                             android:layout_height="wrap_content"
                                             android:layout_marginStart="4dp"
-                                            android:text="Siren"
+                                            android:text="@string/siren_short"
                                             android:textColor="@color/text_primary"
                                             android:textSize="11sp"
                                             android:textStyle="bold" />
@@ -245,7 +245,7 @@
                                             android:layout_width="wrap_content"
                                             android:layout_height="wrap_content"
                                             android:layout_marginStart="4dp"
-                                            android:text="Torch"
+                                            android:text="@string/torch_short"
                                             android:textColor="@color/text_primary"
                                             android:textSize="11sp"
                                             android:textStyle="bold" />
@@ -465,7 +465,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Offline First Aid Manual"
+                            android:text="@string/first_aid_title"
                             android:textColor="@color/white"
                             android:textSize="16sp"
                             android:textStyle="bold" />
@@ -475,7 +475,7 @@
                             android:layout_height="wrap_content"
                             android:layout_marginTop="3dp"
                             android:lineSpacingExtra="2dp"
-                            android:text="Be prepared. It saves lives. 100% offline medical protocols."
+                            android:text="@string/first_aid_subtitle"
                             android:textColor="@color/text_secondary"
                             android:textSize="12sp" />
                     </LinearLayout>
@@ -538,7 +538,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Personal ICE Contacts"
+                                android:text="@string/ice_title"
                                 android:textColor="@color/white"
                                 android:textSize="16sp"
                                 android:textStyle="bold" />
@@ -548,7 +548,7 @@
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="3dp"
                                 android:lineSpacingExtra="2dp"
-                                android:text="These trusted family members or friends will receive an immediate SOS text containing your live GPS location."
+                                android:text="@string/ice_subtitle"
                                 android:textColor="@color/text_secondary"
                                 android:textSize="12sp" />
                         </LinearLayout>
@@ -570,7 +570,7 @@
                             android:background="@drawable/bg_neu_btn_dark"
                             android:drawableStart="@drawable/ic_add"
                             android:drawableTint="@color/white"
-                            android:text="Add Contact"
+                            android:text="@string/add_contact_short"
                             android:textAllCaps="false"
                             android:textColor="@color/white"
                             android:textSize="13sp"
@@ -586,7 +586,7 @@
                             android:background="@drawable/bg_neu_btn_saffron"
                             android:drawableStart="@drawable/ic_sos"
                             android:drawableTint="@color/black"
-                            android:text="Send SOS SMS"
+                            android:text="@string/action_send_sms"
                             android:textAllCaps="false"
                             android:textColor="@color/black"
                             android:textSize="13sp"
@@ -624,7 +624,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="16dp"
                         android:gravity="center"
-                        android:text="No ICE contacts saved yet."
+                        android:text="@string/no_ice_contacts"
                         android:textColor="@color/white"
                         android:textSize="16sp"
                         android:textStyle="bold" />
@@ -634,7 +634,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="6dp"
                         android:gravity="center"
-                        android:text="Tap 'Add Contact' above to add your family or close friends."
+                        android:text="@string/no_ice_contacts_hint"
                         android:textColor="@color/text_secondary"
                         android:textSize="13sp" />
                 </LinearLayout>
@@ -696,7 +696,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="10dp"
                         android:gravity="center"
-                        android:text="Find nearby police stations, hospitals and other help services."
+                        android:text="@string/nearby_subtitle"
                         android:textColor="@color/text_secondary"
                         android:textSize="13sp" />
                 </LinearLayout>
@@ -706,7 +706,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginStart="16dp"
                     android:layout_marginBottom="10dp"
-                    android:text="Quick Access"
+                    android:text="@string/quick_access"
                     android:textColor="@color/white"
                     android:textSize="15sp"
                     android:textStyle="bold" />
@@ -769,7 +769,7 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="2dp"
-                                    android:text="Government civil hospitals, trauma centers &amp; ICU"
+                                    android:text="@string/nearby_hospitals_sub"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="12sp" />
                             </LinearLayout>
@@ -827,7 +827,7 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="2dp"
-                                    android:text="Thanas, police stations &amp; traffic posts"
+                                    android:text="@string/nearby_police_sub"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="12sp" />
                             </LinearLayout>
@@ -885,7 +885,7 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="2dp"
-                                    android:text="24 hours medical stores &amp; emergency chemist"
+                                    android:text="@string/nearby_pharmacies_sub"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="12sp" />
                             </LinearLayout>
@@ -943,7 +943,7 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="2dp"
-                                    android:text="City fire brigade stations &amp; rescue headquarters"
+                                    android:text="@string/nearby_fire_sub"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="12sp" />
                             </LinearLayout>

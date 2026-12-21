@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">అత్యవసర సహాయం - భారత్</string>
+    <string name="app_tagline">జాతీయ హెల్ప్‌లైన్ &amp; వ్యక్తిగత భద్రతా నెట్‌వర్క్</string>
+    <string name="app_version_label">వెర్షన్ 4.0 (v4)</string>
+    <string name="app_version_name">v4.0</string>
+
+    <string name="sos_title">అత్యవసర SOS</string>
+    <string name="sos_sub">112 కాల్ &amp; GPS సందేశం కోసం వెంటనే ట్యాప్ చేయండి</string>
+    <string name="sos_calling_112">112కు కాల్ చేస్తోంది…</string>
+    <string name="sos_beacon_active">SOS అలర్ట్ యాక్టివ్‌గా ఉంది</string>
+    <string name="sos_alarm_toggle">సైరన్ అలారం</string>
+    <string name="sos_strobe_toggle">SOS ఫ్లాష్ లైట్</string>
+
+    <string name="search_hint">హెల్ప్‌లైన్, రాష్ట్రం, నగరం లేదా సేవను వెతకండి…</string>
+    <string name="category_all">అన్ని సేవలు</string>
+    <string name="category_police">పోలీస్ &amp; భద్రత</string>
+    <string name="category_medical">వైద్యం &amp; అంబులెన్స్</string>
+    <string name="category_women">మహిళలు &amp; పిల్లలు</string>
+    <string name="category_cyber">సైబర్ నేరాలు</string>
+    <string name="category_travel">హైవే &amp; రైల్వే</string>
+    <string name="category_disaster">విపత్తు సహాయం</string>
+
+    <string name="scope_national">భారతదేశం (47)</string>
+    <string name="scope_states">రాష్ట్రాలు &amp; UTలు (36)</string>
+    <string name="scope_metros">మెట్రోలు &amp; ఎక్స్‌ప్రెస్‌వేలు (23)</string>
+
+    <string name="universal_formula_badge">సార్వత్రిక జిల్లా ప్రమాణం (780+ జిల్లాలు)</string>
+    <string name="universal_formula_title">జిల్లా డయలింగ్ ప్రమాణం</string>
+    <string name="universal_formula_desc">భారతదేశంలోని ఏ జిల్లాకైనా: విపత్తు నియంత్రణకు &lt;STD కోడ్&gt; + 1077 లేదా జిల్లా పోలీసులకు &lt;STD కోడ్&gt; + 100 డయల్ చేయండి.</string>
+    <string name="dept_police">పోలీస్</string>
+    <string name="dept_ambulance">అంబులెన్స్</string>
+    <string name="dept_fire">అగ్నిమాపక</string>
+    <string name="dept_disaster">విపత్తు (SEOC)</string>
+    <string name="dept_highway">హైవే పెట్రోల్</string>
+    <string name="dept_electricity">విద్యుత్ శాఖ</string>
+    <string name="dept_women_child">మహిళలు &amp; పిల్లలు</string>
+    <string name="dept_forest_cm">అటవీ / CM సహాయం</string>
+    <string name="dept_portal">అధికారిక పోర్టల్</string>
+    <string name="action_open">పోర్టల్</string>
+
+    <string name="tab_helplines">హెల్ప్‌లైన్లు</string>
+    <string name="tab_first_aid">ప్రథమ చికిత్స</string>
+    <string name="tab_contacts">ICE కాంటాక్ట్స్</string>
+    <string name="tab_nearby">సమీప సహాయం</string>
+
+    <string name="action_call">కాల్</string>
+    <string name="action_copy">కాపీ</string>
+    <string name="action_share">షేర్</string>
+    <string name="action_cancel">రద్దు</string>
+    <string name="action_save">సేవ్</string>
+    <string name="action_delete">తొలగించు</string>
+    <string name="action_add_contact">అత్యవసర కాంటాక్ట్ జోడించు</string>
+    <string name="action_send_sms">SOS SMS పంపు</string>
+
+    <string name="location_fetching">GPS లొకేషన్ గుర్తిస్తోంది…</string>
+    <string name="location_unknown">లొకేషన్ అనుమతి అవసరం</string>
+    <string name="nearby_hospitals">సమీప ఆసుపత్రులు వెతకండి</string>
+    <string name="nearby_police">సమీప పోలీస్ స్టేషన్లు వెతకండి</string>
+    <string name="nearby_pharmacies">24/7 మందుల షాపులు వెతకండి</string>
+    <string name="nearby_fire_stations">అగ్నిమాపక కేంద్రాలు వెతకండి</string>
+
+    <string name="copied_to_clipboard">%1$s క్లిప్‌బోర్డ్‌కు కాపీ చేయబడింది</string>
+    <string name="sos_sms_sent">మీ GPS లొకేషన్‌తో అత్యవసర SMS పంపబడింది</string>
+    <string name="sos_countdown_msg">%1$d సెకన్లలో అత్యవసర SOS ప్రారంభమవుతుంది…</string>
+    <string name="contact_added">అత్యవసర కాంటాక్ట్ సేవ్ చేయబడింది</string>
+    <string name="contact_deleted">కాంటాక్ట్ తొలగించబడింది</string>
+
+    <string name="settings_title">యాప్ వివరాలు &amp; భాష</string>
+    <string name="about_title">అత్యవసర సహాయం - భారత్</string>
+    <string name="about_version">వెర్షన్ 4.0 (v4)</string>
+    <string name="about_desc">భారతదేశంలోని పౌరులు మరియు ప్రయాణికుల కోసం ప్రత్యేకంగా రూపొందించిన ఆఫ్‌లైన్ అత్యవసర సహాయ యాప్. క్లిష్ట పరిస్థితుల్లో స్పష్టంగా కనిపించేలా డార్క్ ఇంటర్‌ఫేస్‌తో తయారు చేయబడింది.\n\nఅన్ని ముఖ్యమైన నంబర్లు (112, 100, 101, 108, 1091, 1098, 1930) ఇంటర్నెట్ లేకుండానే పనిచేస్తాయి.</string>
+    <string name="about_highlights_title">ముఖ్య విశేషాలు (వెర్షన్ 4.0)</string>
+    <string name="about_highlights_body">• 8 కేంద్ర మంత్రిత్వ శాఖల 47 అఖిల భారత హెల్ప్‌లైన్లు\n• 36 రాష్ట్రాలు &amp; UTల 9 విభాగాల డైరెక్టరీ\n• 780+ జిల్లాలకు డైనమిక్ STD కోడ్‌లు &amp; జిల్లా పోర్టల్స్\n• 18 మెట్రోలు &amp; 5 ఎక్స్‌ప్రెస్‌వేల 24x7 కంట్రోల్ రూమ్‌లు\n• ఫోన్ కాంటాక్ట్ పికర్ &amp; GPS SMS తో ICE కాంటాక్ట్స్\n• ఆఫ్‌లైన్ సైరన్, SOS టార్చ్ &amp; ప్రథమ చికిత్స గైడ్</string>
+    <string name="language_label">యాప్ భాష (భారతీయ రూపాయి నోటు భాషలు)</string>
+    <string name="language_hint">మీకు నచ్చిన భాషను ఎంచుకుని, యాప్ అంతటా మార్చడానికి \'పూర్తయింది\' నొక్కండి.</string>
+    <string name="action_done">పూర్తయింది</string>
+
+    <string name="india_gps_ready">భారత్ • GPS సిద్ధం</string>
+    <string name="siren_short">సైరన్</string>
+    <string name="torch_short">టార్చ్</string>
+    <string name="first_aid_title">ఆఫ్‌లైన్ ప్రథమ చికిత్స</string>
+    <string name="first_aid_subtitle">సిద్ధంగా ఉండండి, ప్రాణాలు కాపాడండి. 100% ఆఫ్‌లైన్ వైద్య సూచనలు.</string>
+    <string name="ice_title">వ్యక్తిగత ICE కాంటాక్ట్స్</string>
+    <string name="ice_subtitle">అత్యవసర సమయంలో మీ లైవ్ GPS లొకేషన్‌తో కూడిన SOS సందేశం ఈ కుటుంబ సభ్యులు లేదా మిత్రులకు పంపబడుతుంది.</string>
+    <string name="add_contact_short">కాంటాక్ట్ జోడించు</string>
+    <string name="no_ice_contacts">ఇంకా ICE కాంటాక్ట్స్ జోడించలేదు.</string>
+    <string name="no_ice_contacts_hint">కుటుంబ సభ్యులు లేదా మిత్రులను జోడించడానికి పైన \'కాంటాక్ట్ జోడించు\' నొక్కండి.</string>
+    <string name="nearby_subtitle">సమీపంలోని పోలీస్ స్టేషన్లు, ఆసుపత్రులు మరియు ఇతర సహాయ సేవలను కనుగొనండి.</string>
+    <string name="quick_access">త్వరిత సేవలు</string>
+    <string name="nearby_hospitals_sub">ప్రభుత్వ ఆసుపత్రులు, ట్రామా సెంటర్లు &amp; ICU</string>
+    <string name="nearby_police_sub">పోలీస్ స్టేషన్లు &amp; ట్రాఫిక్ పోస్టులు</string>
+    <string name="nearby_pharmacies_sub">24 గంటలు తెరిచి ఉండే మందుల షాపులు</string>
+    <string name="nearby_fire_sub">అగ్నిమాపక కేంద్రాలు &amp; రక్షణ ప్రధాన కార్యాలయాలు</string>
+    <string name="cat_all">అన్ని సేవలు</string>
+    <string name="cat_police">పోలీస్ &amp; భద్రత</string>
+    <string name="cat_medical">వైద్యం &amp; ఆరోగ్యం</string>
+    <string name="cat_disaster">అగ్నిమాపక &amp; విపత్తు</string>
+    <string name="cat_women_child">మహిళలు &amp; పిల్లలు</string>
+    <string name="cat_travel">హైవేలు &amp; రైళ్లు</string>
+    <string name="cat_cyber">సైబర్ &amp; బ్యాంకింగ్</string>
+    <string name="cat_utilities">విద్యుత్ &amp; పౌర సేవలు</string>
+    <string name="cat_wildlife">అటవీ &amp; వన్యప్రాణి</string>
+</resources>

@@ -30,7 +30,7 @@ class CategoryChipAdapter(
         val category = categories[position]
         val isSelected = category == selectedCategory
 
-        holder.binding.tvChip.text = category.displayName
+        holder.binding.tvChip.text = holder.itemView.context.getString(category.labelRes)
         if (isSelected) {
             holder.binding.tvChip.setBackgroundResource(R.drawable.bg_neu_pill_selected)
             holder.binding.tvChip.setTextColor(

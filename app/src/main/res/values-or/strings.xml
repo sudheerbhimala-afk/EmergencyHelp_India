@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">ଜରୁରୀକାଳୀନ ସହାୟତା - ଭାରତ</string>
+    <string name="app_tagline">ଜାତୀୟ ହେଲ୍ପଲାଇନ୍ ଏବଂ ବ୍ୟକ୍ତିଗତ ସୁରକ୍ଷା</string>
+    <string name="app_version_label">ସଂସ୍କରଣ 4.0 (v4)</string>
+    <string name="app_version_name">v4.0</string>
+
+    <string name="sos_title">ଜରୁରୀ SOS</string>
+    <string name="sos_sub">112 କଲ୍ ଏବଂ GPS ସନ୍ଦେଶ ପାଇଁ ତୁରନ୍ତ ଟ୍ୟାପ୍ କରନ୍ତୁ</string>
+    <string name="sos_calling_112">112କୁ କଲ୍ କରାଯାଉଛି…</string>
+    <string name="sos_beacon_active">SOS ସତର୍କତା ସକ୍ରିୟ ଅଛି</string>
+    <string name="sos_alarm_toggle">ସାଇରନ୍ ଆଲାର୍ମ</string>
+    <string name="sos_strobe_toggle">SOS ଫ୍ଲାସ୍ ଲାଇଟ୍</string>
+
+    <string name="search_hint">ହେଲ୍ପଲାଇନ୍, ରାଜ୍ୟ, ସହର କିମ୍ବା ସେବା ଖୋଜନ୍ତୁ…</string>
+    <string name="category_all">ସମସ୍ତ ସେବା</string>
+    <string name="category_police">ପୋଲିସ୍ ଏବଂ ସୁରକ୍ଷା</string>
+    <string name="category_medical">ଚିକିତ୍ସା ଏବଂ ଆମ୍ବୁଲାନ୍ସ</string>
+    <string name="category_women">ମହିଳା ଏବଂ ଶିଶୁ</string>
+    <string name="category_cyber">ସାଇବର ଅପରାଧ</string>
+    <string name="category_travel">ରାଜପଥ ଏବଂ ରେଳ</string>
+    <string name="category_disaster">ବିପର୍ଯ୍ୟୟ ସହାୟତା</string>
+
+    <string name="scope_national">ସର୍ବଭାରତୀୟ (47)</string>
+    <string name="scope_states">ରାଜ୍ୟ ଏବଂ UT (36)</string>
+    <string name="scope_metros">ମେଟ୍ରୋ ଏବଂ ଏକ୍ସପ୍ରେସୱେ (23)</string>
+
+    <string name="universal_formula_badge">ସାର୍ବଜନୀନ ଜିଲ୍ଲା ମାନକ (780+ ଜିଲ୍ଲା)</string>
+    <string name="universal_formula_title">ଜିଲ୍ଲା ଡାଏଲିଂ ମାନକ</string>
+    <string name="universal_formula_desc">ଭାରତର ଯେକୌଣସି ଜିଲ୍ଲା ପାଇଁ: ବିପର୍ଯ୍ୟୟ ନିୟନ୍ତ୍ରଣ ପାଇଁ &lt;STD କୋଡ୍&gt; + 1077 କିମ୍ବା ଜିଲ୍ଲା ପୋଲିସ୍ ପାଇଁ &lt;STD କୋଡ୍&gt; + 100 ଡାଏଲ୍ କରନ୍ତୁ।</string>
+    <string name="dept_police">ପୋଲିସ୍</string>
+    <string name="dept_ambulance">ଆମ୍ବୁଲାନ୍ସ</string>
+    <string name="dept_fire">ଅଗ୍ନିଶମ</string>
+    <string name="dept_disaster">ବିପର୍ଯ୍ୟୟ (SEOC)</string>
+    <string name="dept_highway">ରାଜପଥ ପାଟ୍ରୋଲ୍</string>
+    <string name="dept_electricity">ବିଦ୍ୟୁତ୍ ବିଭାଗ</string>
+    <string name="dept_women_child">ମହିଳା ଏବଂ ଶିଶୁ</string>
+    <string name="dept_forest_cm">ଜଙ୍ଗଲ / CM ସହାୟତା</string>
+    <string name="dept_portal">ସରକାରୀ ପୋର୍ଟାଲ୍</string>
+    <string name="action_open">ପୋର୍ଟାଲ୍</string>
+
+    <string name="tab_helplines">ହେଲ୍ପଲାଇନ୍</string>
+    <string name="tab_first_aid">ପ୍ରାଥମିକ ଚିକିତ୍ସା</string>
+    <string name="tab_contacts">ICE ଯୋଗାଯୋଗ</string>
+    <string name="tab_nearby">ନିକଟସ୍ଥ ସହାୟତା</string>
+
+    <string name="action_call">କଲ୍</string>
+    <string name="action_copy">କପି</string>
+    <string name="action_share">ସେୟାର୍</string>
+    <string name="action_cancel">ବାତିଲ୍</string>
+    <string name="action_save">ସେଭ୍</string>
+    <string name="action_delete">ହଟାନ୍ତୁ</string>
+    <string name="action_add_contact">ଜରୁରୀ ଯୋଗାଯୋଗ ଯୋଡ଼ନ୍ତୁ</string>
+    <string name="action_send_sms">SOS SMS ପଠାନ୍ତୁ</string>
+
+    <string name="location_fetching">GPS ସ୍ଥାନ ଖୋଜାଯାଉଛି…</string>
+    <string name="location_unknown">ସ୍ଥାନ ଅନୁମତି ଆବଶ୍ୟକ</string>
+    <string name="nearby_hospitals">ନିକଟସ୍ଥ ଡାକ୍ତରଖାନା ଖୋଜନ୍ତୁ</string>
+    <string name="nearby_police">ନିକଟସ୍ଥ ଥାନା ଖୋଜନ୍ତୁ</string>
+    <string name="nearby_pharmacies">24/7 ଔଷଧ ଦୋକାନ ଖୋଜନ୍ତୁ</string>
+    <string name="nearby_fire_stations">ଅଗ୍ନିଶମ କେନ୍ଦ୍ର ଖୋଜନ୍ତୁ</string>
+
+    <string name="copied_to_clipboard">%1$s କ୍ଲିପ୍‌ବୋର୍ଡକୁ କପି ହେଲା</string>
+    <string name="sos_sms_sent">ଆପଣଙ୍କ GPS ସ୍ଥାନ ସହିତ ଜରୁରୀ SMS ପଠାଗଲା</string>
+    <string name="sos_countdown_msg">%1$d ସେକେଣ୍ଡରେ ଜରୁରୀ SOS ଆରମ୍ଭ ହେବ…</string>
+    <string name="contact_added">ଜରୁରୀ ଯୋଗାଯୋଗ ସେଭ୍ ହେଲା</string>
+    <string name="contact_deleted">ଯୋଗାଯୋଗ ହଟାଗଲା</string>
+
+    <string name="settings_title">ଆପ୍ ସୂଚନା ଏବଂ ଭାଷା</string>
+    <string name="about_title">ଜରୁରୀକାଳୀନ ସହାୟତା - ଭାରତ</string>
+    <string name="about_version">ସଂସ୍କରଣ 4.0 (v4)</string>
+    <string name="about_desc">ଭାରତର ନାଗରିକ ଏବଂ ଯାତ୍ରୀମାନଙ୍କ ପାଇଁ ପ୍ରସ୍ତୁତ ଅଫଲାଇନ୍ ଜରୁରୀ ସହାୟତା ଆପ୍। ସଙ୍କଟ ସମୟରେ ସ୍ପଷ୍ଟ ଦେଖାଯିବା ପାଇଁ ଡାର୍କ ଡିଜାଇନ୍।\n\nସମସ୍ତ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ନମ୍ବର (112, 100, 101, 108, 1091, 1098, 1930) ଇଣ୍ଟରନେଟ୍ ବିନା ମଧ୍ୟ ଉପଲବ୍ଧ।</string>
+    <string name="about_highlights_title">ମୁଖ୍ୟ ବୈଶିଷ୍ଟ୍ୟ (ସଂସ୍କରଣ 4.0)</string>
+    <string name="about_highlights_body">• 8ଟି କେନ୍ଦ୍ର ମନ୍ତ୍ରଣାଳୟର 47ଟି ସର୍ବଭାରତୀୟ ହେଲ୍ପଲାଇନ୍\n• 36ଟି ରାଜ୍ୟ ଏବଂ UTର 9ଟି ବିଭାଗର ତାଲିକା\n• 780+ ଜିଲ୍ଲା ପାଇଁ ଡାଇନାମିକ୍ STD କୋଡ୍ ଏବଂ ଜିଲ୍ଲା ପୋର୍ଟାଲ୍\n• 18ଟି ମେଟ୍ରୋ ଏବଂ 5ଟି ଏକ୍ସପ୍ରେସୱେ କଣ୍ଟ୍ରୋଲ୍ ରୁମ୍\n• ଫୋନ୍ କଣ୍ଟାକ୍ଟ ପିକର୍ ଏବଂ GPS SMS ସହ ICE ଯୋଗାଯୋଗ\n• ଅଫଲାଇନ୍ ସାଇରନ୍, SOS ଟର୍ଚ୍ଚ ଏବଂ ପ୍ରାଥମିକ ଚିକିତ୍ସା</string>
+    <string name="language_label">ଆପ୍ ଭାଷା (ଭାରତୀୟ ଟଙ୍କା ନୋଟର ଭାଷାସମୂହ)</string>
+    <string name="language_hint">ଆପଣଙ୍କ ପସନ୍ଦର ଭାଷା ବାଛନ୍ତୁ ଏବଂ ସମଗ୍ର ଆପ୍‌ରେ ଲାଗୁ କରିବାକୁ \'ସମ୍ପୂର୍ଣ୍ଣ\' ଟ୍ୟାପ୍ କରନ୍ତୁ।</string>
+    <string name="action_done">ସମ୍ପୂର୍ଣ୍ଣ</string>
+
+    <string name="india_gps_ready">ଭାରତ • GPS ପ୍ରସ୍ତୁତ</string>
+    <string name="siren_short">ସାଇରନ୍</string>
+    <string name="torch_short">ଟର୍ଚ୍ଚ</string>
+    <string name="first_aid_title">ଅଫଲାଇନ୍ ପ୍ରାଥମିକ ଚିକିତ୍ସା</string>
+    <string name="first_aid_subtitle">ପ୍ରସ୍ତୁତ ରୁହନ୍ତୁ, ଜୀବନ ବଞ୍ଚାନ୍ତୁ। 100% ଅଫଲାଇନ୍ ଚିକିତ୍ସା ନିୟମ।</string>
+    <string name="ice_title">ବ୍ୟକ୍ତିଗତ ICE ଯୋଗାଯୋଗ</string>
+    <string name="ice_subtitle">ଜରୁରୀ ପରିସ୍ଥିତିରେ ଆପଣଙ୍କ ଲାଇଭ୍ GPS ସ୍ଥାନ ସହ ତୁରନ୍ତ SOS ସନ୍ଦେଶ ଏହି ପରିବାର କିମ୍ବା ବନ୍ଧୁମାନଙ୍କୁ ପଠାଯିବ।</string>
+    <string name="add_contact_short">ଯୋଗାଯୋଗ ଯୋଡ଼ନ୍ତୁ</string>
+    <string name="no_ice_contacts">ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ICE ଯୋଗାଯୋଗ ଯୋଡ଼ାଯାଇ ନାହିଁ।</string>
+    <string name="no_ice_contacts_hint">ପରିବାର କିମ୍ବା ବନ୍ଧୁଙ୍କୁ ଯୋଡ଼ିବାକୁ ଉପରେ \'ଯୋଗାଯୋଗ ଯୋଡ଼ନ୍ତୁ\' ଟ୍ୟାପ୍ କରନ୍ତୁ।</string>
+    <string name="nearby_subtitle">ନିକଟସ୍ଥ ଥାନା, ଡାକ୍ତରଖାନା ଏବଂ ଅନ୍ୟାନ୍ୟ ସହାୟତା ସେବା ଖୋଜନ୍ତୁ।</string>
+    <string name="quick_access">ତ୍ୱରିତ ପ୍ରବେଶ</string>
+    <string name="nearby_hospitals_sub">ସରକାରୀ ଡାକ୍ତରଖାନା, ଟ୍ରମା ସେଣ୍ଟର ଏବଂ ICU</string>
+    <string name="nearby_police_sub">ଥାନା, ପୋଲିସ୍ ଫାଣ୍ଡି ଏବଂ ଟ୍ରାଫିକ୍ ପୋଷ୍ଟ</string>
+    <string name="nearby_pharmacies_sub">24 ଘଣ୍ଟା ଖୋଲା ମେଡିକାଲ୍ ଷ୍ଟୋର୍</string>
+    <string name="nearby_fire_sub">ଅଗ୍ନିଶମ କେନ୍ଦ୍ର ଏବଂ ଉଦ୍ଧାର ମୁଖ୍ୟାଳୟ</string>
+    <string name="cat_all">ସମସ୍ତ ସେବା</string>
+    <string name="cat_police">ପୋଲିସ୍ ଏବଂ ସୁରକ୍ଷା</string>
+    <string name="cat_medical">ଚିକିତ୍ସା ଏବଂ ସ୍ୱାସ୍ଥ୍ୟ</string>
+    <string name="cat_disaster">ଅଗ୍ନିଶମ ଏବଂ ବିପର୍ଯ୍ୟୟ</string>
+    <string name="cat_women_child">ମହିଳା ଏବଂ ଶିଶୁ</string>
+    <string name="cat_travel">ରାଜପଥ ଏବଂ ରେଳ</string>
+    <string name="cat_cyber">ସାଇବର ଏବଂ ବ୍ୟାଙ୍କିଙ୍ଗ୍</string>
+    <string name="cat_utilities">ନାଗରିକ ସେବା</string>
+    <string name="cat_wildlife">ଜଙ୍ଗଲ ଏବଂ ବନ୍ୟପ୍ରାଣୀ</string>
+</resources>

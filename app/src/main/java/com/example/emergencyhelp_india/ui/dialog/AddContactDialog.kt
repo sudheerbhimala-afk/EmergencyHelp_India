@@ -1,11 +1,15 @@
 package com.example.emergencyhelp_india.ui.dialog
 
+import android.app.Activity
+import android.content.Intent
 import android.os.Bundle
+import android.provider.ContactsContract
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
 import android.widget.Toast
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.core.content.ContextCompat
 import com.example.emergencyhelp_india.R
 import com.example.emergencyhelp_india.data.model.PersonalContact
@@ -22,6 +26,38 @@ class AddContactDialog(
 
     private var selectedRelation: String = "Family"
 
+    private val pickContactLauncher = registerForActivityResult(
+        ActivityResultContracts.StartActivityForResult()
+    ) { result ->
+        if (result.resultCode == Activity.RESULT_OK) {
+            val contactUri = result.data?.data ?: return@registerForActivityResult
+            try {
+                val projection = arrayOf(
+                    ContactsContract.CommonDataKinds.Phone.DISPLAY_NAME,
+                    ContactsContract.CommonDataKinds.Phone.NUMBER
+                )
+                requireContext().contentResolver.query(contactUri, projection, null, null, null)?.use { cursor ->
+                    if (cursor.moveToFirst()) {
+                        val nameIdx = cursor.getColumnIndex(ContactsContract.CommonDataKinds.Phone.DISPLAY_NAME)
+                        val numIdx = cursor.getColumnIndex(ContactsContract.CommonDataKinds.Phone.NUMBER)
+                        val name = if (nameIdx >= 0) cursor.getString(nameIdx).orEmpty() else ""
+                        val rawNumber = if (numIdx >= 0) cursor.getString(numIdx).orEmpty() else ""
+                        val cleanNumber = rawNumber.replace(Regex("[^0-9+]"), "")
+
+                        if (name.isNotBlank()) {
+                            binding.etContactName.setText(name)
+                        }
+                        if (cleanNumber.isNotBlank()) {
+                            binding.etContactPhone.setText(cleanNumber)
+                        }
+                    }
+                }
+            } catch (e: Exception) {
+                Toast.makeText(requireContext(), "Unable to read selected contact", Toast.LENGTH_SHORT).show()
+            }
+        }
+    }
+
     override fun onCreateView(
         inflater: LayoutInflater,
         container: ViewGroup?,
@@ -36,6 +72,15 @@ class AddContactDialog(
         val contactsManager = PersonalContactsManager(requireContext())
 
         setupRelationChips()
+
+        binding.btnPickFromPhone.setOnClickListener {
+            try {
+                val intent = Intent(Intent.ACTION_PICK, ContactsContract.CommonDataKinds.Phone.CONTENT_URI)
+                pickContactLauncher.launch(intent)
+            } catch (e: Exception) {
+                Toast.makeText(requireContext(), "Contacts app not available", Toast.LENGTH_SHORT).show()
+            }
+        }
 
         binding.btnSaveContact.setOnClickListener {
             val name = binding.etContactName.text.toString().trim()

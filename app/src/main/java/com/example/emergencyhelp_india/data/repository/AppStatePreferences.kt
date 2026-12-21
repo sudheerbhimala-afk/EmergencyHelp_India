@@ -32,10 +32,19 @@ class AppStatePreferences(context: Context) {
         prefs.edit().putInt(KEY_LAST_DIRECTORY_SCOPE, scopeIndex).apply()
     }
 
+    fun getSelectedLanguage(): String {
+        return prefs.getString(KEY_SELECTED_LANGUAGE, "en") ?: "en"
+    }
+
+    fun setSelectedLanguage(languageTag: String) {
+        prefs.edit().putString(KEY_SELECTED_LANGUAGE, languageTag).apply()
+    }
+
     companion object {
         private const val PREFS_NAME = "emergency_app_state_prefs"
         private const val KEY_ONBOARDING_COMPLETED = "key_onboarding_completed"
         private const val KEY_LAST_TAB = "key_last_selected_tab"
         private const val KEY_LAST_DIRECTORY_SCOPE = "key_last_directory_scope"
+        private const val KEY_SELECTED_LANGUAGE = "key_selected_language"
     }
 }

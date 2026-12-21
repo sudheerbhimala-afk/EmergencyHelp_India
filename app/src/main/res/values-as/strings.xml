@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">জৰুৰীকালীন সহায় - ভাৰত</string>
+    <string name="app_tagline">ৰাষ্ট্ৰীয় হেল্পলাইন আৰু ব্যক্তিগত সুৰক্ষা</string>
+    <string name="app_version_label">সংস্কৰণ 4.0 (v4)</string>
+    <string name="app_version_name">v4.0</string>
+
+    <string name="sos_title">জৰুৰী SOS</string>
+    <string name="sos_sub">112 কল আৰু GPS বাৰ্তা পঠিয়াবলৈ তৎক্ষণাত টেপ কৰক</string>
+    <string name="sos_calling_112">112 লৈ কল কৰা হৈছে…</string>
+    <string name="sos_beacon_active">SOS সতৰ্কতা সক্ৰিয়</string>
+    <string name="sos_alarm_toggle">চাইৰেন এলাৰ্ম</string>
+    <string name="sos_strobe_toggle">SOS ফ্লেছ লাইট</string>
+
+    <string name="search_hint">হেল্পলাইন, ৰাজ্য, চহৰ বা সেৱা বিচাৰক…</string>
+    <string name="category_all">সকলো সেৱা</string>
+    <string name="category_police">আৰক্ষী আৰু সুৰক্ষা</string>
+    <string name="category_medical">চিকিৎসা আৰু এম্বুলেন্স</string>
+    <string name="category_women">মহিলা আৰু শিশু</string>
+    <string name="category_cyber">চাইবাৰ অপৰাধ</string>
+    <string name="category_travel">ৰাজপথ আৰু ৰেল</string>
+    <string name="category_disaster">দুৰ্যোগ সাহায্য</string>
+
+    <string name="scope_national">সৰ্বভাৰতীয় (47)</string>
+    <string name="scope_states">ৰাজ্য আৰু UT (36)</string>
+    <string name="scope_metros">মেট্ৰো আৰু এক্সপ্ৰেছৱে (23)</string>
+
+    <string name="universal_formula_badge">সাৰ্বজনীন জিলা মানক (780+ জিলা)</string>
+    <string name="universal_formula_title">জিলা ডায়েলিং মানক</string>
+    <string name="universal_formula_desc">ভাৰতৰ যিকোনো জিলাৰ বাবে: দুৰ্যোগ নিয়ন্ত্ৰণৰ বাবে &lt;STD ক\'ড&gt; + 1077 বা জিলা আৰক্ষীৰ বাবে &lt;STD ক\'ড&gt; + 100 ডায়েল কৰক।</string>
+    <string name="dept_police">আৰক্ষী</string>
+    <string name="dept_ambulance">এম্বুলেন্স</string>
+    <string name="dept_fire">অগ্নিনিৰ্বাপক</string>
+    <string name="dept_disaster">দুৰ্যোগ (SEOC)</string>
+    <string name="dept_highway">ৰাজপথ টহল</string>
+    <string name="dept_electricity">বিদ্যুৎ বিভাগ</string>
+    <string name="dept_women_child">মহিলা আৰু শিশু</string>
+    <string name="dept_forest_cm">বন / CM সহায়</string>
+    <string name="dept_portal">চৰকাৰী প\'ৰ্টেল</string>
+    <string name="action_open">প\'ৰ্টেল</string>
+
+    <string name="tab_helplines">হেল্পলাইন</string>
+    <string name="tab_first_aid">প্ৰাথমিক চিকিৎসা</string>
+    <string name="tab_contacts">ICE যোগাযোগ</string>
+    <string name="tab_nearby">ওচৰৰ সহায়</string>
+
+    <string name="action_call">কল</string>
+    <string name="action_copy">কপি</string>
+    <string name="action_share">শ্বেয়াৰ</string>
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_save">সংৰক্ষণ</string>
+    <string name="action_delete">মচক</string>
+    <string name="action_add_contact">জৰুৰী যোগাযোগ যোগ কৰক</string>
+    <string name="action_send_sms">SOS SMS পঠিয়াওক</string>
+
+    <string name="location_fetching">GPS অৱস্থান বিচৰা হৈছে…</string>
+    <string name="location_unknown">অৱস্থানৰ অনুমতি প্ৰয়োজন</string>
+    <string name="nearby_hospitals">ওচৰৰ চিকিৎসালয় বিচাৰক</string>
+    <string name="nearby_police">ওচৰৰ থানা বিচাৰক</string>
+    <string name="nearby_pharmacies">24/7 ফাৰ্মাচী বিচাৰক</string>
+    <string name="nearby_fire_stations">অগ্নিনিৰ্বাপক কেন্দ্ৰ বিচাৰক</string>
+
+    <string name="copied_to_clipboard">%1$s ক্লিপব\'ৰ্ডত কপি কৰা হ\'ল</string>
+    <string name="sos_sms_sent">আপোনাৰ GPS অৱস্থানসহ জৰুৰী SMS পঠিওৱা হ\'ল</string>
+    <string name="sos_countdown_msg">%1$d ছেকেণ্ডত জৰুৰী SOS আৰম্ভ হ\'ব…</string>
+    <string name="contact_added">জৰুৰী যোগাযোগ সংৰক্ষণ কৰা হ\'ল</string>
+    <string name="contact_deleted">যোগাযোগ আঁতৰোৱা হ\'ল</string>
+
+    <string name="settings_title">এপ তথ্য আৰু ভাষা</string>
+    <string name="about_title">জৰুৰীকালীন সহায় - ভাৰত</string>
+    <string name="about_version">সংস্কৰণ 4.0 (v4)</string>
+    <string name="about_desc">ভাৰতৰ নাগৰিক আৰু ভ্ৰমণকাৰীসকলৰ বাবে নিৰ্মিত অফলাইন জৰুৰীকালীন সহায় এপ। সংকটৰ সময়ত স্পষ্ট দেখা পাবলৈ ডাৰ্ক ডিজাইন।\n\nসকলো জৰুৰী নম্বৰ (112, 100, 101, 108, 1091, 1098, 1930) ইণ্টাৰনেট নোহোৱাকৈও উপলব্ধ।</string>
+    <string name="about_highlights_title">মুখ্য বৈশিষ্ট্যসমূহ (সংস্কৰণ 4.0)</string>
+    <string name="about_highlights_body">• 8টা কেন্দ্ৰীয় মন্ত্ৰালয়ৰ 47টা সৰ্বভাৰতীয় হেল্পলাইন\n• 36খন ৰাজ্য আৰু UTৰ 9টা বিভাগৰ নিৰ্দেশিকা\n• 780+ জিলাৰ বাবে ডাইনেমিক STD ক\'ড আৰু জিলা প\'ৰ্টেল\n• 18টা মেট্ৰো আৰু 5টা এক্সপ্ৰেছৱে নিয়ন্ত্ৰণ কক্ষ\n• ফোন কণ্টেক্ট পিকাৰ আৰু GPS SMS সহ ICE যোগাযোগ\n• অফলাইন চাইৰেন, SOS টৰ্চ আৰু প্ৰাথমিক চিকিৎসা</string>
+    <string name="language_label">এপৰ ভাষা (ভাৰতীয় টকাৰ নোটৰ ভাষাসমূহ)</string>
+    <string name="language_hint">আপোনাৰ পছন্দৰ ভাষা বাছনি কৰক আৰু সমগ্ৰ এপত প্ৰয়োগ কৰিবলৈ \'সম্পূৰ্ণ\' টেপ কৰক।</string>
+    <string name="action_done">সম্পূৰ্ণ</string>
+
+    <string name="india_gps_ready">ভাৰত • GPS সাজু</string>
+    <string name="siren_short">চাইৰেন</string>
+    <string name="torch_short">টৰ্চ</string>
+    <string name="first_aid_title">অফলাইন প্ৰাথমিক চিকিৎসা</string>
+    <string name="first_aid_subtitle">সাজু থাকক, জীৱন বচাওক। 100% অফলাইন চিকিৎসা নিৰ্দেশনা।</string>
+    <string name="ice_title">ব্যক্তিগত ICE যোগাযোগ</string>
+    <string name="ice_subtitle">জৰুৰী অৱস্থাত আপোনাৰ লাইভ GPS অৱস্থানসহ তৎক্ষণাত SOS বাৰ্তা এই পৰিয়াল বা বন্ধুসকললৈ পঠিওৱা হ\'ব।</string>
+    <string name="add_contact_short">যোগাযোগ যোগ কৰক</string>
+    <string name="no_ice_contacts">এতিয়ালৈকে কোনো ICE যোগাযোগ যোগ কৰা হোৱা নাই।</string>
+    <string name="no_ice_contacts_hint">পৰিয়াল বা বন্ধুসকলক যোগ কৰিবলৈ ওপৰৰ \'যোগাযোগ যোগ কৰক\' টেপ কৰক।</string>
+    <string name="nearby_subtitle">ওচৰৰ থানা, চিকিৎসালয় আৰু অন্যান্য সহায় সেৱা বিচাৰক।</string>
+    <string name="quick_access">দ্ৰুত প্ৰৱেশ</string>
+    <string name="nearby_hospitals_sub">চৰকাৰী চিকিৎসালয়, ট্ৰমা চেণ্টাৰ আৰু ICU</string>
+    <string name="nearby_police_sub">থানা, আৰক্ষী চকী আৰু ট্ৰেফিক প\'ষ্ট</string>
+    <string name="nearby_pharmacies_sub">24 ঘণ্টা খোলা মেডিকেল ষ্ট\'ৰ</string>
+    <string name="nearby_fire_sub">অগ্নিনিৰ্বাপক কেন্দ্ৰ আৰু উদ্ধাৰ মুখ্য কাৰ্যালয়</string>
+    <string name="cat_all">সকলো সেৱা</string>
+    <string name="cat_police">আৰক্ষী আৰু সুৰক্ষা</string>
+    <string name="cat_medical">চিকিৎসা আৰু স্বাস্থ্য</string>
+    <string name="cat_disaster">অগ্নি আৰু দুৰ্যোগ</string>
+    <string name="cat_women_child">মহিলা আৰু শিশু</string>
+    <string name="cat_travel">ৰাজপথ আৰু ৰেল</string>
+    <string name="cat_cyber">চাইবাৰ আৰু বেংকিং</string>
+    <string name="cat_utilities">নাগৰিক সেৱা</string>
+    <string name="cat_wildlife">বন আৰু বন্যপ্ৰাণী</string>
+</resources>

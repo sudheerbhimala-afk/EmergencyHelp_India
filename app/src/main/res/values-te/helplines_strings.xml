@@ -1,0 +1,114 @@
+<resources>
+    <!-- Key National Helplines in Natural Telugu -->
+    <string name="helpline_erss_112_name">ఏకీకృత అత్యవసర స్పందన సేవ (ERSS)</string>
+    <string name="helpline_erss_112_desc">పోలీస్, అగ్నిమాపక, అంబులెన్స్ మరియు రక్షణ సేవల కోసం భారతదేశం అంతటా ఒకే అత్యవసర నంబర్.</string>
+
+    <string name="helpline_police_100_name">పోలీస్ కంట్రోల్ రూమ్ (PCR)</string>
+    <string name="helpline_police_100_desc">నగర లేదా జిల్లా పోలీస్ కంట్రోల్ రూమ్‌కు నేరుగా కాల్ చేయండి.</string>
+
+    <string name="helpline_ambulance_108_name">అత్యవసర వైద్య అంబులెన్స్ (108)</string>
+    <string name="helpline_ambulance_108_desc">భారతదేశం అంతటా అత్యవసర వైద్య మరియు ప్రమాద స్పందన అంబులెన్స్ సేవ.</string>
+
+    <string name="helpline_fire_101_name">అగ్నిమాపక &amp; రక్షణ సేవలు</string>
+    <string name="helpline_fire_101_desc">అగ్నిప్రమాదాలు, భవనాల కూలిపోవడం మరియు రక్షణ చర్యల కోసం తక్షణ సహాయం.</string>
+
+    <string name="helpline_cyber_1930_name">జాతీయ సైబర్ క్రైమ్ &amp; మోసాల హెల్ప్‌లైన్</string>
+    <string name="helpline_cyber_1930_desc">UPI, కార్డు లేదా ఆన్‌లైన్ ఆర్థిక మోసాలు జరిగినప్పుడు వెంటనే ఖాతాను స్తంభింపజేయడానికి కాల్ చేయండి.</string>
+
+    <string name="helpline_childline_1098_name">చైల్డ్ హెల్ప్‌లైన్ (Childline India)</string>
+    <string name="helpline_childline_1098_desc">ఆపదలో ఉన్న లేదా వేధింపులకు గురైన పిల్లల రక్షణ మరియు సహాయం కోసం 24x7 సేవ.</string>
+
+    <string name="helpline_women_1091_name">మహిళా హెల్ప్‌లైన్ (పోలీస్)</string>
+    <string name="helpline_women_1091_desc">వేధింపులు, గృహ హింస లేదా ఆపదలో ఉన్న మహిళలకు తక్షణ పోలీస్ రక్షణ.</string>
+
+    <string name="helpline_women_distress_181_name">మహిళా అత్యవసర సహాయ సేవ (181)</string>
+    <string name="helpline_women_distress_181_desc">మహిళల భద్రత, కౌన్సెలింగ్ మరియు వన్ స్టాప్ సెంటర్ సహాయం.</string>
+
+    <string name="helpline_nhai_1033_name">జాతీయ రహదారుల అత్యవసర సేవ (NHAI)</string>
+    <string name="helpline_nhai_1033_desc">జాతీయ రహదారులపై ప్రమాదాలు, అంబులెన్స్ మరియు క్రేన్ సహాయం కోసం 24x7 సేవ.</string>
+
+    <string name="helpline_railway_139_name">భారతీయ రైల్వే సమగ్ర హెల్ప్‌లైన్ (RailMadad)</string>
+    <string name="helpline_railway_139_desc">రైలులో వైద్య అత్యవసర పరిస్థితి, కోచ్ భద్రత మరియు PNR సహాయం.</string>
+
+    <string name="helpline_rpf_182_name">రైల్వే రక్షణ దళం (RPF భద్రత)</string>
+    <string name="helpline_rpf_182_desc">రైళ్లు మరియు రైల్వే స్టేషన్లలో తక్షణ సాయుధ భద్రతా సహాయం.</string>
+
+    <string name="helpline_lpg_1906_name">LPG గ్యాస్ లీకేజీ అత్యవసర సేవ</string>
+    <string name="helpline_lpg_1906_desc">వంట గ్యాస్ సిలిండర్ లీకేజీ అయినప్పుడు వెంటనే మెకానిక్ సహాయం కోసం కాల్ చేయండి.</string>
+
+    <string name="helpline_electricity_1912_name">విద్యుత్ అంతరాయం &amp; అత్యవసర ఫిర్యాదు</string>
+    <string name="helpline_electricity_1912_desc">ట్రాన్స్‌ఫార్మర్ లోపాలు, తెగిన విద్యుత్ తీగలు మరియు కరెంట్ కోతలపై ఫిర్యాదు చేయండి.</string>
+
+    <string name="helpline_maternal_102_name">మాతృ &amp; శిశు అంబులెన్స్ (102)</string>
+    <string name="helpline_maternal_102_desc">గర్భిణీ స్త్రీలు మరియు నవజాత శిశువుల కోసం ఉచిత అంబులెన్స్ సేవ.</string>
+
+    <string name="helpline_health_advice_104_name">ఆరోగ్య సలహా &amp; వైద్య హెల్ప్‌లైన్</string>
+    <string name="helpline_health_advice_104_desc">వైద్య సలహాలు, రక్త నిధి సమాచారం మరియు ప్రాథమిక ఆరోగ్య సహాయం.</string>
+
+    <string name="helpline_poison_info_name">జాతీయ విష సమాచార కేంద్రం (AIIMS)</string>
+    <string name="helpline_poison_info_desc">విషప్రయోగం, పాముకాటు లేదా రసాయన ప్రమాదాలపై తక్షణ వైద్య మార్గదర్శకత్వం.</string>
+
+    <string name="helpline_telemanas_14416_name">టెలి-మానస్ (మానసిక ఆరోగ్య సహాయం)</string>
+    <string name="helpline_telemanas_14416_desc">20కి పైగా భాషల్లో 24x7 ఉచిత మానసిక ఆరోగ్య కౌన్సెలింగ్ మరియు సంక్షోభ సహాయం.</string>
+
+    <string name="helpline_kiran_mental_name">కిరణ్ మానసిక ఆరోగ్య పునరావాస సేవ</string>
+    <string name="helpline_kiran_mental_desc">మానసిక ఒత్తిడి, ఆత్మహత్య నివారణ మరియు కౌన్సెలింగ్ సహాయం.</string>
+
+    <string name="helpline_ndma_1078_name">జాతీయ విపత్తు నిర్వహణ సంస్థ (NDMA)</string>
+    <string name="helpline_ndma_1078_desc">భూకంపాలు, వరదలు, తుఫానులు మరియు ప్రకృతి విపత్తుల సహాయం.</string>
+
+    <string name="helpline_seoc_1070_name">రాష్ట్ర విపత్తు నియంత్రణ కేంద్రం (SEOC)</string>
+    <string name="helpline_seoc_1070_desc">రాష్ట్ర స్థాయి విపత్తు సహాయక చర్యలు మరియు సమన్వయ కేంద్రం.</string>
+
+    <string name="helpline_deoc_1077_name">జిల్లా విపత్తు నియంత్రణ కేంద్రం (DEOC)</string>
+    <string name="helpline_deoc_1077_desc">జిల్లా కలెక్టర్ కార్యాలయం ద్వారా 24x7 స్థానిక విపత్తు సహాయం.</string>
+
+    <string name="helpline_nia_terror_name">ఉగ్రవాద నిరోధక / NIA హెల్ప్‌లైన్</string>
+    <string name="helpline_nia_terror_desc">అనుమానాస్పద ఉగ్రవాద కార్యకలాపాలు లేదా జాతీయ భద్రతా ముప్పులను నివేదించండి.</string>
+
+    <string name="helpline_coastal_1093_name">తీరప్రాంత భద్రతా హెల్ప్‌లైన్</string>
+    <string name="helpline_coastal_1093_desc">సముద్ర తీర మరియు మత్స్యకారుల భద్రతా సమాచారం.</string>
+
+    <string name="helpline_road_accident_1073_name">రోడ్డు ప్రమాదం &amp; ట్రాఫిక్ సహాయం</string>
+    <string name="helpline_road_accident_1073_desc">నగర మరియు రాష్ట్ర రహదారులపై రోడ్డు ప్రమాదాలు మరియు ట్రాఫిక్ నియంత్రణ.</string>
+
+    <string name="helpline_telecom_fraud_14422_name">టెలికాం మోసాలు &amp; పోయిన మొబైల్ (సంచార్ సాథీ)</string>
+    <string name="helpline_telecom_fraud_14422_desc">దొంగిలించబడిన మొబైల్ IMEI బ్లాక్ చేయడం మరియు మోసపూరిత కాల్స్ నివేదించడం.</string>
+
+    <string name="helpline_elderline_14567_name">వయోవృద్ధుల హెల్ప్‌లైన్ (ఎల్డర్ లైన్)</string>
+    <string name="helpline_elderline_14567_desc">సీనియర్ సిటిజన్లకు రక్షణ, పెన్షన్ సహాయం మరియు న్యాయ సలహా.</string>
+
+    <string name="helpline_forest_fire_1926_name">అటవీ అగ్నిప్రమాదం &amp; వన్యప్రాణి రక్షణ</string>
+    <string name="helpline_forest_fire_1926_desc">అడవి మంటలు, వన్యప్రాణుల వేట మరియు పాముల రక్షణపై సమాచారం అందించండి.</string>
+
+    <string name="helpline_animal_1962_name">జంతు సంక్షేమం &amp; పశు వైద్య అంబులెన్స్</string>
+    <string name="helpline_animal_1962_desc">గాయపడిన జంతువుల కోసం అత్యవసర మొబైల్ పశు వైద్య అంబులెన్స్.</string>
+
+    <string name="helpline_tourist_1363_name">పర్యాటక హెల్ప్‌లైన్ (12 భాషలు)</string>
+    <string name="helpline_tourist_1363_desc">ఆపదలో ఉన్న దేశీయ మరియు విదేశీ పర్యాటకులకు 12 భాషల్లో సహాయం.</string>
+
+    <!-- First Aid Guides in Natural Telugu -->
+    <string name="first_aid_cpr_title">పెద్దలకు హ్యాండ్స్-ఓన్లీ CPR</string>
+    <string name="first_aid_cpr_summary">శ్వాస తీసుకోని లేదా స్పందించని వ్యక్తికి ప్రాణరక్షణ ఛాతీ నొక్కుడు.</string>
+
+    <string name="first_aid_heart_attack_title">గుండెపోటు (హార్ట్ ఎటాక్) ప్రథమ చికిత్స</string>
+    <string name="first_aid_heart_attack_summary">తీవ్రమైన ఛాతీ నొప్పి, చెమటలు లేదా ఊపిరి ఆడకపోతే తక్షణ చర్యలు.</string>
+
+    <string name="first_aid_snake_bite_title">పాముకాటు ప్రథమ చికిత్స</string>
+    <string name="first_aid_snake_bite_summary">పాము విషం శరీరంలోకి వేగంగా వ్యాపించకుండా నిరోధించే ప్రాణరక్షణ నియమాలు.</string>
+
+    <string name="first_aid_severe_bleeding_title">తీవ్రమైన రక్తస్రావం నియంత్రణ</string>
+    <string name="first_aid_severe_bleeding_summary">లోతైన గాయాల నుండి అధిక రక్తస్రావాన్ని తక్షణమే ఆపే విధానం.</string>
+
+    <string name="first_aid_choking_title">గొంతులో ఆహారం అడ్డుపడటం (హెమ్లిచ్ పద్ధతి)</string>
+    <string name="first_aid_choking_summary">శ్వాసనాళం మూసుకుపోయిన వ్యక్తికి ఉదర ఒత్తిడితో శ్వాస పునరుద్ధరణ.</string>
+
+    <string name="first_aid_burns_title">కాలిన గాయాలు &amp; బొబ్బలు</string>
+    <string name="first_aid_burns_summary">నిప్పు, వేడి నీరు లేదా రసాయనాలతో కాలిన గాయాలకు సురక్షితమైన ప్రథమ చికిత్స.</string>
+
+    <string name="first_aid_dog_bite_title">కుక్క &amp; జంతువుల కాటు (రేబిస్ రక్షణ)</string>
+    <string name="first_aid_dog_bite_summary">రేబిస్ ఇన్ఫెక్షన్ రాకుండా తక్షణమే గాయాన్ని శుభ్రపరిచే విధానం.</string>
+
+    <string name="first_aid_electric_shock_title">విద్యుత్ షాక్ &amp; హై వోల్టేజ్ ప్రమాదం</string>
+    <string name="first_aid_electric_shock_summary">విద్యుత్ సరఫరాను ఆపివేసి బాధితుడిని సురక్షితంగా రక్షించే పద్ధతి.</string>
+</resources>

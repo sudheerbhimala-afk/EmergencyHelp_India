@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">आपातकालीन सहायता - भारतम्</string>
+    <string name="app_tagline">राष्ट्रिय-सहायवाणी व्यक्तिगत-सुरक्षा च</string>
+    <string name="app_version_label">संस्करणम् 4.0 (v4)</string>
+    <string name="app_version_name">v4.0</string>
+
+    <string name="sos_title">आपातकालीन SOS</string>
+    <string name="sos_sub">112 आह्वानाय GPS सन्देशाय च स्पृशतु</string>
+    <string name="sos_calling_112">112 प्रति आह्वानं क्रियते…</string>
+    <string name="sos_beacon_active">SOS सचेतना सक्रियम्</string>
+    <string name="sos_alarm_toggle">ध्वनि-सङ्केतः</string>
+    <string name="sos_strobe_toggle">SOS दीपः</string>
+
+    <string name="search_hint">सहायवाणी, राज्यं, नगरं वा अन्विष्यताम्…</string>
+    <string name="category_all">सर्वाः सेवाः</string>
+    <string name="category_police">आरक्षकः सुरक्षा च</string>
+    <string name="category_medical">चिकित्सा रुग्णवाहिका च</string>
+    <string name="category_women">महिला बालकाः च</string>
+    <string name="category_cyber">अन्तर्जाल-अपराधः</string>
+    <string name="category_travel">राजमार्गः रेलयानं च</string>
+    <string name="category_disaster">आपदा-साहाय्यम्</string>
+
+    <string name="scope_national">संपूर्ण-भारतम् (47)</string>
+    <string name="scope_states">राज्यानि UT च (36)</string>
+    <string name="scope_metros">मेट्रो द्रुतमार्गाः च (23)</string>
+
+    <string name="universal_formula_badge">सार्वत्रिक-मण्डल-मानकम् (780+ मण्डलानि)</string>
+    <string name="universal_formula_title">मण्डल-आह्वान-विधिः</string>
+    <string name="universal_formula_desc">भारतस्य कस्मिन्नपि मण्डले: आपदा-नियन्त्रणाय &lt;STD कूटः&gt; + 1077 अथवा मण्डल-आरक्षकाय &lt;STD कूटः&gt; + 100 आह्वानं करोतु।</string>
+    <string name="dept_police">आरक्षकः</string>
+    <string name="dept_ambulance">रुग्णवाहिका</string>
+    <string name="dept_fire">अग्निशमनम्</string>
+    <string name="dept_disaster">आपदा (SEOC)</string>
+    <string name="dept_highway">राजमार्ग-रक्षा</string>
+    <string name="dept_electricity">विद्युत्-विभागः</string>
+    <string name="dept_women_child">महिला बालकाः</string>
+    <string name="dept_forest_cm">वनम् / CM सहायता</string>
+    <string name="dept_portal">अधिकृत-जालपुटम्</string>
+    <string name="action_open">जालपुटम्</string>
+
+    <string name="tab_helplines">सहायवाण्यः</string>
+    <string name="tab_first_aid">प्राथमिकोपचारः</string>
+    <string name="tab_contacts">ICE सम्पर्काः</string>
+    <string name="tab_nearby">समीप-सहायता</string>
+
+    <string name="action_call">आह्वानम्</string>
+    <string name="action_copy">प्रतिलिपिः</string>
+    <string name="action_share">संविभागः</string>
+    <string name="action_cancel">निरस्यतु</string>
+    <string name="action_save">रक्षतु</string>
+    <string name="action_delete">लोपयतु</string>
+    <string name="action_add_contact">आपात-सम्पर्कं योजयतु</string>
+    <string name="action_send_sms">SOS सन्देशं प्रेषयतु</string>
+
+    <string name="location_fetching">GPS स्थानम् अन्विष्यते…</string>
+    <string name="location_unknown">स्थान-अनुमतिः आवश्यकी</string>
+    <string name="nearby_hospitals">समीप-चिकित्सालयाः</string>
+    <string name="nearby_police">समीप-आरक्षक-स्थानानि</string>
+    <string name="nearby_pharmacies">24/7 औषधालयाः</string>
+    <string name="nearby_fire_stations">अग्निशमन-केन्द्राणि</string>
+
+    <string name="copied_to_clipboard">%1$s प्रतिलिपितम्</string>
+    <string name="sos_sms_sent">भवतः GPS स्थानेन सह आपात-सन्देशः प्रेषितः</string>
+    <string name="sos_countdown_msg">%1$d क्षणेषु आपातकालीन SOS आरभ्यते…</string>
+    <string name="contact_added">आपात-सम्पर्कः रक्षितः</string>
+    <string name="contact_deleted">सम्पर्कः लोपितः</string>
+
+    <string name="settings_title">अनुप्रयोग-सूचना भाषा च</string>
+    <string name="about_title">आपातकालीन सहायता - भारतम्</string>
+    <string name="about_version">संस्करणम् 4.0 (v4)</string>
+    <string name="about_desc">भारतस्य नागरिकेभ्यः यात्रिभ्यश्च निर्मितः अन्तर्जाल-रहितः आपातकालीन-सहायता-अनुप्रयोगः।\n\nसर्वाः प्रमुख-संख्याः (112, 100, 101, 108, 1091, 1098, 1930) अन्तर्जालं विनापि उपलब्धाः सन्ति।</string>
+    <string name="about_highlights_title">प्रमुख-विशेषताः (संस्करणम् 4.0)</string>
+    <string name="about_highlights_body">• 8 केन्द्र-मन्त्रालयानां 47 अखिल-भारतीय-सहायवाण्यः\n• 36 राज्यानां 9 विभागानां निर्देशिका\n• 780+ मण्डलेभ्यः STD कूटः मण्डल-जालपुटं च\n• 18 मेट्रो 5 द्रुतमार्ग-नियन्त्रण-कक्षाणि\n• दूरवाणी-सम्पर्क-चयनेन GPS सन्देशेन च ICE सम्पर्काः\n• ध्वनि-सङ्केतः, SOS दीपः प्राथमिकोपचारश्च</string>
+    <string name="language_label">अनुप्रयोग-भाषा (भारतीय-रूप्यक-पत्र-भाषाः)</string>
+    <string name="language_hint">स्वकीयां भाषां चिनोतु, अनुप्रयोगे प्रयोक्तुं \'समाप्तम्\' इति स्पृशतु।</string>
+    <string name="action_done">समाप्तम्</string>
+
+    <string name="india_gps_ready">भारतम् • GPS सज्जम्</string>
+    <string name="siren_short">ध्वनिः</string>
+    <string name="torch_short">दीपः</string>
+    <string name="first_aid_title">प्राथमिकोपचार-पुस्तिका</string>
+    <string name="first_aid_subtitle">सज्जाः भवन्तु, जीवनं रक्षन्तु। 100% अन्तर्जाल-रहित-निर्देशाः।</string>
+    <string name="ice_title">व्यक्तिगत ICE सम्पर्काः</string>
+    <string name="ice_subtitle">संकटकाले भवतः GPS स्थानेन सह त्वरितं SOS सन्देशः एतेभ्यः मित्रेभ्यः प्रेष्यते।</string>
+    <string name="add_contact_short">सम्पर्कं योजयतु</string>
+    <string name="no_ice_contacts">अद्यावधि कोऽपि ICE सम्पर्कः न योजितः।</string>
+    <string name="no_ice_contacts_hint">परिवारं मित्राणि वा योजयितुम् उपरि \'सम्पर्कं योजयतु\' स्पृशतु।</string>
+    <string name="nearby_subtitle">समीपस्थानि आरक्षक-स्थानानि चिकित्सालयान् च अन्विष्यताम्।</string>
+    <string name="quick_access">त्वरित-प्रवेशः</string>
+    <string name="nearby_hospitals_sub">सर्वकारीय-चिकित्सालयाः ICU च</string>
+    <string name="nearby_police_sub">आरक्षक-स्थानानि मार्ग-चौक्यश्च</string>
+    <string name="nearby_pharmacies_sub">24 होराः उद्घाटिताः औषधालयाः</string>
+    <string name="nearby_fire_sub">अग्निशमन-केन्द्राणि रक्षा-मुख्यालयाश्च</string>
+    <string name="cat_all">सर्वाः सेवाः</string>
+    <string name="cat_police">आरक्षकः सुरक्षा च</string>
+    <string name="cat_medical">चिकित्सा स्वास्थ्यं च</string>
+    <string name="cat_disaster">अग्निः आपदा च</string>
+    <string name="cat_women_child">महिला बालकाः</string>
+    <string name="cat_travel">राजमार्गः रेलयानं च</string>
+    <string name="cat_cyber">अन्तर्जालं वित्तं च</string>
+    <string name="cat_utilities">नागरिक-सेवाः</string>
+    <string name="cat_wildlife">वनं वन्यजीवाश्च</string>
+</resources>

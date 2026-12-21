@@ -1,10 +1,12 @@
 package com.example.emergencyhelp_india.ui.adapter
 
 import android.view.LayoutInflater
+import android.view.View
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import com.example.emergencyhelp_india.data.model.FirstAidGuide
 import com.example.emergencyhelp_india.databinding.ItemFirstAidCardBinding
+import com.example.emergencyhelp_india.util.LocalizedContentHelper
 
 class FirstAidAdapter(
     private val guides: List<FirstAidGuide>,
@@ -26,9 +28,16 @@ class FirstAidAdapter(
     override fun onBindViewHolder(holder: GuideViewHolder, position: Int) {
         val guide = guides[position]
         holder.binding.apply {
-            tvGuideTitle.text = guide.title
-            tvGuideHindiTitle.text = guide.hindiTitle
-            tvGuideSummary.text = guide.summary
+            val (title, subtitle, summary) =
+                LocalizedContentHelper.getFirstAidTexts(root.context, guide)
+            tvGuideTitle.text = title
+            if (!subtitle.isNullOrBlank()) {
+                tvGuideHindiTitle.visibility = View.VISIBLE
+                tvGuideHindiTitle.text = subtitle
+            } else {
+                tvGuideHindiTitle.visibility = View.GONE
+            }
+            tvGuideSummary.text = summary
             ivGuideIcon.setImageResource(guide.iconRes)
             root.setOnClickListener { onGuideClicked(guide) }
         }

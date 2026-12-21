@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">അടിയന്തര സഹായം - ഇന്ത്യ</string>
+    <string name="app_tagline">ദേശീയ ഹെൽപ്പ്‌ലൈനും വ്യക്തിഗത സുരക്ഷയും</string>
+    <string name="app_version_label">പതിപ്പ് 4.0 (v4)</string>
+    <string name="app_version_name">v4.0</string>
+
+    <string name="sos_title">അടിയന്തര SOS</string>
+    <string name="sos_sub">112 കോളിനും GPS സന്ദേശത്തിനുമായി ഉടൻ ടാപ്പ് ചെയ്യുക</string>
+    <string name="sos_calling_112">112-ലേക്ക് വിളിക്കുന്നു…</string>
+    <string name="sos_beacon_active">SOS അലേർട്ട് സജീവമാണ്</string>
+    <string name="sos_alarm_toggle">സൈറൺ അലാറം</string>
+    <string name="sos_strobe_toggle">SOS ഫ്ലാഷ് ലൈറ്റ്</string>
+
+    <string name="search_hint">ഹെൽപ്പ്‌ലൈൻ, സംസ്ഥാനം, നഗരം തിരയുക…</string>
+    <string name="category_all">എല്ലാ സേവനങ്ങളും</string>
+    <string name="category_police">പോലീസും സുരക്ഷയും</string>
+    <string name="category_medical">മെഡിക്കൽ &amp; ആംബുലൻസ്</string>
+    <string name="category_women">സ്ത്രീകളും കുട്ടികളും</string>
+    <string name="category_cyber">സൈബർ കുറ്റകൃത്യം</string>
+    <string name="category_travel">ഹൈവേയും റെയിലും</string>
+    <string name="category_disaster">ദുരന്ത നിവാരണം</string>
+
+    <string name="scope_national">അഖിലേന്ത്യ (47)</string>
+    <string name="scope_states">സംസ്ഥാനങ്ങളും UTകളും (36)</string>
+    <string name="scope_metros">മെട്രോയും എക്സ്പ്രസ്‌വേയും (23)</string>
+
+    <string name="universal_formula_badge">സാർവത്രിക ജില്ലാ മാനദണ്ഡം (780+ ജില്ലകൾ)</string>
+    <string name="universal_formula_title">ജില്ലാ ഡയലിംഗ് രീതി</string>
+    <string name="universal_formula_desc">ഇന്ത്യയിലെ ഏത് ജില്ലയ്ക്കും: ദുരന്ത നിവാരണത്തിന് &lt;STD കോഡ്&gt; + 1077 അല്ലെങ്കിൽ ജില്ലാ പോലീസിന് &lt;STD കോഡ്&gt; + 100 ഡയൽ ചെയ്യുക.</string>
+    <string name="dept_police">പോലീസ്</string>
+    <string name="dept_ambulance">ആംബുലൻസ്</string>
+    <string name="dept_fire">ഫയർഫോഴ്സ്</string>
+    <string name="dept_disaster">ദുരന്തം (SEOC)</string>
+    <string name="dept_highway">ഹൈവേ പട്രോൾ</string>
+    <string name="dept_electricity">വൈദ്യുതി വകുപ്പ്</string>
+    <string name="dept_women_child">സ്ത്രീകളും കുട്ടികളും</string>
+    <string name="dept_forest_cm">വനം / CM സഹായം</string>
+    <string name="dept_portal">ഔദ്യോഗിക പോർട്ടൽ</string>
+    <string name="action_open">പോർട്ടൽ</string>
+
+    <string name="tab_helplines">ഹെൽപ്പ്‌ലൈൻ</string>
+    <string name="tab_first_aid">പ്രഥമശുശ്രൂഷ</string>
+    <string name="tab_contacts">ICE കോൺടാക്റ്റുകൾ</string>
+    <string name="tab_nearby">സമീപ സഹായം</string>
+
+    <string name="action_call">വിളിക്കുക</string>
+    <string name="action_copy">പകർത്തുക</string>
+    <string name="action_share">പങ്കിടുക</string>
+    <string name="action_cancel">റദ്ദാക്കുക</string>
+    <string name="action_save">സേവ്</string>
+    <string name="action_delete">നീക്കം ചെയ്യുക</string>
+    <string name="action_add_contact">അടിയന്തര കോൺടാക്റ്റ് ചേർക്കുക</string>
+    <string name="action_send_sms">SOS SMS അയയ്ക്കുക</string>
+
+    <string name="location_fetching">GPS ലൊക്കേഷൻ കണ്ടെത്തുന്നു…</string>
+    <string name="location_unknown">ലൊക്കേഷൻ അനുമതി ആവശ്യമാണ്</string>
+    <string name="nearby_hospitals">സമീപത്തെ ആശുപത്രികൾ</string>
+    <string name="nearby_police">സമീപത്തെ പോലീസ് സ്റ്റേഷനുകൾ</string>
+    <string name="nearby_pharmacies">24/7 മെഡിക്കൽ സ്റ്റോറുകൾ</string>
+    <string name="nearby_fire_stations">ഫയർ സ്റ്റേഷനുകൾ</string>
+
+    <string name="copied_to_clipboard">%1$s ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തി</string>
+    <string name="sos_sms_sent">നിങ്ങളുടെ GPS ലൊക്കേഷനോടൊപ്പം അടിയന്തര SMS അയച്ചു</string>
+    <string name="sos_countdown_msg">%1$d സെക്കൻഡിനുള്ളിൽ അടിയന്തര SOS ആരംഭിക്കും…</string>
+    <string name="contact_added">അടിയന്തര കോൺടാക്റ്റ് സേവ് ചെയ്തു</string>
+    <string name="contact_deleted">കോൺടാക്റ്റ് നീക്കം ചെയ്തു</string>
+
+    <string name="settings_title">ആപ്പ് വിവരങ്ങളും ഭാഷയും</string>
+    <string name="about_title">അടിയന്തര സഹായം - ഇന്ത്യ</string>
+    <string name="about_version">പതിപ്പ് 4.0 (v4)</string>
+    <string name="about_desc">ഇന്ത്യയിലെ പൗരന്മാർക്കും യാത്രക്കാർക്കുമായി പ്രത്യേകം തയ്യാറാക്കിയ ഓഫ്‌ലൈൻ അടിയന്തര സഹായ ആപ്പ്. അടിയന്തര ഘട്ടങ്ങളിൽ വ്യക്തമായി കാണുന്നതിനായി ഡാർക്ക് ഡിസൈനിൽ നിർമ്മിച്ചത്.\n\nഎല്ലാ പ്രധാന നമ്പറുകളും (112, 100, 101, 108, 1091, 1098, 1930) ഇന്റർനെറ്റ് ഇല്ലാതെ തന്നെ ലഭ്യമാണ്.</string>
+    <string name="about_highlights_title">പ്രധാന സവിശേഷതകൾ (പതിപ്പ് 4.0)</string>
+    <string name="about_highlights_body">• 8 കേന്ദ്ര മന്ത്രാലയങ്ങളിലെ 47 അഖിലേന്ത്യ ഹെൽപ്പ്‌ലൈനുകൾ\n• 36 സംസ്ഥാനങ്ങളിലെയും UTകളിലെയും 9 വകുപ്പുകളുടെ ഡയറക്ടറി\n• 780+ ജില്ലകൾക്കായി ഡൈനാമിക് STD കോഡുകളും ജില്ലാ പോർട്ടലും\n• 18 മെട്രോകളും 5 എക്സ്പ്രസ്‌വേ കൺട്രോൾ റൂമുകളും\n• ഫോൺ കോൺടാക്റ്റ് പിക്കറും GPS SMS ഉം ഉള്ള ICE കോൺടാക്റ്റുകൾ\n• ഓഫ്‌ലൈൻ സൈറൺ, SOS ടോർച്ച് &amp; പ്രഥമശുശ്രൂഷ</string>
+    <string name="language_label">ആപ്പ് ഭാഷ (ഇന്ത്യൻ രൂപ നോട്ടിലെ ഭാഷകൾ)</string>
+    <string name="language_hint">നിങ്ങളുടെ ഭാഷ തിരഞ്ഞെടുത്ത് ആപ്പിൽ മുഴുവൻ മാറ്റാൻ \'പൂർത്തിയായി\' ടാപ്പ് ചെയ്യുക.</string>
+    <string name="action_done">പൂർത്തിയായി</string>
+
+    <string name="india_gps_ready">ഇന്ത്യ • GPS തയ്യാർ</string>
+    <string name="siren_short">സൈറൺ</string>
+    <string name="torch_short">ടോർച്ച്</string>
+    <string name="first_aid_title">ഓഫ്‌ലൈൻ പ്രഥമശുശ്രൂഷ</string>
+    <string name="first_aid_subtitle">തയ്യാറായിരിക്കുക, ജീവൻ രക്ഷിക്കുക. 100% ഓഫ്‌ലൈൻ നിർദ്ദേശങ്ങൾ.</string>
+    <string name="ice_title">വ്യക്തിഗത ICE കോൺടാക്റ്റുകൾ</string>
+    <string name="ice_subtitle">അടിയന്തര ഘട്ടങ്ങളിൽ നിങ്ങളുടെ ലൈവ് GPS ലൊക്കേഷനോടൊപ്പം SOS സന്ദേശം ഈ പ്രിയപ്പെട്ടവർക്ക് അയയ്ക്കും.</string>
+    <string name="add_contact_short">കോൺടാക്റ്റ് ചേർക്കുക</string>
+    <string name="no_ice_contacts">ICE കോൺടാക്റ്റുകൾ ഇതുവരെ ചേർത്തിട്ടില്ല.</string>
+    <string name="no_ice_contacts_hint">കുടുംബാംഗങ്ങളെയോ സുഹൃത്തുക്കളെയോ ചേർക്കാൻ മുകളിലുള്ള \'കോൺടാക്റ്റ് ചേർക്കുക\' ടാപ്പ് ചെയ്യുക.</string>
+    <string name="nearby_subtitle">സമീപത്തെ പോലീസ് സ്റ്റേഷനുകൾ, ആശുപത്രികൾ എന്നിവ കണ്ടെത്തുക.</string>
+    <string name="quick_access">വേഗത്തിലുള്ള സഹായം</string>
+    <string name="nearby_hospitals_sub">സർക്കാർ ആശുപത്രികൾ, ട്രോമ സെന്ററുകൾ &amp; ICU</string>
+    <string name="nearby_police_sub">പോലീസ് സ്റ്റേഷനുകൾ &amp; ട്രാഫിക് പോസ്റ്റുകൾ</string>
+    <string name="nearby_pharmacies_sub">24 മണിക്കൂർ മെഡിക്കൽ സ്റ്റോറുകൾ</string>
+    <string name="nearby_fire_sub">ഫയർ സ്റ്റേഷനുകൾ &amp; രക്ഷാ കേന്ദ്രങ്ങൾ</string>
+    <string name="cat_all">എല്ലാ സേവനങ്ങളും</string>
+    <string name="cat_police">പോലീസും സുരക്ഷയും</string>
+    <string name="cat_medical">മെഡിക്കലും ആരോഗ്യവും</string>
+    <string name="cat_disaster">തീയും ദുരന്തവും</string>
+    <string name="cat_women_child">സ്ത്രീകളും കുട്ടികളും</string>
+    <string name="cat_travel">ഹൈവേയും റെയിലും</string>
+    <string name="cat_cyber">സൈബറും ബാങ്കിംഗും</string>
+    <string name="cat_utilities">വൈദ്യുതിയും പൗരസേവനവും</string>
+    <string name="cat_wildlife">വനവും വന്യജീവിയും</string>
+</resources>

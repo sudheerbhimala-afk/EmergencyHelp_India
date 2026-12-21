@@ -37,6 +37,7 @@ import com.example.emergencyhelp_india.ui.dialog.SosCountdownDialog
 import com.example.emergencyhelp_india.util.AdaptiveAdHelper
 import com.example.emergencyhelp_india.util.EmergencyActionHelper
 import com.example.emergencyhelp_india.util.EmergencyBeaconHelper
+import com.example.emergencyhelp_india.util.IndiaLocationResolver
 import com.example.emergencyhelp_india.util.LocationHelper
 import com.example.emergencyhelp_india.util.LocationInfo
 import com.google.android.gms.ads.AdView
@@ -499,6 +500,18 @@ class MainActivity : AppCompatActivity() {
                 val lngShort = String.format("%.3f", loc.longitude)
                 binding.tvLocationHeader.text = "GPS: $latShort, $lngShort (±${loc.accuracyMeters.toInt()}m)"
                 binding.tvNearbyLocationCoords.text = "Accurate GPS fix active (±${loc.accuracyMeters.toInt()}m). Tap any service below to navigate:"
+
+                IndiaLocationResolver.resolve(this, loc.latitude, loc.longitude) { resolved ->
+                    if (isFinishing || isDestroyed || resolved == null) return@resolve
+                    val placeLabel = resolved.district.ifEmpty { resolved.city }
+                    val stdSuffix = if (resolved.stdCode.isNotEmpty()) " • STD ${resolved.stdCode}" else ""
+                    if (placeLabel.isNotEmpty()) {
+                        binding.tvLocationHeader.text = "$placeLabel$stdSuffix (±${loc.accuracyMeters.toInt()}m)"
+                    }
+                    metroAdapter.updateDetectedLocation(resolved.stdCode, placeLabel)
+                    stateAdapter.updateDetectedLocation(resolved.state, resolved.district)
+                    helplineAdapter.updateDetectedStdCode(resolved.stdCode)
+                }
             } else {
                 binding.tvLocationHeader.text = "India • Emergency Ready"
             }

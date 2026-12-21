@@ -16,6 +16,8 @@ class StateDirectoryAdapter(
 ) : RecyclerView.Adapter<StateDirectoryAdapter.StateViewHolder>() {
 
     private val expandedStates = mutableSetOf<String>()
+    private var detectedState: String? = null
+    private var detectedDistrict: String? = null
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): StateViewHolder {
         val binding = ItemStateDirectoryBinding.inflate(
@@ -37,12 +39,26 @@ class StateDirectoryAdapter(
         notifyDataSetChanged()
     }
 
+    fun updateDetectedLocation(state: String?, district: String?) {
+        detectedState = state?.takeIf { it.isNotBlank() }
+        detectedDistrict = district?.takeIf { it.isNotBlank() }
+        notifyDataSetChanged()
+    }
+
     inner class StateViewHolder(private val binding: ItemStateDirectoryBinding) :
         RecyclerView.ViewHolder(binding.root) {
 
         fun bind(item: StateEmergencyDirectory) {
+            val isUserState = detectedState != null &&
+                item.stateName.equals(detectedState, ignoreCase = true)
+            val districtDisplay = if (isUserState) detectedDistrict else null
+
             binding.tvStateName.text = item.stateName
-            binding.tvStateRegion.text = "${item.region} Region • ${item.type}"
+            binding.tvStateRegion.text = if (!districtDisplay.isNullOrBlank()) {
+                "${item.region} Region • ${item.type} • $districtDisplay"
+            } else {
+                "${item.region} Region • ${item.type}"
+            }
 
             // Quick numbers
             binding.tvQuickPolice.text = item.police
@@ -55,7 +71,10 @@ class StateDirectoryAdapter(
             binding.tvStateElectricity.text = item.electricity
             binding.tvStateWomenChild.text = item.womenChild
             binding.tvStateForestCm.text = item.forestCm
-            binding.tvStateDistrictPortal.text = item.districtPortal
+
+            val resolvedPortal = resolveDistrictPortal(item.districtPortal, districtDisplay)
+            binding.tvStateDistrictPortal.text = resolvedPortal
+            EmergencyActionHelper.makeLinksClickable(binding.tvStateDistrictPortal)
 
             val isExpanded = expandedStates.contains(item.stateName)
             binding.layoutStateDetails.visibility = if (isExpanded) View.VISIBLE else View.GONE
@@ -101,8 +120,31 @@ class StateDirectoryAdapter(
                 onDialNumber(extractDialable(item.forestCm))
             }
             binding.btnOpenPortal.setOnClickListener {
-                onOpenPortal(item.districtPortal)
+                val clickUrl = if (resolvedPortal.contains("[district]")) {
+                    resolvedPortal.replace("hp[district].", "").replace("[district].", "")
+                } else {
+                    resolvedPortal.split('/').firstOrNull()?.trim() ?: resolvedPortal
+                }
+                onOpenPortal(clickUrl)
             }
+        }
+
+        private fun resolveDistrictPortal(pattern: String, district: String?): String {
+            if (district.isNullOrBlank()) return pattern
+            if (pattern.contains("[district]")) {
+                val slug = district.lowercase().replace(Regex("[^a-z0-9]"), "")
+                if (slug.isNotEmpty()) {
+                    return pattern.replace("[district]", slug)
+                }
+            }
+            if (pattern.contains("/")) {
+                val options = pattern.split("/").map { it.trim() }
+                val match = options.firstOrNull { opt ->
+                    district.lowercase().split(" ").any { word -> word.length > 2 && opt.contains(word) }
+                }
+                if (match != null) return match
+            }
+            return pattern
         }
 
         private fun extractDialable(raw: String): String {

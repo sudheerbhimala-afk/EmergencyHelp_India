@@ -1,0 +1,112 @@
+<resources>
+    <string name="helpline_erss_112_name">Unified Emergency Response (ERSS)</string>
+    <string name="helpline_erss_112_desc">Single pan-India number for Police, Fire, Ambulance &amp; Rescue.</string>
+
+    <string name="helpline_police_100_name">Police Control Room (PCR)</string>
+    <string name="helpline_police_100_desc">Direct connection to city/district Police Control Room.</string>
+
+    <string name="helpline_ambulance_108_name">Emergency Medical Ambulance</string>
+    <string name="helpline_ambulance_108_desc">Critical care &amp; trauma response ambulance across India.</string>
+
+    <string name="helpline_fire_101_name">Fire &amp; Rescue Services</string>
+    <string name="helpline_fire_101_desc">Immediate fire brigade &amp; rescue dispatch for fire and collapse emergencies.</string>
+
+    <string name="helpline_cyber_1930_name">National Cyber Crime &amp; Fraud Helpline</string>
+    <string name="helpline_cyber_1930_desc">Immediate bank freeze for UPI, card, or online financial fraud.</string>
+
+    <string name="helpline_childline_1098_name">Child Helpline (Childline India)</string>
+    <string name="helpline_childline_1098_desc">Rescue and protection for children in need of care or abuse victims.</string>
+
+    <string name="helpline_women_1091_name">Women Helpline (Police)</string>
+    <string name="helpline_women_1091_desc">Dedicated police protection for women in distress or harassment.</string>
+
+    <string name="helpline_women_distress_181_name">Women Distress &amp; Domestic Abuse (181)</string>
+    <string name="helpline_women_distress_181_desc">24x7 crisis support, counselling, and One Stop Centre assistance.</string>
+
+    <string name="helpline_nhai_1033_name">National Highways Emergency (NHAI)</string>
+    <string name="helpline_nhai_1033_desc">24x7 accident response, ambulance, and crane dispatch on National Highways.</string>
+
+    <string name="helpline_railway_139_name">Indian Railways Integrated (RailMadad)</string>
+    <string name="helpline_railway_139_desc">Medical emergency on train, coach safety, security, and PNR help.</string>
+
+    <string name="helpline_rpf_182_name">Railway Protection Force (RPF Security)</string>
+    <string name="helpline_rpf_182_desc">Immediate armed security assistance inside trains and stations.</string>
+
+    <string name="helpline_lpg_1906_name">LPG Gas Leak Emergency Helpline</string>
+    <string name="helpline_lpg_1906_desc">Immediate mechanic dispatch for cooking gas cylinder leaks.</string>
+
+    <string name="helpline_electricity_1912_name">Electricity Complaint &amp; Power Outage</string>
+    <string name="helpline_electricity_1912_desc">Report transformer faults, live wire hazards, and power cuts.</string>
+
+    <string name="helpline_maternal_102_name">Maternal &amp; Neonatal Ambulance</string>
+    <string name="helpline_maternal_102_desc">Free ambulance service for pregnant women and infants.</string>
+
+    <string name="helpline_health_advice_104_name">Health Advice &amp; Medical Helpline</string>
+    <string name="helpline_health_advice_104_desc">Medical advice, blood bank info, and non-emergency triage.</string>
+
+    <string name="helpline_poison_info_name">National Poison Information Centre</string>
+    <string name="helpline_poison_info_desc">Immediate clinical guidance on poisoning, snakebite, or chemical overdose.</string>
+
+    <string name="helpline_telemanas_14416_name">National Tele-Mental Health (Tele-MANAS)</string>
+    <string name="helpline_telemanas_14416_desc">Free 24x7 mental health counselling &amp; crisis intervention in 20+ languages.</string>
+
+    <string name="helpline_kiran_mental_name">KIRAN Mental Health Rehabilitation</string>
+    <string name="helpline_kiran_mental_desc">Psychological support, suicide prevention, and distress management.</string>
+
+    <string name="helpline_ndma_1078_name">National Disaster Management (NDMA)</string>
+    <string name="helpline_ndma_1078_desc">Earthquake, flood, cyclone, and national disaster coordination.</string>
+
+    <string name="helpline_seoc_1070_name">State Emergency Operations Centre (SEOC)</string>
+    <string name="helpline_seoc_1070_desc">State-level disaster relief and emergency coordination.</string>
+
+    <string name="helpline_deoc_1077_name">District Emergency Operations (DEOC)</string>
+    <string name="helpline_deoc_1077_desc">24x7 local district disaster control via District Collector office.</string>
+
+    <string name="helpline_nia_terror_name">Anti-Terror / NIA Helpline</string>
+    <string name="helpline_nia_terror_desc">Report suspicious terror activities or national security threats.</string>
+
+    <string name="helpline_coastal_1093_name">Coastal Security Helpline</string>
+    <string name="helpline_coastal_1093_desc">Coastal and maritime border security reporting.</string>
+
+    <string name="helpline_road_accident_1073_name">Road Accident &amp; State Traffic Help</string>
+    <string name="helpline_road_accident_1073_desc">Road accident emergency and traffic police response.</string>
+
+    <string name="helpline_telecom_fraud_14422_name">Telecom Fraud &amp; Lost Mobile (Sanchar Saathi)</string>
+    <string name="helpline_telecom_fraud_14422_desc">Block stolen mobile IMEIs and report fraudulent telecom calls.</string>
+
+    <string name="helpline_elderline_14567_name">Senior Citizen Helpline (Elder Line)</string>
+    <string name="helpline_elderline_14567_desc">Abuse rescue, pension help, and legal support for senior citizens.</string>
+
+    <string name="helpline_forest_fire_1926_name">Forest Fire &amp; Wildlife Rescue Helpline</string>
+    <string name="helpline_forest_fire_1926_desc">Report forest fires, wildlife poaching, and snake/animal rescue.</string>
+
+    <string name="helpline_animal_1962_name">Animal Welfare &amp; Cruelty Prevention</string>
+    <string name="helpline_animal_1962_desc">Emergency mobile veterinary ambulance and livestock rescue.</string>
+
+    <string name="helpline_tourist_1363_name">Tourist Helpline (Domestic &amp; Foreign)</string>
+    <string name="helpline_tourist_1363_desc">Multilingual assistance (12 languages) for travellers in distress.</string>
+
+    <string name="first_aid_cpr_title">Adult Hands-Only CPR</string>
+    <string name="first_aid_cpr_summary">Life-saving chest compressions for cardiac arrest when someone is unresponsive and not breathing.</string>
+
+    <string name="first_aid_heart_attack_title">Heart Attack Response</string>
+    <string name="first_aid_heart_attack_summary">Immediate steps for sudden chest pain, sweating, or shortness of breath.</string>
+
+    <string name="first_aid_snake_bite_title">Snake Bite Protocol</string>
+    <string name="first_aid_snake_bite_summary">Life-saving immobilization steps to slow venom spread until hospital anti-venom.</string>
+
+    <string name="first_aid_severe_bleeding_title">Severe Bleeding &amp; Hemorrhage</string>
+    <string name="first_aid_severe_bleeding_summary">Rapid bleeding control for deep cuts or trauma wounds.</string>
+
+    <string name="first_aid_choking_title">Choking (Heimlich Maneuver)</string>
+    <string name="first_aid_choking_summary">Clear a blocked airway using back blows and abdominal thrusts.</string>
+
+    <string name="first_aid_burns_title">Burns &amp; Scalds</string>
+    <string name="first_aid_burns_summary">Safe cooling and protection for thermal, scald, or chemical burns.</string>
+
+    <string name="first_aid_dog_bite_title">Dog &amp; Animal Bite (Rabies Safety)</string>
+    <string name="first_aid_dog_bite_summary">Immediate wound washing and rabies post-exposure steps.</string>
+
+    <string name="first_aid_electric_shock_title">Electric Shock &amp; High Voltage</string>
+    <string name="first_aid_electric_shock_summary">Safe power isolation and victim rescue without touching live current.</string>
+</resources>

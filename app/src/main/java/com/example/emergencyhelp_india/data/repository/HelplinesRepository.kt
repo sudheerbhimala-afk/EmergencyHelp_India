@@ -67,7 +67,7 @@ object HelplinesRepository {
             nodalMinistry = "State ACB / Central Vigilance Commission",
             operatingHours = "24x7",
             priorityLevel = "Standard",
-            iconRes = R.drawable.ic_shield,
+            iconRes = R.drawable.ic_org_gavel,
             priority = 76,
             isNational = true,
             keywords = listOf("corruption", "bribe", "acb", "cvc", "vigilance", "1064")
@@ -99,7 +99,7 @@ object HelplinesRepository {
             nodalMinistry = "Coastal Police / MHA",
             operatingHours = "24x7",
             priorityLevel = "Critical",
-            iconRes = R.drawable.ic_shield,
+            iconRes = R.drawable.ic_org_anchor,
             priority = 83,
             isNational = true,
             keywords = listOf("coastal", "sea", "maritime", "fishermen", "coast guard", "1093")
@@ -165,7 +165,7 @@ object HelplinesRepository {
             nodalMinistry = "AIIMS New Delhi",
             operatingHours = "24x7",
             priorityLevel = "Critical",
-            iconRes = R.drawable.ic_first_aid,
+            iconRes = R.drawable.ic_hospital,
             priority = 89,
             isNational = true,
             keywords = listOf("poison", "snakebite", "toxic", "chemical", "overdose", "aiims")
@@ -181,7 +181,7 @@ object HelplinesRepository {
             nodalMinistry = "Ministry of Health & Family Welfare",
             operatingHours = "24x7",
             priorityLevel = "High",
-            iconRes = R.drawable.ic_first_aid,
+            iconRes = R.drawable.ic_org_psychology,
             priority = 88,
             isNational = true,
             keywords = listOf("mental health", "depression", "suicide", "anxiety", "tele-manas", "counselling", "14416")
@@ -197,7 +197,7 @@ object HelplinesRepository {
             nodalMinistry = "Min. of Social Justice & Empowerment",
             operatingHours = "24x7",
             priorityLevel = "High",
-            iconRes = R.drawable.ic_first_aid,
+            iconRes = R.drawable.ic_org_psychology,
             priority = 85,
             isNational = true,
             keywords = listOf("kiran", "stress", "suicide", "depression", "psychology", "mental")
@@ -213,7 +213,7 @@ object HelplinesRepository {
             nodalMinistry = "NOTTO (MoHFW)",
             operatingHours = "24x7",
             priorityLevel = "Standard",
-            iconRes = R.drawable.ic_ambulance,
+            iconRes = R.drawable.ic_org_heart,
             priority = 75,
             isNational = true,
             keywords = listOf("organ", "kidney", "liver", "pledge", "transplant", "notto")
@@ -229,7 +229,7 @@ object HelplinesRepository {
             nodalMinistry = "National AIDS Control Org (NACO)",
             operatingHours = "24x7",
             priorityLevel = "Standard",
-            iconRes = R.drawable.ic_ambulance,
+            iconRes = R.drawable.ic_org_blood,
             priority = 74,
             isNational = true,
             keywords = listOf("blood", "aids", "hiv", "naco", "plasma", "1097")
@@ -245,7 +245,7 @@ object HelplinesRepository {
             nodalMinistry = "National Health Authority (NHA)",
             operatingHours = "24x7",
             priorityLevel = "Standard",
-            iconRes = R.drawable.ic_ambulance,
+            iconRes = R.drawable.ic_hospital,
             priority = 73,
             isNational = true,
             keywords = listOf("ayushman", "pmjay", "hospital", "health card", "insurance", "14555")
@@ -343,7 +343,7 @@ object HelplinesRepository {
             nodalMinistry = "Ministry of Defence / Coast Guard",
             operatingHours = "24x7",
             priorityLevel = "Critical",
-            iconRes = R.drawable.ic_shield,
+            iconRes = R.drawable.ic_org_anchor,
             priority = 84,
             isNational = true,
             keywords = listOf("coast guard", "sea", "maritime", "ship", "boat", "drowning", "1554")
@@ -441,7 +441,7 @@ object HelplinesRepository {
             nodalMinistry = "Min. of Social Justice & Empowerment",
             operatingHours = "8 AM - 8 PM",
             priorityLevel = "High",
-            iconRes = R.drawable.ic_shield,
+            iconRes = R.drawable.ic_org_elderly,
             priority = 82,
             isNational = true,
             keywords = listOf("elder", "senior", "old age", "pension", "grandparents", "abuse", "14567")
@@ -457,7 +457,7 @@ object HelplinesRepository {
             nodalMinistry = "Min. of Social Justice & Empowerment",
             operatingHours = "24x7",
             priorityLevel = "High",
-            iconRes = R.drawable.ic_shield,
+            iconRes = R.drawable.ic_org_gavel,
             priority = 81,
             isNational = true,
             keywords = listOf("sc", "st", "atrocity", "caste discrimination", "poa", "14566")
@@ -507,7 +507,7 @@ object HelplinesRepository {
             nodalMinistry = "Ministry of Railways / IRCTC",
             operatingHours = "24x7",
             priorityLevel = "Critical",
-            iconRes = R.drawable.ic_traffic,
+            iconRes = R.drawable.ic_org_train,
             priority = 92,
             isNational = true,
             keywords = listOf("railway", "train", "railmadad", "berth", "medical in train", "irctc", "139")
@@ -523,7 +523,7 @@ object HelplinesRepository {
             nodalMinistry = "Railway Protection Force (RPF)",
             operatingHours = "24x7",
             priorityLevel = "Critical",
-            iconRes = R.drawable.ic_shield,
+            iconRes = R.drawable.ic_org_train,
             priority = 88,
             isNational = true,
             keywords = listOf("rpf", "train theft", "harassment in train", "railway police", "182")
@@ -539,7 +539,7 @@ object HelplinesRepository {
             nodalMinistry = "Ministry of Civil Aviation (AirSewa)",
             operatingHours = "24x7",
             priorityLevel = "Standard",
-            iconRes = R.drawable.ic_traffic,
+            iconRes = R.drawable.ic_org_flight,
             priority = 72,
             isNational = true,
             keywords = listOf("flight", "airport", "airsewa", "airline", "baggage", "dgca")
@@ -555,7 +555,7 @@ object HelplinesRepository {
             nodalMinistry = "Ministry of Tourism",
             operatingHours = "24x7",
             priorityLevel = "High",
-            iconRes = R.drawable.ic_traffic,
+            iconRes = R.drawable.ic_org_luggage,
             priority = 80,
             isNational = true,
             keywords = listOf("tourist", "travel", "foreigner", "guide", "tourism", "1363")
@@ -573,7 +573,7 @@ object HelplinesRepository {
             nodalMinistry = "Ministry of Power / State DISCOMs",
             operatingHours = "24x7",
             priorityLevel = "High",
-            iconRes = R.drawable.ic_warning,
+            iconRes = R.drawable.ic_bolt,
             priority = 86,
             isNational = true,
             keywords = listOf("electricity", "power cut", "current", "transformer", "wire", "discom", "1912")
@@ -589,7 +589,7 @@ object HelplinesRepository {
             nodalMinistry = "Indane / Bharatgas / HP Gas (MoPNG)",
             operatingHours = "24x7",
             priorityLevel = "Critical",
-            iconRes = R.drawable.ic_fire,
+            iconRes = R.drawable.ic_org_gas,
             priority = 90,
             isNational = true,
             keywords = listOf("gas leak", "lpg", "cylinder", "fire", "indane", "bharatgas", "hp gas", "1906")
@@ -605,7 +605,7 @@ object HelplinesRepository {
             nodalMinistry = "State Jal Boards / Municipal Corps",
             operatingHours = "24x7",
             priorityLevel = "Standard",
-            iconRes = R.drawable.ic_warning,
+            iconRes = R.drawable.ic_org_water,
             priority = 71,
             isNational = true,
             keywords = listOf("water", "sewage", "jal board", "pipe burst", "drain", "1916")
@@ -621,7 +621,7 @@ object HelplinesRepository {
             nodalMinistry = "Ministry of Housing & Urban Affairs",
             operatingHours = "24x7",
             priorityLevel = "Standard",
-            iconRes = R.drawable.ic_shield,
+            iconRes = R.drawable.ic_org_city,
             priority = 70,
             isNational = true,
             keywords = listOf("garbage", "manhole", "municipal", "drainage", "safai", "1969")
@@ -671,7 +671,7 @@ object HelplinesRepository {
             nodalMinistry = "Reserve Bank of India (RBI)",
             operatingHours = "9:30 AM - 5:15 PM",
             priorityLevel = "Standard",
-            iconRes = R.drawable.ic_shield,
+            iconRes = R.drawable.ic_org_bank,
             priority = 75,
             isNational = true,
             keywords = listOf("rbi", "bank complaint", "atm", "dispute", "ombudsman", "14448")
@@ -687,7 +687,7 @@ object HelplinesRepository {
             nodalMinistry = "Department of Consumer Affairs",
             operatingHours = "8 AM - 8 PM",
             priorityLevel = "Standard",
-            iconRes = R.drawable.ic_shield,
+            iconRes = R.drawable.ic_org_gavel,
             priority = 73,
             isNational = true,
             keywords = listOf("consumer", "e-commerce fraud", "refund", "cheated", "nch", "1915")
@@ -703,7 +703,7 @@ object HelplinesRepository {
             nodalMinistry = "Unique Identification Authority (UIDAI)",
             operatingHours = "24x7",
             priorityLevel = "Standard",
-            iconRes = R.drawable.ic_shield,
+            iconRes = R.drawable.ic_org_fingerprint,
             priority = 72,
             isNational = true,
             keywords = listOf("aadhaar", "uidai", "biometric lock", "identity theft", "1947")
@@ -719,7 +719,7 @@ object HelplinesRepository {
             nodalMinistry = "Election Commission of India (ECI)",
             operatingHours = "24x7",
             priorityLevel = "Standard",
-            iconRes = R.drawable.ic_shield,
+            iconRes = R.drawable.ic_org_vote,
             priority = 71,
             isNational = true,
             keywords = listOf("voter", "election", "eci", "epic", "booth", "cvigil", "1950")
@@ -737,7 +737,7 @@ object HelplinesRepository {
             nodalMinistry = "Ministry of Agriculture & Farmers Welfare",
             operatingHours = "6 AM - 10 PM",
             priorityLevel = "Standard",
-            iconRes = R.drawable.ic_shield,
+            iconRes = R.drawable.ic_org_agriculture,
             priority = 75,
             isNational = true,
             keywords = listOf("kisan", "farmer", "crop", "agriculture", "pest", "weather", "1551")
@@ -753,7 +753,7 @@ object HelplinesRepository {
             nodalMinistry = "State Forest Departments / MoEFCC",
             operatingHours = "24x7",
             priorityLevel = "High",
-            iconRes = R.drawable.ic_fire,
+            iconRes = R.drawable.ic_org_forest,
             priority = 82,
             isNational = true,
             keywords = listOf("forest fire", "wildlife", "animal rescue", "snake rescue", "poaching", "1926")
@@ -769,7 +769,7 @@ object HelplinesRepository {
             nodalMinistry = "Dept of Animal Husbandry (Mobile Vet)",
             operatingHours = "24x7",
             priorityLevel = "High",
-            iconRes = R.drawable.ic_shield,
+            iconRes = R.drawable.ic_org_pets,
             priority = 81,
             isNational = true,
             keywords = listOf("animal", "veterinary", "dog", "cow", "injured animal", "vet ambulance", "1962")

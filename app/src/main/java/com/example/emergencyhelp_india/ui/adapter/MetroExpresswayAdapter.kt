@@ -8,11 +8,15 @@ import androidx.recyclerview.widget.RecyclerView
 import com.example.emergencyhelp_india.R
 import com.example.emergencyhelp_india.data.model.MetroExpresswayInfo
 import com.example.emergencyhelp_india.databinding.ItemMetroExpresswayBinding
+import com.example.emergencyhelp_india.util.EmergencyActionHelper
 
 class MetroExpresswayAdapter(
     private var items: List<MetroExpresswayInfo>,
     private val onDialNumber: (String) -> Unit
 ) : RecyclerView.Adapter<MetroExpresswayAdapter.MetroViewHolder>() {
+
+    private var detectedStdCode: String? = null
+    private var detectedLocationLabel: String? = null
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): MetroViewHolder {
         val binding = ItemMetroExpresswayBinding.inflate(
@@ -34,6 +38,12 @@ class MetroExpresswayAdapter(
         notifyDataSetChanged()
     }
 
+    fun updateDetectedLocation(stdCode: String?, locationLabel: String?) {
+        detectedStdCode = stdCode?.takeIf { it.isNotBlank() }
+        detectedLocationLabel = locationLabel?.takeIf { it.isNotBlank() }
+        notifyDataSetChanged()
+    }
+
     inner class MetroViewHolder(private val binding: ItemMetroExpresswayBinding) :
         RecyclerView.ViewHolder(binding.root) {
 
@@ -42,9 +52,23 @@ class MetroExpresswayAdapter(
             binding.tvMetroName.text = item.name
 
             val isUniversal = item.stdCode == "<STD Code>"
+            val activeStd = detectedStdCode
+            fun resolveStd(text: String): String {
+                return if (isUniversal && activeStd != null) {
+                    text.replace("<STD Code>", activeStd)
+                } else {
+                    text
+                }
+            }
+
             if (isUniversal) {
-                binding.tvMetroSub.text = "All 780+ Districts • Nationwide Standard"
-                binding.tvMetroBadge.text = "UNIVERSAL"
+                binding.tvMetroSub.text = if (activeStd != null) {
+                    val locSuffix = if (detectedLocationLabel != null) " ($detectedLocationLabel)" else ""
+                    "Detected STD: $activeStd$locSuffix • All 780+ Districts"
+                } else {
+                    "All 780+ Districts • Nationwide Standard"
+                }
+                binding.tvMetroBadge.text = if (activeStd != null) "STD: $activeStd" else "UNIVERSAL"
                 binding.tvMetroBadge.setTextColor(ContextCompat.getColor(context, R.color.emergency_red))
             } else if (item.isExpressway) {
                 binding.tvMetroSub.text = "${item.state} • Expressway Corridor"
@@ -57,23 +81,26 @@ class MetroExpresswayAdapter(
             }
 
             // Row 1: DEOC
-            binding.tvDeoc.text = item.deoc
+            val deocText = resolveStd(item.deoc)
+            binding.tvDeoc.text = deocText
             binding.btnCallDeoc.setOnClickListener {
-                onDialNumber(extractDialable(item.deoc))
+                onDialNumber(extractDialable(deocText))
             }
 
             // Row 2: Police
-            binding.tvPolice.text = item.police
+            val policeText = resolveStd(item.police)
+            binding.tvPolice.text = policeText
             binding.tvPoliceLabel.text = if (item.isExpressway) "Highway Patrol / Police" else "Police Control Room"
             binding.btnCallPolice.setOnClickListener {
-                onDialNumber(extractDialable(item.police))
+                onDialNumber(extractDialable(policeText))
             }
 
             // Row 3: Municipal / Civic
-            binding.tvMunicipal.text = item.municipal
+            val municipalText = resolveStd(item.municipal)
+            binding.tvMunicipal.text = municipalText
             binding.tvMunicipalLabel.text = if (item.isExpressway) "Authority Control Room" else "Civic / Municipal Control"
             binding.btnCallMunicipal.setOnClickListener {
-                onDialNumber(extractDialable(item.municipal))
+                onDialNumber(extractDialable(municipalText))
             }
 
             // Row 4: Utility / Expressway SOS
@@ -85,8 +112,12 @@ class MetroExpresswayAdapter(
             }
 
             // Footer notes
-            binding.tvMetroNotes.text = item.notes
-            binding.tvMetroNotes.visibility = if (item.notes.isNotBlank()) View.VISIBLE else View.GONE
+            val notesText = resolveStd(item.notes)
+            binding.tvMetroNotes.text = notesText
+            binding.tvMetroNotes.visibility = if (notesText.isNotBlank()) View.VISIBLE else View.GONE
+            if (notesText.isNotBlank()) {
+                EmergencyActionHelper.makeLinksClickable(binding.tvMetroNotes)
+            }
         }
 
         private fun extractDialable(raw: String): String {

@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">आपातकालीन सहायता - भारत</string>
+    <string name="app_tagline">राष्ट्रीय हेल्पलाइन एवं व्यक्तिगत सुरक्षा नेटवर्क</string>
+    <string name="app_version_label">संस्करण 4.0 (v4)</string>
+    <string name="app_version_name">v4.0</string>
+
+    <string name="sos_title">आपातकालीन SOS</string>
+    <string name="sos_sub">112 कॉल और GPS संदेश तुरंत भेजने के लिए टैप करें</string>
+    <string name="sos_calling_112">112 पर कॉल हो रही है…</string>
+    <string name="sos_beacon_active">SOS अलर्ट सक्रिय</string>
+    <string name="sos_alarm_toggle">सायरन अलार्म</string>
+    <string name="sos_strobe_toggle">SOS फ़्लैश लाइट</string>
+
+    <string name="search_hint">हेल्पलाइन, राज्य, शहर या सेवा खोजें…</string>
+    <string name="category_all">सभी सेवाएं</string>
+    <string name="category_police">पुलिस और सुरक्षा</string>
+    <string name="category_medical">चिकित्सा और एम्बुलेंस</string>
+    <string name="category_women">महिला और बाल सुरक्षा</string>
+    <string name="category_cyber">साइबर अपराध</string>
+    <string name="category_travel">राजमार्ग और रेल</string>
+    <string name="category_disaster">आपदा और राहत</string>
+
+    <string name="scope_national">अखिल भारतीय (47)</string>
+    <string name="scope_states">राज्य और UT (36)</string>
+    <string name="scope_metros">मेट्रो और एक्सप्रेसवे (23)</string>
+
+    <string name="universal_formula_badge">सार्वभौमिक ज़िला मानक (780+ ज़िले)</string>
+    <string name="universal_formula_title">ज़िला डायलिंग मानक</string>
+    <string name="universal_formula_desc">भारत के किसी भी ज़िले के लिए: आपदा नियंत्रण हेतु &lt;STD कोड&gt; + 1077 या ज़िला पुलिस हेतु &lt;STD कोड&gt; + 100 डायल करें।</string>
+    <string name="dept_police">पुलिस</string>
+    <string name="dept_ambulance">एम्बुलेंस</string>
+    <string name="dept_fire">अग्निशमन</string>
+    <string name="dept_disaster">आपदा (SEOC)</string>
+    <string name="dept_highway">राजमार्ग गश्त</string>
+    <string name="dept_electricity">बिजली विभाग</string>
+    <string name="dept_women_child">महिला एवं बाल</string>
+    <string name="dept_forest_cm">वन / मुख्यमंत्री मदद</string>
+    <string name="dept_portal">आधिकारिक पोर्टल</string>
+    <string name="action_open">पोर्टल</string>
+
+    <string name="tab_helplines">हेल्पलाइन</string>
+    <string name="tab_first_aid">प्राथमिक उपचार</string>
+    <string name="tab_contacts">ICE संपर्क</string>
+    <string name="tab_nearby">आस-पास मदद</string>
+
+    <string name="action_call">कॉल करें</string>
+    <string name="action_copy">कॉपी</string>
+    <string name="action_share">साझा करें</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_save">सहेजें</string>
+    <string name="action_delete">हटाएं</string>
+    <string name="action_add_contact">आपातकालीन संपर्क जोड़ें</string>
+    <string name="action_send_sms">SOS SMS भेजें</string>
+
+    <string name="location_fetching">GPS लोकेशन खोजी जा रही है…</string>
+    <string name="location_unknown">लोकेशन अनुमति आवश्यक है</string>
+    <string name="nearby_hospitals">नज़दीकी अस्पताल खोजें</string>
+    <string name="nearby_police">नज़दीकी पुलिस स्टेशन खोजें</string>
+    <string name="nearby_pharmacies">24x7 मेडिकल स्टोर खोजें</string>
+    <string name="nearby_fire_stations">नज़दीकी दमकल केंद्र खोजें</string>
+
+    <string name="copied_to_clipboard">%1$s क्लिपबोर्ड पर कॉपी हो गया</string>
+    <string name="sos_sms_sent">आपकी GPS लोकेशन के साथ आपातकालीन SMS भेज दिया गया</string>
+    <string name="sos_countdown_msg">%1$d सेकंड में आपातकालीन SOS शुरू हो रहा है…</string>
+    <string name="contact_added">आपातकालीन संपर्क सहेजा गया</string>
+    <string name="contact_deleted">संपर्क हटाया गया</string>
+
+    <string name="settings_title">ऐप जानकारी एवं भाषा</string>
+    <string name="about_title">आपातकालीन सहायता - भारत</string>
+    <string name="about_version">संस्करण 4.0 (v4)</string>
+    <string name="about_desc">भारत के नागरिकों और यात्रियों के लिए विशेष रूप से तैयार ऑफ़लाइन-सक्षम आपातकालीन सहायता ऐप। संकट के समय स्पष्ट और शांत उपयोग के लिए उच्च-कंट्रास्ट डार्क डिज़ाइन।\n\nसभी प्रमुख नंबर (112, 100, 101, 108, 1091, 1098, 1930) बिना इंटरनेट के भी उपलब्ध हैं।</string>
+    <string name="about_highlights_title">मुख्य विशेषताएं (संस्करण 4.0)</string>
+    <string name="about_highlights_body">• 8 केंद्रीय मंत्रालयों और श्रेणियों की 47 अखिल भारतीय हेल्पलाइन\n• 36 राज्यों और केंद्र शासित प्रदेशों की 9 विभागों की निर्देशिका\n• 780+ ज़िलों के लिए डायनामिक STD कोड और ज़िला पोर्टल\n• 18 मेट्रो और 5 एक्सप्रेसवे 24x7 नियंत्रण कक्ष\n• फ़ोन कॉन्टैक्ट पिकर और GPS SMS के साथ ICE संपर्क\n• ऑफ़लाइन सायरन, SOS टॉर्च और प्राथमिक उपचार गाइड</string>
+    <string name="language_label">ऐप की भाषा (भारतीय रुपये के नोट की भाषाएं)</string>
+    <string name="language_hint">अपनी पसंदीदा भाषा चुनें और पूरे ऐप में लागू करने के लिए \'हो गया\' दबाएं।</string>
+    <string name="action_done">हो गया</string>
+
+    <string name="india_gps_ready">भारत • GPS तैयार</string>
+    <string name="siren_short">सायरन</string>
+    <string name="torch_short">टॉर्च</string>
+    <string name="first_aid_title">ऑफ़लाइन प्राथमिक उपचार</string>
+    <string name="first_aid_subtitle">सजग रहें, जीवन बचाएं। 100% ऑफ़लाइन चिकित्सा निर्देश।</string>
+    <string name="ice_title">व्यक्तिगत ICE संपर्क</string>
+    <string name="ice_subtitle">संकट के समय इन विश्वसनीय परिजनों या मित्रों को आपकी लाइव GPS लोकेशन के साथ तुरंत SOS संदेश भेजा जाएगा।</string>
+    <string name="add_contact_short">संपर्क जोड़ें</string>
+    <string name="no_ice_contacts">अभी तक कोई ICE संपर्क नहीं जुड़ा है।</string>
+    <string name="no_ice_contacts_hint">परिवार या मित्रों को जोड़ने के लिए ऊपर \'संपर्क जोड़ें\' पर टैप करें।</string>
+    <string name="nearby_subtitle">आस-पास के पुलिस स्टेशन, अस्पताल और अन्य सहायता सेवाएं खोजें।</string>
+    <string name="quick_access">त्वरित पहुंच</string>
+    <string name="nearby_hospitals_sub">सरकारी अस्पताल, ट्रॉमा सेंटर और ICU</string>
+    <string name="nearby_police_sub">थाना, पुलिस चौकी और ट्रैफ़िक पोस्ट</string>
+    <string name="nearby_pharmacies_sub">24 घंटे खुले मेडिकल स्टोर और केमिस्ट</string>
+    <string name="nearby_fire_sub">अग्निशमन केंद्र और बचाव मुख्यालय</string>
+    <string name="cat_all">सभी सेवाएं</string>
+    <string name="cat_police">पुलिस और सुरक्षा</string>
+    <string name="cat_medical">चिकित्सा और स्वास्थ्य</string>
+    <string name="cat_disaster">अग्निशमन और आपदा</string>
+    <string name="cat_women_child">महिला एवं बाल</string>
+    <string name="cat_travel">राजमार्ग और रेल</string>
+    <string name="cat_cyber">साइबर और बैंकिंग</string>
+    <string name="cat_utilities">उपयोगिता एवं नागरिक</string>
+    <string name="cat_wildlife">वन और वन्यजीव</string>
+</resources>
