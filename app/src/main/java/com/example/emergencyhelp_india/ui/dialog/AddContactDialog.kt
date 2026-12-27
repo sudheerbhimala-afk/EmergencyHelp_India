@@ -18,13 +18,14 @@ import com.example.emergencyhelp_india.databinding.DialogAddContactBinding
 import com.google.android.material.bottomsheet.BottomSheetDialogFragment
 
 class AddContactDialog(
+    private val existingContact: PersonalContact? = null,
     private val onContactSaved: () -> Unit
 ) : BottomSheetDialogFragment() {
 
     private var _binding: DialogAddContactBinding? = null
     private val binding get() = _binding!!
 
-    private var selectedRelation: String = "Family"
+    private var selectedRelation: String = existingContact?.relation ?: "Family"
 
     private val pickContactLauncher = registerForActivityResult(
         ActivityResultContracts.StartActivityForResult()
@@ -71,6 +72,13 @@ class AddContactDialog(
         super.onViewCreated(view, savedInstanceState)
         val contactsManager = PersonalContactsManager(requireContext())
 
+        if (existingContact != null) {
+            binding.tvDialogTitle.text = "Edit ICE Contact"
+            binding.etContactName.setText(existingContact.name)
+            binding.etContactPhone.setText(existingContact.phone)
+            binding.btnSaveContact.text = "Update Contact"
+        }
+
         setupRelationChips()
 
         binding.btnPickFromPhone.setOnClickListener {
@@ -96,13 +104,22 @@ class AddContactDialog(
                 return@setOnClickListener
             }
 
-            val contact = PersonalContact(
-                name = name,
-                phone = phone,
-                relation = selectedRelation
-            )
+            if (existingContact != null) {
+                val updated = existingContact.copy(
+                    name = name,
+                    phone = phone,
+                    relation = selectedRelation
+                )
+                contactsManager.updateContact(updated)
+            } else {
+                val contact = PersonalContact(
+                    name = name,
+                    phone = phone,
+                    relation = selectedRelation
+                )
+                contactsManager.addContact(contact)
+            }
 
-            contactsManager.addContact(contact)
             Toast.makeText(requireContext(), getString(R.string.contact_added), Toast.LENGTH_SHORT).show()
             onContactSaved()
             dismiss()
@@ -116,6 +133,7 @@ class AddContactDialog(
             binding.chipDoctor to "Doctor",
             binding.chipGuardian to "Guardian"
         )
+        updateChipStyles(chips)
 
         for ((chip, relation) in chips) {
             chip.setOnClickListener {
@@ -130,10 +148,10 @@ class AddContactDialog(
             val isSelected = relation == selectedRelation
             if (isSelected) {
                 chip.setBackgroundResource(R.drawable.bg_neu_pill_selected)
-                chip.setTextColor(ContextCompat.getColor(requireContext(), R.color.black))
+                chip.setTextColor(ContextCompat.getColor(requireContext(), R.color.v4_bg_primary))
             } else {
                 chip.setBackgroundResource(R.drawable.bg_neu_pill)
-                chip.setTextColor(ContextCompat.getColor(requireContext(), R.color.text_primary))
+                chip.setTextColor(ContextCompat.getColor(requireContext(), R.color.v4_text_primary))
             }
         }
     }
@@ -145,6 +163,7 @@ class AddContactDialog(
 
     companion object {
         const val TAG = "AddContactDialog"
-        fun newInstance(onSaved: () -> Unit) = AddContactDialog(onSaved)
+        fun newInstance(existingContact: PersonalContact? = null, onSaved: () -> Unit) =
+            AddContactDialog(existingContact, onSaved)
     }
 }

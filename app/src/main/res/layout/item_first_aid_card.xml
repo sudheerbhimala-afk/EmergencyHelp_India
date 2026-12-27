@@ -11,7 +11,7 @@
     android:clickable="true"
     android:focusable="true"
     android:orientation="vertical"
-    android:padding="16dp">
+    android:padding="18dp">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -20,9 +20,10 @@
         android:orientation="horizontal">
 
         <FrameLayout
+            android:id="@+id/guideIconContainer"
             android:layout_width="48dp"
             android:layout_height="48dp"
-            android:background="@drawable/bg_v3_circle_red">
+            android:background="@drawable/bg_v4_icon_box_red">
 
             <ImageView
                 android:id="@+id/ivGuideIcon"
@@ -30,14 +31,14 @@
                 android:layout_height="24dp"
                 android:layout_gravity="center"
                 android:src="@drawable/ic_first_aid"
-                app:tint="@color/emergency_red"
+                app:tint="@color/v4_red"
                 tools:ignore="ContentDescription" />
         </FrameLayout>
 
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginStart="12dp"
+            android:layout_marginStart="14dp"
             android:layout_weight="1"
             android:orientation="vertical">
 
@@ -45,9 +46,7 @@
                 android:id="@+id/tvGuideTitle"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:textColor="@color/text_primary"
-                android:textSize="16sp"
-                android:textStyle="bold"
+                android:textAppearance="@style/TextAppearance.V4.CardTitle"
                 tools:text="Adult Hands-Only CPR" />
 
             <TextView
@@ -55,15 +54,17 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
-                android:textColor="@color/text_secondary"
+                android:textColor="@color/v4_text_secondary"
                 android:textSize="12sp"
                 tools:text="हृदय गति रुकने पर सीपीआर" />
         </LinearLayout>
 
         <ImageView
-            android:layout_width="22dp"
-            android:layout_height="22dp"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_marginStart="8dp"
             android:src="@drawable/ic_chevron_right"
+            app:tint="@color/v4_text_secondary"
             tools:ignore="ContentDescription" />
     </LinearLayout>
 
@@ -71,10 +72,10 @@
         android:id="@+id/tvGuideSummary"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="10dp"
-        android:lineSpacingExtra="2dp"
-        android:textColor="@color/text_secondary"
-        android:textSize="13sp"
+        android:layout_marginTop="12dp"
+        android:ellipsize="end"
+        android:maxLines="3"
+        android:textAppearance="@style/TextAppearance.V4.Body"
         tools:text="Immediate hands-only chest compressions can double or triple a cardiac arrest victim's chance of survival." />
 
 </LinearLayout>

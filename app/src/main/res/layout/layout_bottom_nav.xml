@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/bottomGlassNav"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/v4_nav_height"
+    android:layout_marginStart="12dp"
+    android:layout_marginEnd="12dp"
+    android:layout_marginBottom="8dp"
+    android:background="@drawable/bg_v4_nav_pill"
+    android:elevation="8dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="6dp"
+    android:paddingEnd="6dp">
+
+    <!-- Nav 1: Helplines -->
+    <LinearLayout
+        android:id="@+id/navTabHelplines"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_v4_nav_item_active"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/ivNavHelplines"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_phone"
+            app:tint="@color/v4_gold"
+            tools:ignore="ContentDescription" />
+
+        <TextView
+            android:id="@+id/tvNavHelplines"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="@string/tab_helplines"
+            android:textColor="@color/v4_gold"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <View
+            android:id="@+id/indNavHelplines"
+            android:layout_width="18dp"
+            android:layout_height="2.5dp"
+            android:layout_marginTop="2dp"
+            android:background="@drawable/bg_v4_nav_indicator" />
+    </LinearLayout>
+
+    <!-- Nav 2: First Aid -->
+    <LinearLayout
+        android:id="@+id/navTabFirstAid"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_weight="1"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/ivNavFirstAid"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_first_aid"
+            app:tint="@color/v4_text_secondary"
+            tools:ignore="ContentDescription" />
+
+        <TextView
+            android:id="@+id/tvNavFirstAid"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="@string/tab_first_aid"
+            android:textColor="@color/v4_text_secondary"
+            android:textSize="11sp" />
+
+        <View
+            android:id="@+id/indNavFirstAid"
+            android:layout_width="18dp"
+            android:layout_height="2.5dp"
+            android:layout_marginTop="2dp"
+            android:background="@drawable/bg_v4_nav_indicator"
+            android:visibility="invisible" />
+    </LinearLayout>
+
+    <!-- Nav 3: ICE Contacts -->
+    <LinearLayout
+        android:id="@+id/navTabContacts"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_weight="1"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/ivNavContacts"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_contacts"
+            app:tint="@color/v4_text_secondary"
+            tools:ignore="ContentDescription" />
+
+        <TextView
+            android:id="@+id/tvNavContacts"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="@string/tab_contacts"
+            android:textColor="@color/v4_text_secondary"
+            android:textSize="11sp" />
+
+        <View
+            android:id="@+id/indNavContacts"
+            android:layout_width="18dp"
+            android:layout_height="2.5dp"
+            android:layout_marginTop="2dp"
+            android:background="@drawable/bg_v4_nav_indicator"
+            android:visibility="invisible" />
+    </LinearLayout>
+
+    <!-- Nav 4: Nearby Help -->
+    <LinearLayout
+        android:id="@+id/navTabNearby"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_weight="1"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/ivNavNearby"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_location"
+            app:tint="@color/v4_text_secondary"
+            tools:ignore="ContentDescription" />
+
+        <TextView
+            android:id="@+id/tvNavNearby"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="@string/tab_nearby"
+            android:textColor="@color/v4_text_secondary"
+            android:textSize="11sp" />
+
+        <View
+            android:id="@+id/indNavNearby"
+            android:layout_width="18dp"
+            android:layout_height="2.5dp"
+            android:layout_marginTop="2dp"
+            android:background="@drawable/bg_v4_nav_indicator"
+            android:visibility="invisible" />
+    </LinearLayout>
+
+</LinearLayout>

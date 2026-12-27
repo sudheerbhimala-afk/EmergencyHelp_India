@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- V4 Typography Hierarchy -->
+    <style name="TextAppearance.V4.ScreenTitle" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textColor">@color/v4_text_primary</item>
+        <item name="android:textSize">19sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="TextAppearance.V4.CardTitle" parent="TextAppearance.MaterialComponents.Subtitle1">
+        <item name="android:textColor">@color/v4_text_primary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.V4.SectionHeader" parent="TextAppearance.MaterialComponents.Subtitle2">
+        <item name="android:textColor">@color/v4_text_primary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+
+    <style name="TextAppearance.V4.Body" parent="TextAppearance.MaterialComponents.Body2">
+        <item name="android:textColor">@color/v4_text_secondary</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+    </style>
+
+    <style name="TextAppearance.V4.Caption" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textColor">@color/v4_text_tertiary</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+
+    <style name="TextAppearance.V4.EmergencyNumber" parent="TextAppearance.MaterialComponents.Headline5">
+        <item name="android:textColor">@color/v4_gold</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.04</item>
+    </style>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- V4 Spacing & Layout Tokens -->
+    <dimen name="v4_space_xs">4dp</dimen>
+    <dimen name="v4_space_sm">8dp</dimen>
+    <dimen name="v4_space_md">12dp</dimen>
+    <dimen name="v4_space_lg">16dp</dimen>
+    <dimen name="v4_space_xl">20dp</dimen>
+    <dimen name="v4_space_2xl">24dp</dimen>
+
+    <!-- V4 Corner Radii (22dp - 28dp cards, pills) -->
+    <dimen name="v4_radius_card">24dp</dimen>
+    <dimen name="v4_radius_card_compact">22dp</dimen>
+    <dimen name="v4_radius_banner">26dp</dimen>
+    <dimen name="v4_radius_nav">28dp</dimen>
+    <dimen name="v4_radius_pill">100dp</dimen>
+    <dimen name="v4_radius_icon_box">14dp</dimen>
+
+    <!-- V4 Component Dimensions -->
+    <dimen name="v4_touch_min">48dp</dimen>
+    <dimen name="v4_card_padding">18dp</dimen>
+    <dimen name="v4_screen_horizontal_padding">16dp</dimen>
+    <dimen name="v4_nav_height">64dp</dimen>
+</resources>

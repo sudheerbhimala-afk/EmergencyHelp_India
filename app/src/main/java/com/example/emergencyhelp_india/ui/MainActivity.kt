@@ -15,7 +15,6 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.example.emergencyhelp_india.R
-import com.example.emergencyhelp_india.data.model.EmergencyHelpline
 import com.example.emergencyhelp_india.data.model.HelplineCategory
 import com.example.emergencyhelp_india.data.repository.AppStatePreferences
 import com.example.emergencyhelp_india.data.repository.FirstAidRepository
@@ -64,6 +63,7 @@ class MainActivity : AppCompatActivity() {
     private var selectedCategory: HelplineCategory = HelplineCategory.ALL
     private var currentSearchQuery: String = ""
     private var currentLocationInfo: LocationInfo? = null
+    private var filtersExpanded: Boolean = true
 
     // Siren Visual Flashing Beacon Handler
     private var visualStrobeHandler: Handler? = null
@@ -99,7 +99,7 @@ class MainActivity : AppCompatActivity() {
         setupBottomNav()
         setupAdaptiveAdBanner()
 
-        // Restore last active tab & directory scope so user resumes right where they left off
+        // Restore last active tab & directory scope
         val lastTab = appStatePreferences.getLastSelectedTab()
         switchTab(lastTab, saveState = false)
 
@@ -130,9 +130,9 @@ class MainActivity : AppCompatActivity() {
     // --- Top Bar & Header ---
 
     private fun setupTopBar() {
-        binding.tvVersionBadge.text = getString(R.string.app_version_name)
+        binding.includeHeader.tvVersionBadge.text = getString(R.string.app_version_name)
 
-        binding.ivHeaderLogo.setOnClickListener {
+        binding.includeHeader.ivHeaderLogo.setOnClickListener {
             beaconHelper.performHapticClick()
             val intent = Intent(this, WelcomeActivity::class.java).apply {
                 putExtra(WelcomeActivity.EXTRA_SHOW_WELCOME, true)
@@ -140,7 +140,7 @@ class MainActivity : AppCompatActivity() {
             startActivity(intent)
         }
 
-        binding.btnAboutApp.setOnClickListener {
+        binding.includeHeader.btnAboutApp.setOnClickListener {
             beaconHelper.performHapticClick()
             AboutAppDialog.newInstance().show(supportFragmentManager, AboutAppDialog.TAG)
         }
@@ -149,31 +149,17 @@ class MainActivity : AppCompatActivity() {
     // --- Hero SOS Banner & Flashing Siren ---
 
     private fun setupSosBanner() {
-        binding.btnSosHero.setOnClickListener {
+        val sos = binding.includeSosCard
+        sos.btnSosHero.setOnClickListener {
             beaconHelper.performHapticClick()
             SosCountdownDialog.newInstance().show(supportFragmentManager, SosCountdownDialog.TAG)
         }
 
-        binding.pillSiren.setOnClickListener {
+        sos.pillSiren.setOnClickListener {
             beaconHelper.performHapticClick()
             beaconHelper.toggleSiren { isRunning ->
-                binding.tvHeaderSirenLabel.text = if (isRunning) "Siren: ON" else "Siren"
-                binding.pillSiren.setBackgroundResource(
-                    if (isRunning) R.drawable.bg_neu_pill_selected else R.drawable.bg_neu_pill
-                )
-                binding.tvHeaderSirenLabel.setTextColor(
-                    ContextCompat.getColor(this, if (isRunning) R.color.black else R.color.text_primary)
-                )
-
-                // Flashing lights state synchronization
-                val isStrobeOn = beaconHelper.isStrobeRunning()
-                binding.tvHeaderStrobeLabel.text = if (isStrobeOn) "Torch: ON" else "Torch"
-                binding.pillStrobe.setBackgroundResource(
-                    if (isStrobeOn) R.drawable.bg_neu_pill_selected else R.drawable.bg_neu_pill
-                )
-                binding.tvHeaderStrobeLabel.setTextColor(
-                    ContextCompat.getColor(this, if (isStrobeOn) R.color.black else R.color.text_primary)
-                )
+                updateSirenPillUi(isRunning)
+                updateStrobePillUi(beaconHelper.isStrobeRunning())
 
                 if (isRunning) {
                     startScreenVisualStrobe()
@@ -183,18 +169,36 @@ class MainActivity : AppCompatActivity() {
             }
         }
 
-        binding.pillStrobe.setOnClickListener {
+        sos.pillStrobe.setOnClickListener {
             beaconHelper.performHapticClick()
             beaconHelper.toggleStrobe { isRunning ->
-                binding.tvHeaderStrobeLabel.text = if (isRunning) "Torch: ON" else "Torch"
-                binding.pillStrobe.setBackgroundResource(
-                    if (isRunning) R.drawable.bg_neu_pill_selected else R.drawable.bg_neu_pill
-                )
-                binding.tvHeaderStrobeLabel.setTextColor(
-                    ContextCompat.getColor(this, if (isRunning) R.color.black else R.color.text_primary)
-                )
+                updateStrobePillUi(isRunning)
             }
         }
+    }
+
+    private fun updateSirenPillUi(isRunning: Boolean) {
+        val sos = binding.includeSosCard
+        sos.tvHeaderSirenLabel.text = if (isRunning) "Siren: ON" else getString(R.string.siren_short)
+        sos.pillSiren.setBackgroundResource(
+            if (isRunning) R.drawable.bg_neu_pill_selected else R.drawable.bg_neu_pill
+        )
+        val textColor = ContextCompat.getColor(this, if (isRunning) R.color.v4_bg_primary else R.color.v4_text_primary)
+        val iconColor = ContextCompat.getColor(this, if (isRunning) R.color.v4_bg_primary else R.color.v4_gold)
+        sos.tvHeaderSirenLabel.setTextColor(textColor)
+        sos.ivHeaderSirenIcon.setColorFilter(iconColor)
+    }
+
+    private fun updateStrobePillUi(isRunning: Boolean) {
+        val sos = binding.includeSosCard
+        sos.tvHeaderStrobeLabel.text = if (isRunning) "Torch: ON" else getString(R.string.torch_short)
+        sos.pillStrobe.setBackgroundResource(
+            if (isRunning) R.drawable.bg_neu_pill_selected else R.drawable.bg_neu_pill
+        )
+        val textColor = ContextCompat.getColor(this, if (isRunning) R.color.v4_bg_primary else R.color.v4_text_primary)
+        val iconColor = ContextCompat.getColor(this, if (isRunning) R.color.v4_bg_primary else R.color.v4_gold)
+        sos.tvHeaderStrobeLabel.setTextColor(textColor)
+        sos.ivHeaderStrobeIcon.setColorFilter(iconColor)
     }
 
     private fun startScreenVisualStrobe() {
@@ -208,7 +212,7 @@ class MainActivity : AppCompatActivity() {
                     return
                 }
                 visualStrobeRed = !visualStrobeRed
-                val color = if (visualStrobeRed) 0x55FF1744.toInt() else 0x55FFAB00.toInt()
+                val color = if (visualStrobeRed) 0x55E53945.toInt() else 0x55FFBD35.toInt()
                 binding.viewSirenVisualStrobe.setBackgroundColor(color)
                 visualStrobeHandler?.postDelayed(this, 180)
             }
@@ -225,37 +229,42 @@ class MainActivity : AppCompatActivity() {
     // --- Tab 1: Helplines ---
 
     private fun setupHelplinesTab() {
-        binding.etSearch.addTextChangedListener(object : TextWatcher {
+        val searchBar = binding.includeSearchBar
+        searchBar.etSearch.addTextChangedListener(object : TextWatcher {
             override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) {}
             override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) {
                 currentSearchQuery = s?.toString().orEmpty()
-                binding.btnClearSearch.visibility = if (currentSearchQuery.isNotEmpty()) View.VISIBLE else View.GONE
+                searchBar.btnClearSearch.visibility = if (currentSearchQuery.isNotEmpty()) View.VISIBLE else View.GONE
                 filterHelplines()
             }
             override fun afterTextChanged(s: Editable?) {}
         })
 
-        binding.btnClearSearch.setOnClickListener {
-            binding.etSearch.setText("")
+        searchBar.btnClearSearch.setOnClickListener {
+            searchBar.etSearch.setText("")
             binding.appBarHelplines.setExpanded(true, true)
         }
 
-        binding.etSearch.setOnFocusChangeListener { _, hasFocus ->
+        searchBar.etSearch.setOnFocusChangeListener { _, hasFocus ->
             if (hasFocus) {
                 binding.appBarHelplines.setExpanded(true, true)
             }
         }
 
+        searchBar.btnToggleFilters.setOnClickListener {
+            beaconHelper.performHapticClick()
+            filtersExpanded = !filtersExpanded
+            if (activeDirectoryScope == 0) {
+                binding.rvCategories.visibility = if (filtersExpanded) View.VISIBLE else View.GONE
+            } else {
+                switchDirectoryScope(0)
+            }
+        }
+
         // Scope Switcher Pills
-        binding.btnScopeNational.setOnClickListener {
-            switchDirectoryScope(0)
-        }
-        binding.btnScopeStates.setOnClickListener {
-            switchDirectoryScope(1)
-        }
-        binding.btnScopeMetros.setOnClickListener {
-            switchDirectoryScope(2)
-        }
+        binding.btnScopeNational.setOnClickListener { switchDirectoryScope(0) }
+        binding.btnScopeStates.setOnClickListener { switchDirectoryScope(1) }
+        binding.btnScopeMetros.setOnClickListener { switchDirectoryScope(2) }
 
         // Category Chips (for National scope)
         val categories = HelplineCategory.values().toList()
@@ -320,8 +329,8 @@ class MainActivity : AppCompatActivity() {
             appStatePreferences.setLastDirectoryScope(scope)
         }
 
-        val selectedTextColor = ContextCompat.getColor(this, R.color.black)
-        val mutedColor = ContextCompat.getColor(this, R.color.text_secondary)
+        val selectedTextColor = ContextCompat.getColor(this, R.color.v4_bg_primary)
+        val mutedColor = ContextCompat.getColor(this, R.color.v4_text_secondary)
 
         binding.btnScopeNational.setBackgroundResource(
             if (scope == 0) R.drawable.bg_neu_pill_selected else R.drawable.bg_neu_pill
@@ -339,7 +348,7 @@ class MainActivity : AppCompatActivity() {
         binding.btnScopeMetros.setTextColor(if (scope == 2) selectedTextColor else mutedColor)
 
         // Visibility toggles
-        binding.rvCategories.visibility = if (scope == 0) View.VISIBLE else View.GONE
+        binding.rvCategories.visibility = if (scope == 0 && filtersExpanded) View.VISIBLE else View.GONE
         binding.rvHelplines.visibility = if (scope == 0) View.VISIBLE else View.GONE
         binding.rvStates.visibility = if (scope == 1) View.VISIBLE else View.GONE
         binding.rvMetros.visibility = if (scope == 2) View.VISIBLE else View.GONE
@@ -385,6 +394,12 @@ class MainActivity : AppCompatActivity() {
                 beaconHelper.performHapticClick()
                 EmergencyActionHelper.dialNumber(this, contact.phone)
             },
+            onEditClicked = { contact ->
+                beaconHelper.performHapticClick()
+                AddContactDialog.newInstance(existingContact = contact) {
+                    refreshContactsList()
+                }.show(supportFragmentManager, AddContactDialog.TAG)
+            },
             onDeleteClicked = { contact ->
                 beaconHelper.performHapticClick()
                 contactsManager.removeContact(contact.id)
@@ -414,7 +429,7 @@ class MainActivity : AppCompatActivity() {
     private fun refreshContactsList() {
         val list = contactsManager.getContacts()
         personalContactsAdapter.updateContacts(list)
-        binding.tvEmptyContacts.visibility = if (list.isEmpty()) View.VISIBLE else View.GONE
+        binding.includeEmptyContacts.tvEmptyContacts.visibility = if (list.isEmpty()) View.VISIBLE else View.GONE
     }
 
     // --- Tab 4: Nearby Help ---
@@ -441,13 +456,14 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    // --- Bottom Navigation with State Memory ---
+    // --- Floating Pill Bottom Navigation with Smooth Transitions ---
 
     private fun setupBottomNav() {
-        binding.navTabHelplines.setOnClickListener { switchTab(0) }
-        binding.navTabFirstAid.setOnClickListener { switchTab(1) }
-        binding.navTabContacts.setOnClickListener { switchTab(2) }
-        binding.navTabNearby.setOnClickListener { switchTab(3) }
+        val nav = binding.includeBottomNav
+        nav.navTabHelplines.setOnClickListener { switchTab(0) }
+        nav.navTabFirstAid.setOnClickListener { switchTab(1) }
+        nav.navTabContacts.setOnClickListener { switchTab(2) }
+        nav.navTabNearby.setOnClickListener { switchTab(3) }
     }
 
     private fun switchTab(tabIndex: Int, saveState: Boolean = true) {
@@ -456,25 +472,44 @@ class MainActivity : AppCompatActivity() {
             appStatePreferences.setLastSelectedTab(tabIndex)
         }
 
-        binding.viewTabHelplines.visibility = if (tabIndex == 0) View.VISIBLE else View.GONE
-        binding.viewTabFirstAid.visibility = if (tabIndex == 1) View.VISIBLE else View.GONE
-        binding.viewTabContacts.visibility = if (tabIndex == 2) View.VISIBLE else View.GONE
-        binding.viewTabNearby.visibility = if (tabIndex == 3) View.VISIBLE else View.GONE
+        val tabs = listOf(
+            binding.viewTabHelplines,
+            binding.viewTabFirstAid,
+            binding.viewTabContacts,
+            binding.viewTabNearby
+        )
+        tabs.forEachIndexed { index, view ->
+            if (index == tabIndex) {
+                if (view.visibility != View.VISIBLE) {
+                    view.alpha = 0f
+                    view.visibility = View.VISIBLE
+                    view.animate().alpha(1f).setDuration(180).start()
+                }
+            } else {
+                view.visibility = View.GONE
+            }
+        }
 
-        val primaryColor = ContextCompat.getColor(this, R.color.primary)
-        val mutedColor = ContextCompat.getColor(this, R.color.text_secondary)
+        val goldColor = ContextCompat.getColor(this, R.color.v4_gold)
+        val mutedColor = ContextCompat.getColor(this, R.color.v4_text_secondary)
+        val nav = binding.includeBottomNav
 
-        binding.ivNavHelplines.setColorFilter(if (tabIndex == 0) primaryColor else mutedColor)
-        binding.tvNavHelplines.setTextColor(if (tabIndex == 0) primaryColor else mutedColor)
+        val navItems = listOf(
+            Triple(nav.navTabHelplines, nav.ivNavHelplines, Pair(nav.tvNavHelplines, nav.indNavHelplines)),
+            Triple(nav.navTabFirstAid, nav.ivNavFirstAid, Pair(nav.tvNavFirstAid, nav.indNavFirstAid)),
+            Triple(nav.navTabContacts, nav.ivNavContacts, Pair(nav.tvNavContacts, nav.indNavContacts)),
+            Triple(nav.navTabNearby, nav.ivNavNearby, Pair(nav.tvNavNearby, nav.indNavNearby))
+        )
 
-        binding.ivNavFirstAid.setColorFilter(if (tabIndex == 1) primaryColor else mutedColor)
-        binding.tvNavFirstAid.setTextColor(if (tabIndex == 1) primaryColor else mutedColor)
-
-        binding.ivNavContacts.setColorFilter(if (tabIndex == 2) primaryColor else mutedColor)
-        binding.tvNavContacts.setTextColor(if (tabIndex == 2) primaryColor else mutedColor)
-
-        binding.ivNavNearby.setColorFilter(if (tabIndex == 3) primaryColor else mutedColor)
-        binding.tvNavNearby.setTextColor(if (tabIndex == 3) primaryColor else mutedColor)
+        navItems.forEachIndexed { index, (container, icon, labelAndInd) ->
+            val isActive = index == tabIndex
+            val (label, indicator) = labelAndInd
+            container.setBackgroundResource(if (isActive) R.drawable.bg_v4_nav_item_active else 0)
+            icon.setColorFilter(if (isActive) goldColor else mutedColor)
+            label.setTextColor(if (isActive) goldColor else mutedColor)
+            label.setTypeface(null, if (isActive) android.graphics.Typeface.BOLD else android.graphics.Typeface.NORMAL)
+            indicator.visibility = if (isActive) View.VISIBLE else View.INVISIBLE
+        }
     }
 
     // --- Permissions & Location ---
@@ -498,7 +533,7 @@ class MainActivity : AppCompatActivity() {
             if (loc != null) {
                 val latShort = String.format("%.3f", loc.latitude)
                 val lngShort = String.format("%.3f", loc.longitude)
-                binding.tvLocationHeader.text = "GPS: $latShort, $lngShort (±${loc.accuracyMeters.toInt()}m)"
+                binding.includeHeader.tvLocationHeader.text = "GPS: $latShort, $lngShort (±${loc.accuracyMeters.toInt()}m)"
                 binding.tvNearbyLocationCoords.text = "Accurate GPS fix active (±${loc.accuracyMeters.toInt()}m). Tap any service below to navigate:"
 
                 IndiaLocationResolver.resolve(this, loc.latitude, loc.longitude) { resolved ->
@@ -506,14 +541,14 @@ class MainActivity : AppCompatActivity() {
                     val placeLabel = resolved.district.ifEmpty { resolved.city }
                     val stdSuffix = if (resolved.stdCode.isNotEmpty()) " • STD ${resolved.stdCode}" else ""
                     if (placeLabel.isNotEmpty()) {
-                        binding.tvLocationHeader.text = "$placeLabel$stdSuffix (±${loc.accuracyMeters.toInt()}m)"
+                        binding.includeHeader.tvLocationHeader.text = "$placeLabel$stdSuffix (±${loc.accuracyMeters.toInt()}m)"
                     }
                     metroAdapter.updateDetectedLocation(resolved.stdCode, placeLabel)
                     stateAdapter.updateDetectedLocation(resolved.state, resolved.district)
                     helplineAdapter.updateDetectedStdCode(resolved.stdCode)
                 }
             } else {
-                binding.tvLocationHeader.text = "India • Emergency Ready"
+                binding.includeHeader.tvLocationHeader.text = "India • Emergency Ready"
             }
         }
     }
@@ -523,15 +558,11 @@ class MainActivity : AppCompatActivity() {
         if (beaconHelper.isSirenRunning()) {
             beaconHelper.stopSiren()
             stopScreenVisualStrobe()
-            binding.tvHeaderSirenLabel.text = "Siren"
-            binding.pillSiren.setBackgroundResource(R.drawable.bg_neu_pill)
-            binding.tvHeaderSirenLabel.setTextColor(ContextCompat.getColor(this, R.color.text_primary))
+            updateSirenPillUi(false)
         }
         if (beaconHelper.isStrobeRunning()) {
             beaconHelper.stopStrobe()
-            binding.tvHeaderStrobeLabel.text = "Torch"
-            binding.pillStrobe.setBackgroundResource(R.drawable.bg_neu_pill)
-            binding.tvHeaderStrobeLabel.setTextColor(ContextCompat.getColor(this, R.color.text_primary))
+            updateStrobePillUi(false)
         }
     }
 

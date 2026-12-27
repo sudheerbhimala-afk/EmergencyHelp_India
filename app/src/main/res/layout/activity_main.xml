@@ -4,107 +4,31 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/app_background"
+    android:background="@color/v4_bg_primary"
     android:fitsSystemWindows="true">
+
+    <!-- Grainy Blurred Warm Colorwave Background (Top 45%) -->
+    <com.example.emergencyhelp_india.ui.view.ColorWaveBackgroundView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:orientation="vertical">
 
-        <!-- Top Header Bar -->
-        <LinearLayout
-            android:id="@+id/headerBar"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:gravity="center_vertical"
-            android:orientation="horizontal"
-            android:paddingStart="16dp"
-            android:paddingTop="12dp"
-            android:paddingEnd="16dp"
-            android:paddingBottom="8dp">
+        <!-- Reusable V4 App Header -->
+        <include
+            android:id="@+id/includeHeader"
+            layout="@layout/layout_app_header" />
 
-            <!-- Logo Emblem Thumbnail -->
-            <ImageView
-                android:id="@+id/ivHeaderLogo"
-                android:layout_width="42dp"
-                android:layout_height="42dp"
-                android:layout_marginEnd="10dp"
-                android:adjustViewBounds="true"
-                android:contentDescription="Logo"
-                android:scaleType="fitCenter"
-                android:src="@drawable/app_logo" />
-
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:orientation="vertical">
-
-                <LinearLayout
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:gravity="center_vertical"
-                    android:orientation="horizontal">
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:letterSpacing="0.01"
-                        android:text="@string/app_name"
-                        android:textColor="@color/text_primary"
-                        android:textSize="18sp"
-                        android:textStyle="bold" />
-
-                    <!-- Version-1 Badge -->
-                    <TextView
-                        android:id="@+id/tvVersionBadge"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginStart="8dp"
-                        android:background="@drawable/bg_neu_badge"
-                        android:paddingStart="6dp"
-                        android:paddingTop="2dp"
-                        android:paddingEnd="6dp"
-                        android:paddingBottom="2dp"
-                        android:text="@string/app_version_name"
-                        android:textColor="@color/accent_saffron"
-                        android:textSize="11sp"
-                        android:textStyle="bold" />
-                </LinearLayout>
-
-                <TextView
-                    android:id="@+id/tvLocationHeader"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="2dp"
-                    android:ellipsize="end"
-                    android:maxLines="1"
-                    android:text="@string/india_gps_ready"
-                    android:textColor="@color/text_secondary"
-                    android:textSize="12sp" />
-            </LinearLayout>
-
-            <!-- Settings & Language Button -->
-            <ImageButton
-                android:id="@+id/btnAboutApp"
-                android:layout_width="38dp"
-                android:layout_height="38dp"
-                android:background="@drawable/bg_neu_circle_btn_selector"
-                android:contentDescription="@string/settings_title"
-                android:padding="8dp"
-                android:scaleType="fitCenter"
-                android:src="@drawable/ic_settings"
-                app:tint="@color/text_primary" />
-        </LinearLayout>
-
-        <!-- Main Scrolling Content Container -->
+        <!-- Main Content Container -->
         <FrameLayout
             android:layout_width="match_parent"
             android:layout_height="0dp"
             android:layout_weight="1">
 
-            <!-- TAB 1: HELPLINES VIEW -->
+            <!-- TAB 1: HELPLINES -->
             <androidx.coordinatorlayout.widget.CoordinatorLayout
                 android:id="@+id/viewTabHelplines"
                 android:layout_width="match_parent"
@@ -125,199 +49,17 @@
                         android:orientation="vertical"
                         app:layout_scrollFlags="scroll|enterAlways">
 
-                        <!-- SOS Hero Banner (V3 Glowing Crimson) -->
-                        <LinearLayout
-                            android:id="@+id/bannerSos"
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:layout_marginStart="16dp"
-                            android:layout_marginTop="6dp"
-                            android:layout_marginEnd="16dp"
-                            android:layout_marginBottom="12dp"
-                            android:background="@drawable/bg_neu_sos_banner"
-                            android:gravity="center_vertical"
-                            android:orientation="horizontal"
-                            android:padding="16dp">
+                        <!-- Reusable V4 SOS Hero Card -->
+                        <include
+                            android:id="@+id/includeSosCard"
+                            layout="@layout/layout_sos_card" />
 
-                            <FrameLayout
-                                android:layout_width="48dp"
-                                android:layout_height="48dp"
-                                android:layout_marginEnd="14dp"
-                                android:background="@drawable/bg_v3_circle_red">
+                        <!-- Reusable V4 Search Bar & Filter Toggle -->
+                        <include
+                            android:id="@+id/includeSearchBar"
+                            layout="@layout/layout_search_bar" />
 
-                                <ImageView
-                                    android:layout_width="26dp"
-                                    android:layout_height="26dp"
-                                    android:layout_gravity="center"
-                                    android:src="@drawable/ic_siren"
-                                    app:tint="@color/emergency_red"
-                                    tools:ignore="ContentDescription" />
-                            </FrameLayout>
-
-                            <LinearLayout
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:layout_gravity="center_vertical"
-                                android:layout_weight="1"
-                                android:orientation="vertical">
-
-                                <TextView
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:letterSpacing="0.02"
-                                    android:text="@string/sos_title"
-                                    android:textColor="@color/white"
-                                    android:textSize="17sp"
-                                    android:textStyle="bold" />
-
-                                <TextView
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:layout_marginTop="2dp"
-                                    android:text="@string/sos_sub"
-                                    android:textColor="#D1D5DB"
-                                    android:textSize="12sp" />
-
-                                <!-- Mini quick actions (Alarm Siren & Strobe Torch) -->
-                                <LinearLayout
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:layout_marginTop="10dp"
-                                    android:gravity="center_vertical"
-                                    android:orientation="horizontal">
-
-                                    <!-- Siren Toggle Pill -->
-                                    <LinearLayout
-                                        android:id="@+id/pillSiren"
-                                        android:layout_width="wrap_content"
-                                        android:layout_height="wrap_content"
-                                        android:layout_marginEnd="8dp"
-                                        android:background="@drawable/bg_neu_pill"
-                                        android:clickable="true"
-                                        android:focusable="true"
-                                        android:gravity="center_vertical"
-                                        android:paddingStart="10dp"
-                                        android:paddingTop="6dp"
-                                        android:paddingEnd="10dp"
-                                        android:paddingBottom="6dp">
-
-                                        <ImageView
-                                            android:id="@+id/ivHeaderSirenIcon"
-                                            android:layout_width="16dp"
-                                            android:layout_height="16dp"
-                                            android:src="@drawable/ic_siren"
-                                            tools:ignore="ContentDescription" />
-
-                                        <TextView
-                                            android:id="@+id/tvHeaderSirenLabel"
-                                            android:layout_width="wrap_content"
-                                            android:layout_height="wrap_content"
-                                            android:layout_marginStart="4dp"
-                                            android:text="@string/siren_short"
-                                            android:textColor="@color/text_primary"
-                                            android:textSize="11sp"
-                                            android:textStyle="bold" />
-                                    </LinearLayout>
-
-                                    <!-- Strobe Torch Pill -->
-                                    <LinearLayout
-                                        android:id="@+id/pillStrobe"
-                                        android:layout_width="wrap_content"
-                                        android:layout_height="wrap_content"
-                                        android:background="@drawable/bg_neu_pill"
-                                        android:clickable="true"
-                                        android:focusable="true"
-                                        android:gravity="center_vertical"
-                                        android:paddingStart="10dp"
-                                        android:paddingTop="6dp"
-                                        android:paddingEnd="10dp"
-                                        android:paddingBottom="6dp">
-
-                                        <ImageView
-                                            android:id="@+id/ivHeaderStrobeIcon"
-                                            android:layout_width="16dp"
-                                            android:layout_height="16dp"
-                                            android:src="@drawable/ic_flashlight"
-                                            tools:ignore="ContentDescription" />
-
-                                        <TextView
-                                            android:id="@+id/tvHeaderStrobeLabel"
-                                            android:layout_width="wrap_content"
-                                            android:layout_height="wrap_content"
-                                            android:layout_marginStart="4dp"
-                                            android:text="@string/torch_short"
-                                            android:textColor="@color/text_primary"
-                                            android:textSize="11sp"
-                                            android:textStyle="bold" />
-                                    </LinearLayout>
-                                </LinearLayout>
-                            </LinearLayout>
-
-                            <!-- Circular SOS Trigger Button -->
-                            <FrameLayout
-                                android:id="@+id/btnSosHero"
-                                android:layout_width="52dp"
-                                android:layout_height="52dp"
-                                android:layout_gravity="center_vertical"
-                                android:layout_marginStart="8dp"
-                                android:background="@drawable/bg_neu_sos_btn"
-                                android:clickable="true"
-                                android:focusable="true">
-
-                                <ImageView
-                                    android:layout_width="24dp"
-                                    android:layout_height="24dp"
-                                    android:layout_gravity="center"
-                                    android:src="@drawable/ic_chevron_right"
-                                    app:tint="@color/white"
-                                    tools:ignore="ContentDescription" />
-                            </FrameLayout>
-                        </LinearLayout>
-
-                        <!-- Clean Search Bar -->
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="46dp"
-                            android:layout_marginStart="16dp"
-                            android:layout_marginEnd="16dp"
-                            android:layout_marginBottom="10dp"
-                            android:background="@drawable/bg_neu_input"
-                            android:gravity="center_vertical"
-                            android:orientation="horizontal"
-                            android:paddingStart="14dp"
-                            android:paddingEnd="14dp">
-
-                            <ImageView
-                                android:layout_width="18dp"
-                                android:layout_height="18dp"
-                                android:src="@drawable/ic_search"
-                                tools:ignore="ContentDescription" />
-
-                            <EditText
-                                android:id="@+id/etSearch"
-                                android:layout_width="0dp"
-                                android:layout_height="match_parent"
-                                android:layout_marginStart="8dp"
-                                android:layout_weight="1"
-                                android:background="@android:color/transparent"
-                                android:hint="@string/search_hint"
-                                android:imeOptions="actionSearch"
-                                android:inputType="text"
-                                android:maxLines="1"
-                                android:textColor="@color/text_primary"
-                                android:textColorHint="@color/text_tertiary"
-                                android:textSize="14sp" />
-
-                            <ImageView
-                                android:id="@+id/btnClearSearch"
-                                android:layout_width="18dp"
-                                android:layout_height="18dp"
-                                android:src="@drawable/ic_close"
-                                android:visibility="gone"
-                                tools:ignore="ContentDescription" />
-                        </LinearLayout>
-
-                        <!-- Scope Segment Selector: All-India (47) | States & UTs (36) | Metros & Expy (23) -->
+                        <!-- Scope Segment Selector -->
                         <LinearLayout
                             android:id="@+id/layoutScopeSelector"
                             android:layout_width="match_parent"
@@ -327,7 +69,6 @@
                             android:layout_marginBottom="10dp"
                             android:orientation="horizontal">
 
-                            <!-- Scope 1: All-India -->
                             <TextView
                                 android:id="@+id/btnScopeNational"
                                 android:layout_width="0dp"
@@ -336,14 +77,17 @@
                                 android:layout_weight="1"
                                 android:background="@drawable/bg_neu_pill_selected"
                                 android:clickable="true"
+                                android:ellipsize="end"
                                 android:focusable="true"
                                 android:gravity="center"
+                                android:maxLines="1"
+                                android:paddingStart="6dp"
+                                android:paddingEnd="6dp"
                                 android:text="@string/scope_national"
-                                android:textColor="@color/black"
+                                android:textColor="@color/v4_bg_primary"
                                 android:textSize="12sp"
                                 android:textStyle="bold" />
 
-                            <!-- Scope 2: States & UTs -->
                             <TextView
                                 android:id="@+id/btnScopeStates"
                                 android:layout_width="0dp"
@@ -352,14 +96,17 @@
                                 android:layout_weight="1"
                                 android:background="@drawable/bg_neu_pill"
                                 android:clickable="true"
+                                android:ellipsize="end"
                                 android:focusable="true"
                                 android:gravity="center"
+                                android:maxLines="1"
+                                android:paddingStart="6dp"
+                                android:paddingEnd="6dp"
                                 android:text="@string/scope_states"
-                                android:textColor="@color/text_secondary"
+                                android:textColor="@color/v4_text_secondary"
                                 android:textSize="12sp"
                                 android:textStyle="bold" />
 
-                            <!-- Scope 3: Metros & Expressways -->
                             <TextView
                                 android:id="@+id/btnScopeMetros"
                                 android:layout_width="0dp"
@@ -367,15 +114,19 @@
                                 android:layout_weight="1"
                                 android:background="@drawable/bg_neu_pill"
                                 android:clickable="true"
+                                android:ellipsize="end"
                                 android:focusable="true"
                                 android:gravity="center"
+                                android:maxLines="1"
+                                android:paddingStart="6dp"
+                                android:paddingEnd="6dp"
                                 android:text="@string/scope_metros"
-                                android:textColor="@color/text_secondary"
+                                android:textColor="@color/v4_text_secondary"
                                 android:textSize="12sp"
                                 android:textStyle="bold" />
                         </LinearLayout>
 
-                        <!-- Category Chips Horizontal List (All-India Scope) -->
+                        <!-- Category Chips Horizontal List -->
                         <androidx.recyclerview.widget.RecyclerView
                             android:id="@+id/rvCategories"
                             android:layout_width="match_parent"
@@ -394,17 +145,17 @@
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:clipToPadding="false"
-                    android:paddingTop="2dp"
+                    android:paddingTop="4dp"
                     android:paddingBottom="16dp"
                     app:layout_behavior="@string/appbar_scrolling_view_behavior" />
 
-                <!-- States & UTs Multi-Department Directory List -->
+                <!-- States & UTs Directory List -->
                 <androidx.recyclerview.widget.RecyclerView
                     android:id="@+id/rvStates"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:clipToPadding="false"
-                    android:paddingTop="2dp"
+                    android:paddingTop="4dp"
                     android:paddingBottom="16dp"
                     android:visibility="gone"
                     app:layout_behavior="@string/appbar_scrolling_view_behavior" />
@@ -415,13 +166,13 @@
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:clipToPadding="false"
-                    android:paddingTop="2dp"
+                    android:paddingTop="4dp"
                     android:paddingBottom="16dp"
                     android:visibility="gone"
                     app:layout_behavior="@string/appbar_scrolling_view_behavior" />
             </androidx.coordinatorlayout.widget.CoordinatorLayout>
 
-            <!-- TAB 2: FIRST AID GUIDES VIEW (V3 UI) -->
+            <!-- TAB 2: FIRST AID -->
             <LinearLayout
                 android:id="@+id/viewTabFirstAid"
                 android:layout_width="match_parent"
@@ -429,30 +180,31 @@
                 android:orientation="vertical"
                 android:visibility="gone">
 
+                <!-- Compact V4 Introductory Banner -->
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="16dp"
-                    android:layout_marginTop="8dp"
+                    android:layout_marginTop="6dp"
                     android:layout_marginEnd="16dp"
                     android:layout_marginBottom="12dp"
-                    android:background="@drawable/bg_v3_card_crimson"
+                    android:background="@drawable/bg_v4_first_aid_banner"
                     android:gravity="center_vertical"
                     android:orientation="horizontal"
-                    android:padding="16dp">
+                    android:padding="18dp">
 
                     <FrameLayout
-                        android:layout_width="48dp"
-                        android:layout_height="48dp"
+                        android:layout_width="52dp"
+                        android:layout_height="52dp"
                         android:layout_marginEnd="14dp"
-                        android:background="@drawable/bg_v3_circle_red">
+                        android:background="@drawable/bg_v4_icon_box_red">
 
                         <ImageView
                             android:layout_width="26dp"
                             android:layout_height="26dp"
                             android:layout_gravity="center"
                             android:src="@drawable/ic_first_aid"
-                            app:tint="@color/emergency_red"
+                            app:tint="@color/v4_red"
                             tools:ignore="ContentDescription" />
                     </FrameLayout>
 
@@ -466,8 +218,8 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="@string/first_aid_title"
-                            android:textColor="@color/white"
-                            android:textSize="16sp"
+                            android:textColor="@color/v4_text_primary"
+                            android:textSize="17sp"
                             android:textStyle="bold" />
 
                         <TextView
@@ -476,7 +228,7 @@
                             android:layout_marginTop="3dp"
                             android:lineSpacingExtra="2dp"
                             android:text="@string/first_aid_subtitle"
-                            android:textColor="@color/text_secondary"
+                            android:textColor="@color/v4_text_secondary"
                             android:textSize="12sp" />
                     </LinearLayout>
                 </LinearLayout>
@@ -486,10 +238,11 @@
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:clipToPadding="false"
+                    android:paddingTop="2dp"
                     android:paddingBottom="16dp" />
             </LinearLayout>
 
-            <!-- TAB 3: ICE CONTACTS VIEW (V3 UI) -->
+            <!-- TAB 3: ICE CONTACTS -->
             <LinearLayout
                 android:id="@+id/viewTabContacts"
                 android:layout_width="match_parent"
@@ -501,12 +254,12 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="16dp"
-                    android:layout_marginTop="8dp"
+                    android:layout_marginTop="6dp"
                     android:layout_marginEnd="16dp"
                     android:layout_marginBottom="12dp"
                     android:background="@drawable/bg_v3_ice_hero"
                     android:orientation="vertical"
-                    android:padding="16dp">
+                    android:padding="18dp">
 
                     <LinearLayout
                         android:layout_width="match_parent"
@@ -515,17 +268,17 @@
                         android:orientation="horizontal">
 
                         <FrameLayout
-                            android:layout_width="46dp"
-                            android:layout_height="46dp"
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
                             android:layout_marginEnd="14dp"
-                            android:background="@drawable/bg_v3_circle_amber">
+                            android:background="@drawable/bg_v4_icon_box_amber">
 
                             <ImageView
                                 android:layout_width="24dp"
                                 android:layout_height="24dp"
                                 android:layout_gravity="center"
                                 android:src="@drawable/ic_contacts"
-                                app:tint="@color/accent_saffron"
+                                app:tint="@color/v4_gold"
                                 tools:ignore="ContentDescription" />
                         </FrameLayout>
 
@@ -539,8 +292,8 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:text="@string/ice_title"
-                                android:textColor="@color/white"
-                                android:textSize="16sp"
+                                android:textColor="@color/v4_text_primary"
+                                android:textSize="17sp"
                                 android:textStyle="bold" />
 
                             <TextView
@@ -549,7 +302,7 @@
                                 android:layout_marginTop="3dp"
                                 android:lineSpacingExtra="2dp"
                                 android:text="@string/ice_subtitle"
-                                android:textColor="@color/text_secondary"
+                                android:textColor="@color/v4_text_secondary"
                                 android:textSize="12sp" />
                         </LinearLayout>
                     </LinearLayout>
@@ -564,15 +317,18 @@
                             android:id="@+id/btnAddContact"
                             style="@style/Widget.MaterialComponents.Button"
                             android:layout_width="0dp"
-                            android:layout_height="44dp"
+                            android:layout_height="46dp"
                             android:layout_marginEnd="8dp"
                             android:layout_weight="1"
-                            android:background="@drawable/bg_neu_btn_dark"
+                            android:background="@drawable/bg_neu_btn_saffron"
                             android:drawableStart="@drawable/ic_add"
-                            android:drawableTint="@color/white"
+                            android:drawablePadding="4dp"
+                            android:drawableTint="@color/v4_bg_primary"
+                            android:insetTop="0dp"
+                            android:insetBottom="0dp"
                             android:text="@string/add_contact_short"
                             android:textAllCaps="false"
-                            android:textColor="@color/white"
+                            android:textColor="@color/v4_bg_primary"
                             android:textSize="13sp"
                             android:textStyle="bold" />
 
@@ -580,75 +336,39 @@
                             android:id="@+id/btnBroadcastSosSms"
                             style="@style/Widget.MaterialComponents.Button"
                             android:layout_width="0dp"
-                            android:layout_height="44dp"
+                            android:layout_height="46dp"
                             android:layout_marginStart="8dp"
                             android:layout_weight="1"
-                            android:background="@drawable/bg_neu_btn_saffron"
-                            android:drawableStart="@drawable/ic_sos"
-                            android:drawableTint="@color/black"
+                            android:background="@drawable/bg_v4_call_outline_pill"
+                            android:drawableStart="@drawable/ic_sms"
+                            android:drawablePadding="4dp"
+                            android:drawableTint="@color/v4_gold"
+                            android:insetTop="0dp"
+                            android:insetBottom="0dp"
                             android:text="@string/action_send_sms"
                             android:textAllCaps="false"
-                            android:textColor="@color/black"
+                            android:textColor="@color/v4_text_primary"
                             android:textSize="13sp"
                             android:textStyle="bold" />
                     </LinearLayout>
                 </LinearLayout>
 
-                <!-- Empty state (V3 centered glowing icon + message) -->
-                <LinearLayout
-                    android:id="@+id/tvEmptyContacts"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="36dp"
-                    android:gravity="center"
-                    android:orientation="vertical"
-                    android:padding="24dp"
-                    android:visibility="gone">
+                <!-- Reusable Empty State -->
+                <include
+                    android:id="@+id/includeEmptyContacts"
+                    layout="@layout/layout_empty_state" />
 
-                    <FrameLayout
-                        android:layout_width="76dp"
-                        android:layout_height="76dp"
-                        android:background="@drawable/bg_v3_circle_amber">
-
-                        <ImageView
-                            android:layout_width="36dp"
-                            android:layout_height="36dp"
-                            android:layout_gravity="center"
-                            android:src="@drawable/ic_contacts"
-                            app:tint="@color/accent_saffron"
-                            tools:ignore="ContentDescription" />
-                    </FrameLayout>
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="16dp"
-                        android:gravity="center"
-                        android:text="@string/no_ice_contacts"
-                        android:textColor="@color/white"
-                        android:textSize="16sp"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="6dp"
-                        android:gravity="center"
-                        android:text="@string/no_ice_contacts_hint"
-                        android:textColor="@color/text_secondary"
-                        android:textSize="13sp" />
-                </LinearLayout>
-
-                <!-- Contacts list -->
+                <!-- Contacts List -->
                 <androidx.recyclerview.widget.RecyclerView
                     android:id="@+id/rvContacts"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:clipToPadding="false"
+                    android:paddingTop="2dp"
                     android:paddingBottom="16dp" />
             </LinearLayout>
 
-            <!-- TAB 4: NEARBY EMERGENCY HELP VIEW (V3 UI, Map View Ignored) -->
+            <!-- TAB 4: NEARBY HELP -->
             <LinearLayout
                 android:id="@+id/viewTabNearby"
                 android:layout_width="match_parent"
@@ -656,60 +376,77 @@
                 android:orientation="vertical"
                 android:visibility="gone">
 
-                <!-- Radar Hero Header -->
-                <LinearLayout
+                <!-- Multi-Colored Dummy Map + Radar GPS Visualization (Top Box Only) -->
+                <androidx.constraintlayout.widget.ConstraintLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="16dp"
-                    android:layout_marginTop="8dp"
+                    android:layout_marginTop="6dp"
                     android:layout_marginEnd="16dp"
-                    android:layout_marginBottom="12dp"
-                    android:gravity="center_horizontal"
-                    android:orientation="vertical"
-                    android:paddingTop="8dp"
-                    android:paddingBottom="4dp">
+                    android:layout_marginBottom="12dp">
 
-                    <FrameLayout
-                        android:layout_width="112dp"
-                        android:layout_height="112dp"
-                        android:background="@drawable/bg_v3_radar_ring">
+                    <com.example.emergencyhelp_india.ui.view.DummyMapBackdropView
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        app:layout_constraintBottom_toBottomOf="@id/layoutNearbyTopContent"
+                        app:layout_constraintEnd_toEndOf="@id/layoutNearbyTopContent"
+                        app:layout_constraintStart_toStartOf="@id/layoutNearbyTopContent"
+                        app:layout_constraintTop_toTopOf="@id/layoutNearbyTopContent" />
+
+                    <LinearLayout
+                        android:id="@+id/layoutNearbyTopContent"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_v4_glass_border"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical"
+                        android:padding="18dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
 
                         <FrameLayout
-                            android:layout_width="68dp"
-                            android:layout_height="68dp"
-                            android:layout_gravity="center"
-                            android:background="@drawable/bg_v3_circle_red">
+                            android:layout_width="104dp"
+                            android:layout_height="104dp"
+                            android:background="@drawable/bg_v3_radar_ring">
 
-                            <ImageView
-                                android:layout_width="32dp"
-                                android:layout_height="32dp"
+                            <FrameLayout
+                                android:layout_width="60dp"
+                                android:layout_height="60dp"
                                 android:layout_gravity="center"
-                                android:src="@drawable/ic_location"
-                                app:tint="@color/accent_rose"
-                                tools:ignore="ContentDescription" />
-                        </FrameLayout>
-                    </FrameLayout>
+                                android:background="@drawable/bg_v3_circle_red">
 
-                    <TextView
-                        android:id="@+id/tvNearbyLocationCoords"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="10dp"
-                        android:gravity="center"
-                        android:text="@string/nearby_subtitle"
-                        android:textColor="@color/text_secondary"
-                        android:textSize="13sp" />
-                </LinearLayout>
+                                <ImageView
+                                    android:layout_width="28dp"
+                                    android:layout_height="28dp"
+                                    android:layout_gravity="center"
+                                    android:src="@drawable/ic_location"
+                                    app:tint="@color/v4_red"
+                                    tools:ignore="ContentDescription" />
+                            </FrameLayout>
+                        </FrameLayout>
+
+                        <TextView
+                            android:id="@+id/tvNearbyLocationCoords"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="12dp"
+                            android:gravity="center"
+                            android:lineSpacingExtra="2dp"
+                            android:text="@string/nearby_subtitle"
+                            android:textColor="@color/v4_text_primary"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginStart="16dp"
+                    android:layout_marginStart="18dp"
                     android:layout_marginBottom="10dp"
                     android:text="@string/quick_access"
-                    android:textColor="@color/white"
-                    android:textSize="15sp"
-                    android:textStyle="bold" />
+                    android:textAppearance="@style/TextAppearance.V4.SectionHeader" />
 
                 <androidx.core.widget.NestedScrollView
                     android:layout_width="match_parent"
@@ -721,9 +458,9 @@
                         android:orientation="vertical"
                         android:paddingStart="16dp"
                         android:paddingEnd="16dp"
-                        android:paddingBottom="24dp">
+                        android:paddingBottom="16dp">
 
-                        <!-- Hospitals -->
+                        <!-- Hospitals (Red) -->
                         <LinearLayout
                             android:id="@+id/btnNearbyHospitals"
                             android:layout_width="match_parent"
@@ -737,16 +474,16 @@
                             android:padding="16dp">
 
                             <FrameLayout
-                                android:layout_width="44dp"
-                                android:layout_height="44dp"
-                                android:background="@drawable/bg_v3_circle_red">
+                                android:layout_width="46dp"
+                                android:layout_height="46dp"
+                                android:background="@drawable/bg_v4_icon_box_red">
 
                                 <ImageView
                                     android:layout_width="22dp"
                                     android:layout_height="22dp"
                                     android:layout_gravity="center"
                                     android:src="@drawable/ic_hospital"
-                                    app:tint="@color/emergency_red"
+                                    app:tint="@color/v4_red"
                                     tools:ignore="ContentDescription" />
                             </FrameLayout>
 
@@ -761,16 +498,15 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:text="@string/nearby_hospitals"
-                                    android:textColor="@color/text_primary"
-                                    android:textSize="15sp"
-                                    android:textStyle="bold" />
+                                    android:textAppearance="@style/TextAppearance.V4.CardTitle"
+                                    android:textSize="15sp" />
 
                                 <TextView
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="2dp"
                                     android:text="@string/nearby_hospitals_sub"
-                                    android:textColor="@color/text_secondary"
+                                    android:textColor="@color/v4_text_secondary"
                                     android:textSize="12sp" />
                             </LinearLayout>
 
@@ -778,10 +514,11 @@
                                 android:layout_width="20dp"
                                 android:layout_height="20dp"
                                 android:src="@drawable/ic_chevron_right"
+                                app:tint="@color/v4_text_secondary"
                                 tools:ignore="ContentDescription" />
                         </LinearLayout>
 
-                        <!-- Police Stations -->
+                        <!-- Police Stations (Gold) -->
                         <LinearLayout
                             android:id="@+id/btnNearbyPolice"
                             android:layout_width="match_parent"
@@ -795,16 +532,16 @@
                             android:padding="16dp">
 
                             <FrameLayout
-                                android:layout_width="44dp"
-                                android:layout_height="44dp"
-                                android:background="@drawable/bg_v3_circle_amber">
+                                android:layout_width="46dp"
+                                android:layout_height="46dp"
+                                android:background="@drawable/bg_v4_icon_box_amber">
 
                                 <ImageView
                                     android:layout_width="22dp"
                                     android:layout_height="22dp"
                                     android:layout_gravity="center"
                                     android:src="@drawable/ic_shield"
-                                    app:tint="@color/accent_saffron"
+                                    app:tint="@color/v4_gold"
                                     tools:ignore="ContentDescription" />
                             </FrameLayout>
 
@@ -819,16 +556,15 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:text="@string/nearby_police"
-                                    android:textColor="@color/text_primary"
-                                    android:textSize="15sp"
-                                    android:textStyle="bold" />
+                                    android:textAppearance="@style/TextAppearance.V4.CardTitle"
+                                    android:textSize="15sp" />
 
                                 <TextView
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="2dp"
                                     android:text="@string/nearby_police_sub"
-                                    android:textColor="@color/text_secondary"
+                                    android:textColor="@color/v4_text_secondary"
                                     android:textSize="12sp" />
                             </LinearLayout>
 
@@ -836,10 +572,11 @@
                                 android:layout_width="20dp"
                                 android:layout_height="20dp"
                                 android:src="@drawable/ic_chevron_right"
+                                app:tint="@color/v4_text_secondary"
                                 tools:ignore="ContentDescription" />
                         </LinearLayout>
 
-                        <!-- 24/7 Pharmacies -->
+                        <!-- 24/7 Pharmacies (Green) -->
                         <LinearLayout
                             android:id="@+id/btnNearbyPharmacies"
                             android:layout_width="match_parent"
@@ -853,16 +590,16 @@
                             android:padding="16dp">
 
                             <FrameLayout
-                                android:layout_width="44dp"
-                                android:layout_height="44dp"
-                                android:background="@drawable/bg_v3_circle_green">
+                                android:layout_width="46dp"
+                                android:layout_height="46dp"
+                                android:background="@drawable/bg_v4_icon_box_green">
 
                                 <ImageView
                                     android:layout_width="22dp"
                                     android:layout_height="22dp"
                                     android:layout_gravity="center"
                                     android:src="@drawable/ic_pharmacy"
-                                    app:tint="@color/accent_green"
+                                    app:tint="@color/v4_green_medical"
                                     tools:ignore="ContentDescription" />
                             </FrameLayout>
 
@@ -877,16 +614,15 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:text="@string/nearby_pharmacies"
-                                    android:textColor="@color/text_primary"
-                                    android:textSize="15sp"
-                                    android:textStyle="bold" />
+                                    android:textAppearance="@style/TextAppearance.V4.CardTitle"
+                                    android:textSize="15sp" />
 
                                 <TextView
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="2dp"
                                     android:text="@string/nearby_pharmacies_sub"
-                                    android:textColor="@color/text_secondary"
+                                    android:textColor="@color/v4_text_secondary"
                                     android:textSize="12sp" />
                             </LinearLayout>
 
@@ -894,15 +630,16 @@
                                 android:layout_width="20dp"
                                 android:layout_height="20dp"
                                 android:src="@drawable/ic_chevron_right"
+                                app:tint="@color/v4_text_secondary"
                                 tools:ignore="ContentDescription" />
                         </LinearLayout>
 
-                        <!-- Fire Stations -->
+                        <!-- Fire Stations (Red) -->
                         <LinearLayout
                             android:id="@+id/btnNearbyFire"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:layout_marginBottom="12dp"
+                            android:layout_marginBottom="8dp"
                             android:background="@drawable/bg_neu_card_selector"
                             android:clickable="true"
                             android:focusable="true"
@@ -911,16 +648,16 @@
                             android:padding="16dp">
 
                             <FrameLayout
-                                android:layout_width="44dp"
-                                android:layout_height="44dp"
-                                android:background="@drawable/bg_v3_circle_red">
+                                android:layout_width="46dp"
+                                android:layout_height="46dp"
+                                android:background="@drawable/bg_v4_icon_box_red">
 
                                 <ImageView
                                     android:layout_width="22dp"
                                     android:layout_height="22dp"
                                     android:layout_gravity="center"
                                     android:src="@drawable/ic_fire"
-                                    app:tint="@color/emergency_red"
+                                    app:tint="@color/v4_red"
                                     tools:ignore="ContentDescription" />
                             </FrameLayout>
 
@@ -935,16 +672,15 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:text="@string/nearby_fire_stations"
-                                    android:textColor="@color/text_primary"
-                                    android:textSize="15sp"
-                                    android:textStyle="bold" />
+                                    android:textAppearance="@style/TextAppearance.V4.CardTitle"
+                                    android:textSize="15sp" />
 
                                 <TextView
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="2dp"
                                     android:text="@string/nearby_fire_sub"
-                                    android:textColor="@color/text_secondary"
+                                    android:textColor="@color/v4_text_secondary"
                                     android:textSize="12sp" />
                             </LinearLayout>
 
@@ -952,6 +688,7 @@
                                 android:layout_width="20dp"
                                 android:layout_height="20dp"
                                 android:src="@drawable/ic_chevron_right"
+                                app:tint="@color/v4_text_secondary"
                                 tools:ignore="ContentDescription" />
                         </LinearLayout>
                     </LinearLayout>
@@ -959,28 +696,27 @@
             </LinearLayout>
         </FrameLayout>
 
-        <!-- DEDICATED BOTTOM AD SPACE (Dynamic Anchored Adaptive Banner) -->
+        <!-- DEDICATED BOTTOM AD SPACE (Above Floating Pill Nav) -->
         <FrameLayout
             android:id="@+id/layoutAdContainer"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:minHeight="50dp"
-            android:background="@color/ad_container_bg">
+            android:layout_marginBottom="4dp"
+            android:background="@color/ad_container_bg"
+            android:minHeight="50dp">
 
-            <!-- Subtle border divider above ad -->
             <View
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 android:layout_gravity="top"
                 android:background="@color/ad_border" />
 
-            <!-- Clean Ad Placeholder (Ready for Anchored Adaptive AdView) -->
             <LinearLayout
                 android:id="@+id/bannerAdPlaceholder"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:minHeight="50dp"
                 android:gravity="center"
+                android:minHeight="50dp"
                 android:orientation="horizontal"
                 android:paddingStart="16dp"
                 android:paddingTop="6dp"
@@ -1011,134 +747,10 @@
             </LinearLayout>
         </FrameLayout>
 
-        <!-- Bottom Navigation Bar -->
-        <LinearLayout
-            android:id="@+id/bottomGlassNav"
-            android:layout_width="match_parent"
-            android:layout_height="58dp"
-            android:background="@drawable/bg_neu_nav_bar"
-            android:gravity="center_vertical"
-            android:orientation="horizontal"
-            android:paddingStart="8dp"
-            android:paddingEnd="8dp">
-
-            <!-- Nav 1: Helplines -->
-            <LinearLayout
-                android:id="@+id/navTabHelplines"
-                android:layout_width="0dp"
-                android:layout_height="match_parent"
-                android:layout_weight="1"
-                android:clickable="true"
-                android:focusable="true"
-                android:gravity="center"
-                android:orientation="vertical">
-
-                <ImageView
-                    android:id="@+id/ivNavHelplines"
-                    android:layout_width="22dp"
-                    android:layout_height="22dp"
-                    android:src="@drawable/ic_phone"
-                    app:tint="@color/accent_saffron"
-                    tools:ignore="ContentDescription" />
-
-                <TextView
-                    android:id="@+id/tvNavHelplines"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="2dp"
-                    android:text="@string/tab_helplines"
-                    android:textColor="@color/accent_saffron"
-                    android:textSize="11sp"
-                    android:textStyle="bold" />
-            </LinearLayout>
-
-            <!-- Nav 2: First Aid -->
-            <LinearLayout
-                android:id="@+id/navTabFirstAid"
-                android:layout_width="0dp"
-                android:layout_height="match_parent"
-                android:layout_weight="1"
-                android:clickable="true"
-                android:focusable="true"
-                android:gravity="center"
-                android:orientation="vertical">
-
-                <ImageView
-                    android:id="@+id/ivNavFirstAid"
-                    android:layout_width="22dp"
-                    android:layout_height="22dp"
-                    android:src="@drawable/ic_first_aid"
-                    app:tint="@color/text_secondary"
-                    tools:ignore="ContentDescription" />
-
-                <TextView
-                    android:id="@+id/tvNavFirstAid"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="2dp"
-                    android:text="@string/tab_first_aid"
-                    android:textColor="@color/text_secondary"
-                    android:textSize="11sp" />
-            </LinearLayout>
-
-            <!-- Nav 3: ICE Contacts -->
-            <LinearLayout
-                android:id="@+id/navTabContacts"
-                android:layout_width="0dp"
-                android:layout_height="match_parent"
-                android:layout_weight="1"
-                android:clickable="true"
-                android:focusable="true"
-                android:gravity="center"
-                android:orientation="vertical">
-
-                <ImageView
-                    android:id="@+id/ivNavContacts"
-                    android:layout_width="22dp"
-                    android:layout_height="22dp"
-                    android:src="@drawable/ic_contacts"
-                    app:tint="@color/text_secondary"
-                    tools:ignore="ContentDescription" />
-
-                <TextView
-                    android:id="@+id/tvNavContacts"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="2dp"
-                    android:text="@string/tab_contacts"
-                    android:textColor="@color/text_secondary"
-                    android:textSize="11sp" />
-            </LinearLayout>
-
-            <!-- Nav 4: Nearby Help -->
-            <LinearLayout
-                android:id="@+id/navTabNearby"
-                android:layout_width="0dp"
-                android:layout_height="match_parent"
-                android:layout_weight="1"
-                android:clickable="true"
-                android:focusable="true"
-                android:gravity="center"
-                android:orientation="vertical">
-
-                <ImageView
-                    android:id="@+id/ivNavNearby"
-                    android:layout_width="22dp"
-                    android:layout_height="22dp"
-                    android:src="@drawable/ic_location"
-                    app:tint="@color/text_secondary"
-                    tools:ignore="ContentDescription" />
-
-                <TextView
-                    android:id="@+id/tvNavNearby"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="2dp"
-                    android:text="@string/tab_nearby"
-                    android:textColor="@color/text_secondary"
-                    android:textSize="11sp" />
-            </LinearLayout>
-        </LinearLayout>
+        <!-- Reusable Floating Pill Bottom Navigation -->
+        <include
+            android:id="@+id/includeBottomNav"
+            layout="@layout/layout_bottom_nav" />
     </LinearLayout>
 
     <!-- Full-screen Emergency Beacon Flashing Strobe Overlay -->
@@ -1146,7 +758,7 @@
         android:id="@+id/viewSirenVisualStrobe"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:background="#44FF0000"
+        android:background="#44E53945"
         android:clickable="false"
         android:focusable="false"
         android:visibility="gone" />

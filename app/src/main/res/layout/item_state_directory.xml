@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
@@ -10,7 +11,7 @@
     android:clickable="true"
     android:focusable="true"
     android:orientation="vertical"
-    android:padding="16dp">
+    android:padding="18dp">
 
     <!-- Header Row: State Name, Badges & Expand Arrow -->
     <LinearLayout
@@ -30,7 +31,7 @@
                 android:id="@+id/tvStateName"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:textColor="@color/text_primary"
+                android:textColor="@color/v4_text_primary"
                 android:textSize="17sp"
                 android:textStyle="bold"
                 tools:text="Karnataka" />
@@ -40,7 +41,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
-                android:textColor="@color/accent_saffron"
+                android:textColor="@color/v4_gold"
                 android:textSize="12sp"
                 android:textStyle="bold"
                 tools:text="South Region • State" />
@@ -56,7 +57,7 @@
             android:paddingEnd="8dp"
             android:paddingBottom="3dp"
             android:text="9 SERVICES"
-            android:textColor="@color/accent_green"
+            android:textColor="@color/v4_green_medical"
             android:textSize="10sp"
             android:textStyle="bold" />
 
@@ -66,6 +67,7 @@
             android:layout_height="22dp"
             android:layout_marginStart="8dp"
             android:src="@drawable/ic_chevron_down"
+            app:tint="@color/v4_text_secondary"
             tools:ignore="ContentDescription" />
     </LinearLayout>
 
@@ -78,9 +80,9 @@
         android:gravity="center_vertical"
         android:orientation="horizontal"
         android:paddingStart="12dp"
-        android:paddingTop="8dp"
+        android:paddingTop="10dp"
         android:paddingEnd="12dp"
-        android:paddingBottom="8dp">
+        android:paddingBottom="10dp">
 
         <!-- Police -->
         <LinearLayout
@@ -96,16 +98,16 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Police"
-                android:textColor="@color/text_secondary"
+                android:text="@string/dept_police"
+                android:textColor="@color/v4_text_secondary"
                 android:textSize="11sp" />
 
             <TextView
                 android:id="@+id/tvQuickPolice"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="1dp"
-                android:textColor="@color/emergency_red"
+                android:layout_marginTop="2dp"
+                android:textColor="@color/v4_red"
                 android:textSize="14sp"
                 android:textStyle="bold"
                 tools:text="112 / 100" />
@@ -113,7 +115,7 @@
 
         <View
             android:layout_width="1dp"
-            android:layout_height="22dp"
+            android:layout_height="24dp"
             android:background="@color/divider_color" />
 
         <!-- Ambulance -->
@@ -130,16 +132,16 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Ambulance"
-                android:textColor="@color/text_secondary"
+                android:text="@string/dept_ambulance"
+                android:textColor="@color/v4_text_secondary"
                 android:textSize="11sp" />
 
             <TextView
                 android:id="@+id/tvQuickAmbulance"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="1dp"
-                android:textColor="@color/accent_green"
+                android:layout_marginTop="2dp"
+                android:textColor="@color/v4_green_medical"
                 android:textSize="14sp"
                 android:textStyle="bold"
                 tools:text="108 / 102" />
@@ -147,7 +149,7 @@
 
         <View
             android:layout_width="1dp"
-            android:layout_height="22dp"
+            android:layout_height="24dp"
             android:background="@color/divider_color" />
 
         <!-- Fire -->
@@ -164,16 +166,16 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Fire"
-                android:textColor="@color/text_secondary"
+                android:text="@string/dept_fire"
+                android:textColor="@color/v4_text_secondary"
                 android:textSize="11sp" />
 
             <TextView
                 android:id="@+id/tvQuickFire"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="1dp"
-                android:textColor="@color/accent_saffron"
+                android:layout_marginTop="2dp"
+                android:textColor="@color/v4_gold"
                 android:textSize="14sp"
                 android:textStyle="bold"
                 tools:text="101" />
@@ -207,6 +209,7 @@
                 android:layout_width="18dp"
                 android:layout_height="18dp"
                 android:src="@drawable/ic_disaster"
+                app:tint="@color/v4_gold"
                 tools:ignore="ContentDescription" />
 
             <LinearLayout
@@ -220,14 +223,14 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Disaster Control (SEOC)"
-                    android:textColor="@color/text_secondary"
+                    android:textColor="@color/v4_text_secondary"
                     android:textSize="11sp" />
 
                 <TextView
                     android:id="@+id/tvStateDisaster"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:textColor="@color/text_primary"
+                    android:textColor="@color/v4_text_primary"
                     android:textSize="13sp"
                     android:textStyle="bold"
                     tools:text="1070 / 080-22253707" />
@@ -235,13 +238,14 @@
 
             <ImageButton
                 android:id="@+id/btnCallDisaster"
-                android:layout_width="34dp"
-                android:layout_height="34dp"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
                 android:background="@drawable/bg_neu_circle_btn_selector"
                 android:contentDescription="Call SEOC"
-                android:padding="7dp"
+                android:padding="8dp"
                 android:scaleType="fitCenter"
-                android:src="@drawable/ic_phone" />
+                android:src="@drawable/ic_phone"
+                app:tint="@color/v4_gold" />
         </LinearLayout>
 
         <!-- Highway Traffic -->
@@ -256,6 +260,7 @@
                 android:layout_width="18dp"
                 android:layout_height="18dp"
                 android:src="@drawable/ic_traffic"
+                app:tint="@color/v4_gold"
                 tools:ignore="ContentDescription" />
 
             <LinearLayout
@@ -269,14 +274,14 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Highway Traffic &amp; Expressways"
-                    android:textColor="@color/text_secondary"
+                    android:textColor="@color/v4_text_secondary"
                     android:textSize="11sp" />
 
                 <TextView
                     android:id="@+id/tvStateHighway"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:textColor="@color/text_primary"
+                    android:textColor="@color/v4_text_primary"
                     android:textSize="13sp"
                     android:textStyle="bold"
                     tools:text="1033 (NH) / 1073" />
@@ -284,13 +289,14 @@
 
             <ImageButton
                 android:id="@+id/btnCallHighway"
-                android:layout_width="34dp"
-                android:layout_height="34dp"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
                 android:background="@drawable/bg_neu_circle_btn_selector"
                 android:contentDescription="Call Highway"
-                android:padding="7dp"
+                android:padding="8dp"
                 android:scaleType="fitCenter"
-                android:src="@drawable/ic_phone" />
+                android:src="@drawable/ic_phone"
+                app:tint="@color/v4_gold" />
         </LinearLayout>
 
         <!-- Electricity DISCOM -->
@@ -305,6 +311,7 @@
                 android:layout_width="18dp"
                 android:layout_height="18dp"
                 android:src="@drawable/ic_bolt"
+                app:tint="@color/v4_gold"
                 tools:ignore="ContentDescription" />
 
             <LinearLayout
@@ -318,14 +325,14 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Electricity Emergency (DISCOM)"
-                    android:textColor="@color/text_secondary"
+                    android:textColor="@color/v4_text_secondary"
                     android:textSize="11sp" />
 
                 <TextView
                     android:id="@+id/tvStateElectricity"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:textColor="@color/text_primary"
+                    android:textColor="@color/v4_text_primary"
                     android:textSize="13sp"
                     android:textStyle="bold"
                     tools:text="1912 (BESCOM / HESCOM / MESCOM)" />
@@ -333,13 +340,14 @@
 
             <ImageButton
                 android:id="@+id/btnCallElectricity"
-                android:layout_width="34dp"
-                android:layout_height="34dp"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
                 android:background="@drawable/bg_neu_circle_btn_selector"
                 android:contentDescription="Call Electricity"
-                android:padding="7dp"
+                android:padding="8dp"
                 android:scaleType="fitCenter"
-                android:src="@drawable/ic_phone" />
+                android:src="@drawable/ic_phone"
+                app:tint="@color/v4_gold" />
         </LinearLayout>
 
         <!-- Women & Child Helplines -->
@@ -354,6 +362,7 @@
                 android:layout_width="18dp"
                 android:layout_height="18dp"
                 android:src="@drawable/ic_women"
+                app:tint="@color/v4_gold"
                 tools:ignore="ContentDescription" />
 
             <LinearLayout
@@ -367,14 +376,14 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Women &amp; Child Protection"
-                    android:textColor="@color/text_secondary"
+                    android:textColor="@color/v4_text_secondary"
                     android:textSize="11sp" />
 
                 <TextView
                     android:id="@+id/tvStateWomenChild"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:textColor="@color/text_primary"
+                    android:textColor="@color/v4_text_primary"
                     android:textSize="13sp"
                     android:textStyle="bold"
                     tools:text="181 / 1091 / 1098" />
@@ -382,13 +391,14 @@
 
             <ImageButton
                 android:id="@+id/btnCallWomenChild"
-                android:layout_width="34dp"
-                android:layout_height="34dp"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
                 android:background="@drawable/bg_neu_circle_btn_selector"
                 android:contentDescription="Call Women &amp; Child"
-                android:padding="7dp"
+                android:padding="8dp"
                 android:scaleType="fitCenter"
-                android:src="@drawable/ic_phone" />
+                android:src="@drawable/ic_phone"
+                app:tint="@color/v4_gold" />
         </LinearLayout>
 
         <!-- Forest / CM Helpline -->
@@ -403,6 +413,7 @@
                 android:layout_width="18dp"
                 android:layout_height="18dp"
                 android:src="@drawable/ic_shield"
+                app:tint="@color/v4_gold"
                 tools:ignore="ContentDescription" />
 
             <LinearLayout
@@ -416,14 +427,14 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="CM Helpline / Forest / Animal"
-                    android:textColor="@color/text_secondary"
+                    android:textColor="@color/v4_text_secondary"
                     android:textSize="11sp" />
 
                 <TextView
                     android:id="@+id/tvStateForestCm"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:textColor="@color/text_primary"
+                    android:textColor="@color/v4_text_primary"
                     android:textSize="13sp"
                     android:textStyle="bold"
                     tools:text="1902 (Janaspandana) / 1926" />
@@ -431,13 +442,14 @@
 
             <ImageButton
                 android:id="@+id/btnCallForestCm"
-                android:layout_width="34dp"
-                android:layout_height="34dp"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
                 android:background="@drawable/bg_neu_circle_btn_selector"
                 android:contentDescription="Call CM/Forest"
-                android:padding="7dp"
+                android:padding="8dp"
                 android:scaleType="fitCenter"
-                android:src="@drawable/ic_phone" />
+                android:src="@drawable/ic_phone"
+                app:tint="@color/v4_gold" />
         </LinearLayout>
 
         <!-- Official District Portal Link -->
@@ -451,6 +463,7 @@
                 android:layout_width="18dp"
                 android:layout_height="18dp"
                 android:src="@drawable/ic_globe"
+                app:tint="@color/v4_gold"
                 tools:ignore="ContentDescription" />
 
             <LinearLayout
@@ -464,14 +477,14 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Official District Portal Pattern"
-                    android:textColor="@color/text_secondary"
+                    android:textColor="@color/v4_text_secondary"
                     android:textSize="11sp" />
 
                 <TextView
                     android:id="@+id/tvStateDistrictPortal"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:textColor="@color/accent_saffron"
+                    android:textColor="@color/v4_gold"
                     android:textSize="13sp"
                     android:textStyle="bold"
                     tools:text="[district].karnataka.gov.in" />
@@ -481,15 +494,15 @@
                 android:id="@+id/btnOpenPortal"
                 style="@style/Widget.MaterialComponents.Button"
                 android:layout_width="wrap_content"
-                android:layout_height="32dp"
-                android:background="@drawable/bg_neu_btn_saffron"
+                android:layout_height="34dp"
+                android:background="@drawable/bg_v4_call_outline_pill"
                 android:insetTop="0dp"
                 android:insetBottom="0dp"
-                android:paddingStart="10dp"
-                android:paddingEnd="10dp"
-                android:text="Portal"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:text="@string/action_open"
                 android:textAllCaps="false"
-                android:textColor="@color/white"
+                android:textColor="@color/v4_text_primary"
                 android:textSize="11sp"
                 android:textStyle="bold" />
         </LinearLayout>

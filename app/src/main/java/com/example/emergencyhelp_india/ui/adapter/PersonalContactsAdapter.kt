@@ -9,6 +9,7 @@ import com.example.emergencyhelp_india.databinding.ItemPersonalContactBinding
 class PersonalContactsAdapter(
     private var contacts: List<PersonalContact>,
     private val onCallClicked: (PersonalContact) -> Unit,
+    private val onEditClicked: (PersonalContact) -> Unit,
     private val onDeleteClicked: (PersonalContact) -> Unit
 ) : RecyclerView.Adapter<PersonalContactsAdapter.ContactViewHolder>() {
 
@@ -37,6 +38,7 @@ class PersonalContactsAdapter(
             tvRelationBadge.text = contact.relation
 
             btnCallContact.setOnClickListener { onCallClicked(contact) }
+            btnEditContact.setOnClickListener { onEditClicked(contact) }
             btnDeleteContact.setOnClickListener { onDeleteClicked(contact) }
             root.setOnClickListener { onCallClicked(contact) }
         }

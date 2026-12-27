@@ -28,6 +28,17 @@ class PersonalContactsManager(context: Context) {
         return true
     }
 
+    fun updateContact(contact: PersonalContact): Boolean {
+        val list = getContacts()
+        val index = list.indexOfFirst { it.id == contact.id }
+        if (index != -1) {
+            list[index] = contact
+            saveList(list)
+            return true
+        }
+        return false
+    }
+
     fun removeContact(id: String): Boolean {
         val list = getContacts()
         val removed = list.removeAll { it.id == id }

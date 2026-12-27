@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
@@ -7,9 +8,9 @@
     android:elevation="16dp"
     android:orientation="vertical"
     android:paddingStart="24dp"
-    android:paddingTop="20dp"
+    android:paddingTop="18dp"
     android:paddingEnd="24dp"
-    android:paddingBottom="36dp">
+    android:paddingBottom="32dp">
 
     <!-- Handle bar -->
     <View
@@ -26,17 +27,17 @@
         android:orientation="horizontal">
 
         <FrameLayout
-            android:layout_width="44dp"
-            android:layout_height="44dp"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
             android:layout_marginEnd="12dp"
-            android:background="@drawable/bg_v3_circle_red">
+            android:background="@drawable/bg_v4_icon_box_red">
 
             <ImageView
                 android:layout_width="22dp"
                 android:layout_height="22dp"
                 android:layout_gravity="center"
                 android:src="@drawable/ic_first_aid"
-                android:tint="@color/emergency_red"
+                app:tint="@color/v4_red"
                 tools:ignore="ContentDescription" />
         </FrameLayout>
 
@@ -50,7 +51,7 @@
                 android:id="@+id/tvDetailTitle"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:textColor="@color/text_primary"
+                android:textColor="@color/v4_text_primary"
                 android:textSize="18sp"
                 android:textStyle="bold"
                 tools:text="Adult Hands-Only CPR" />
@@ -60,7 +61,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
-                android:textColor="@color/text_secondary"
+                android:textColor="@color/v4_text_secondary"
                 android:textSize="13sp"
                 tools:text="हृदय गति रुकने पर सीपीआर" />
         </LinearLayout>
@@ -70,21 +71,24 @@
             style="@style/Widget.MaterialComponents.Button"
             android:layout_width="wrap_content"
             android:layout_height="40dp"
-            android:background="@drawable/bg_neu_sos_btn"
+            android:background="@drawable/bg_neu_btn_saffron"
             android:drawableStart="@drawable/ic_phone"
-            android:drawableTint="@color/white"
+            android:drawablePadding="5dp"
+            android:drawableTint="@color/v4_bg_primary"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
             android:paddingStart="12dp"
             android:paddingEnd="14dp"
             android:text="Call 108"
             android:textAllCaps="false"
-            android:textColor="@color/white"
+            android:textColor="@color/v4_bg_primary"
             android:textSize="12sp"
             android:textStyle="bold" />
     </LinearLayout>
 
     <androidx.core.widget.NestedScrollView
         android:layout_width="match_parent"
-        android:layout_height="340dp"
+        android:layout_height="360dp"
         android:layout_marginTop="16dp">
 
         <LinearLayout
@@ -92,19 +96,19 @@
             android:layout_height="wrap_content"
             android:orientation="vertical">
 
-            <!-- Summary card (Neumorphic) -->
+            <!-- Summary card -->
             <TextView
                 android:id="@+id/tvDetailSummary"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:background="@drawable/bg_neu_card"
-                android:lineSpacingExtra="3dp"
+                android:lineSpacingExtra="4dp"
                 android:padding="16dp"
-                android:textColor="@color/text_primary"
-                android:textSize="13sp"
+                android:textColor="@color/v4_text_primary"
+                android:textSize="14sp"
                 tools:text="Immediate hands-only chest compressions can double or triple a cardiac arrest victim's chance of survival." />
 
-            <!-- Video Demonstration Card (YouTube Free Link) -->
+            <!-- Video Demonstration Card -->
             <LinearLayout
                 android:id="@+id/cardVideoTutorial"
                 android:layout_width="match_parent"
@@ -115,7 +119,7 @@
                 android:focusable="true"
                 android:gravity="center_vertical"
                 android:orientation="horizontal"
-                android:padding="12dp"
+                android:padding="14dp"
                 android:visibility="gone"
                 tools:visibility="visible">
 
@@ -123,6 +127,7 @@
                     android:layout_width="32dp"
                     android:layout_height="32dp"
                     android:src="@drawable/ic_play_video"
+                    app:tint="@color/v4_red"
                     tools:ignore="ContentDescription" />
 
                 <LinearLayout
@@ -137,7 +142,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Watch CPR Video Demonstration"
-                        android:textColor="@color/text_primary"
+                        android:textColor="@color/v4_text_primary"
                         android:textSize="13sp"
                         android:textStyle="bold" />
 
@@ -146,7 +151,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="2dp"
                         android:text="Free Educational Video on YouTube"
-                        android:textColor="@color/emergency_red"
+                        android:textColor="@color/v4_red"
                         android:textSize="11sp" />
                 </LinearLayout>
 
@@ -154,16 +159,17 @@
                     android:layout_width="18dp"
                     android:layout_height="18dp"
                     android:src="@drawable/ic_chevron_right"
+                    app:tint="@color/v4_text_secondary"
                     tools:ignore="ContentDescription" />
             </LinearLayout>
 
-            <!-- Steps Section (Saffron header from logo) -->
+            <!-- Steps Section -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
+                android:layout_marginTop="18dp"
                 android:text="Step-by-Step Action Plan"
-                android:textColor="@color/accent_saffron"
+                android:textColor="@color/v4_gold"
                 android:textSize="14sp"
                 android:textStyle="bold" />
 
@@ -171,19 +177,19 @@
                 android:id="@+id/tvDetailSteps"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="6dp"
-                android:lineSpacingExtra="4dp"
-                android:textColor="@color/text_primary"
-                android:textSize="13sp"
+                android:layout_marginTop="8dp"
+                android:lineSpacingExtra="5dp"
+                android:textColor="@color/v4_text_primary"
+                android:textSize="14sp"
                 tools:text="1. Check responsiveness\n2. Call 108 immediately..." />
 
-            <!-- DOs (Indian Green from logo) -->
+            <!-- DOs -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
                 android:text="Critical DOs"
-                android:textColor="@color/accent_green"
+                android:textColor="@color/v4_green_medical"
                 android:textSize="14sp"
                 android:textStyle="bold" />
 
@@ -192,18 +198,18 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="6dp"
-                android:lineSpacingExtra="3dp"
-                android:textColor="@color/text_primary"
-                android:textSize="13sp"
+                android:lineSpacingExtra="4dp"
+                android:textColor="@color/v4_text_primary"
+                android:textSize="14sp"
                 tools:text="• Keep arms straight" />
 
-            <!-- DONTs (Emergency Red) -->
+            <!-- DONTs -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
                 android:text="Life-Threatening DON'Ts"
-                android:textColor="@color/emergency_red"
+                android:textColor="@color/v4_red"
                 android:textSize="14sp"
                 android:textStyle="bold" />
 
@@ -212,9 +218,9 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="6dp"
-                android:lineSpacingExtra="3dp"
-                android:textColor="@color/text_primary"
-                android:textSize="13sp"
+                android:lineSpacingExtra="4dp"
+                android:textColor="@color/v4_text_primary"
+                android:textSize="14sp"
                 tools:text="• Do not delay calling emergency services" />
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>
@@ -225,10 +231,12 @@
         android:layout_width="match_parent"
         android:layout_height="48dp"
         android:layout_marginTop="16dp"
-        android:background="@drawable/bg_neu_card_selector"
+        android:background="@drawable/bg_neu_pill"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
         android:text="Close Guide"
         android:textAllCaps="false"
-        android:textColor="@color/text_primary"
+        android:textColor="@color/v4_text_primary"
         android:textSize="14sp"
         android:textStyle="bold" />
 
