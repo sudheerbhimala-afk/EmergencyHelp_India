@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">Emergency Help - India</string>
     <string name="app_tagline">National Lifeline &amp; Personal Safety Network</string>
-    <string name="app_version_label">Version 4.0 (v4)</string>
-    <string name="app_version_name">v4.0</string>
+    <string name="app_version_label">Version 4.1 (v4.1)</string>
+    <string name="app_version_name">v4.1</string>
 
     <!-- Quick SOS -->
     <string name="sos_title">EMERGENCY SOS</string>
@@ -91,11 +91,11 @@
     <!-- About / Settings Screen -->
     <string name="settings_title">App Info &amp; Language</string>
     <string name="about_title">Emergency Help - India</string>
-    <string name="about_version">Version 4.0 (v4)</string>
+    <string name="about_version">Version 4.1 (v4.1)</string>
     <string name="about_desc">A dedicated offline-ready emergency assistance suite tailored for citizens and travelers in India. Engineered with a high-contrast dark interface for clarity and calmness in high-stress situations.\n\nAll critical numbers (112, 100, 101, 108, 1091, 1098, 1930) are pre-loaded and accessible with no internet required.</string>
     <string name="about_highlights_title">Key Highlights (Version 4.0)</string>
     <string name="about_highlights_body">• 47 All-India Helplines across 8 Union Ministries &amp; Categories\n• Complete State &amp; UT Directory: 36 States/UTs across 9 Departments\n• Dynamic STD Codes &amp; District Portals across 780+ Districts\n• 18 Metro Control Rooms &amp; 5 Expressways with 24x7 Patrol\n• High-Contrast Dark UI with Amber-Gold &amp; Crimson Accents\n• ICE Emergency Contacts with Phone Picker &amp; GPS SMS Beacon\n• Offline Siren Generator, SOS Torch Strobe &amp; First Aid Manual</string>
-    <string name="language_label">App Language (Indian Rupee Note Languages)</string>
+    <string name="language_label">App Language</string>
     <string name="language_hint">Select your preferred language and tap Done to apply across the entire app.</string>
     <string name="action_done">Done</string>
 

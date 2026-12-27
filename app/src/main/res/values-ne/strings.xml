@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">आपतकालीन सहायता - भारत</string>
     <string name="app_tagline">राष्ट्रिय हेल्पलाइन र व्यक्तिगत सुरक्षा</string>
-    <string name="app_version_label">संस्करण 4.0 (v4)</string>
-    <string name="app_version_name">v4.0</string>
+    <string name="app_version_label">संस्करण 4.1 (v4.1)</string>
+    <string name="app_version_name">v4.1</string>
 
     <string name="sos_title">आपतकालीन SOS</string>
     <string name="sos_sub">112 कल र GPS सन्देशका लागि तुरुन्त ट्याप गर्नुहोस्</string>
@@ -67,11 +67,11 @@
 
     <string name="settings_title">एप जानकारी र भाषा</string>
     <string name="about_title">आपतकालीन सहायता - भारत</string>
-    <string name="about_version">संस्करण 4.0 (v4)</string>
+    <string name="about_version">संस्करण 4.1 (v4.1)</string>
     <string name="about_desc">भारतका नागरिक र यात्रीहरूका लागि तयार पारिएको अफलाइन आपतकालीन सहायता एप। संकटको बेला स्पष्ट देख्नका लागि डार्क इन्टरफेस।\n\nसबै महत्त्वपूर्ण नम्बरहरू (112, 100, 101, 108, 1091, 1098, 1930) इन्टरनेट बिना नै उपलब्ध छन्।</string>
     <string name="about_highlights_title">मुख्य विशेषताहरू (संस्करण 4.0)</string>
     <string name="about_highlights_body">• 8 केन्द्रीय मन्त्रालयका 47 अखिल भारतीय हेल्पलाइन\n• 36 राज्य र UT का 9 विभागको निर्देशिका\n• 780+ जिल्लाका लागि डाइनामिक STD कोड र जिल्ला पोर्टल\n• 18 मेट्रो र 5 एक्सप्रेसवे नियन्त्रण कक्ष\n• फोन कन्ट्याक्ट पिकर र GPS SMS सहित ICE सम्पर्क\n• अफलाइन साइरन, SOS टर्च र प्राथमिक उपचार गाइड</string>
-    <string name="language_label">एप भाषा (भारतीय रुपैयाँ नोटका भाषाहरू)</string>
+    <string name="language_label">एप भाषा</string>
     <string name="language_hint">आफ्नो रोजाइको भाषा छान्नुहोस् र पूरै एपमा लागू गर्न \'सम्पन्न\' ट्याप गर्नुहोस्।</string>
     <string name="action_done">सम्पन्न</string>
 

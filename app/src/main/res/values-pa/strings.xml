@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">ਐਮਰਜੈਂਸੀ ਮਦਦ - ਭਾਰਤ</string>
     <string name="app_tagline">ਰਾਸ਼ਟਰੀ ਹੈਲਪਲਾਈਨ ਅਤੇ ਨਿੱਜੀ ਸੁਰੱਖਿਆ</string>
-    <string name="app_version_label">ਵਰਜ਼ਨ 4.0 (v4)</string>
-    <string name="app_version_name">v4.0</string>
+    <string name="app_version_label">ਵਰਜ਼ਨ 4.1 (v4.1)</string>
+    <string name="app_version_name">v4.1</string>
 
     <string name="sos_title">ਐਮਰਜੈਂਸੀ SOS</string>
     <string name="sos_sub">112 ਕਾਲ ਅਤੇ GPS ਸੁਨੇਹੇ ਲਈ ਤੁਰੰਤ ਟੈਪ ਕਰੋ</string>
@@ -67,11 +67,11 @@
 
     <string name="settings_title">ਐਪ ਜਾਣਕਾਰੀ ਅਤੇ ਭਾਸ਼ਾ</string>
     <string name="about_title">ਐਮਰਜੈਂਸੀ ਮਦਦ - ਭਾਰਤ</string>
-    <string name="about_version">ਵਰਜ਼ਨ 4.0 (v4)</string>
+    <string name="about_version">ਵਰਜ਼ਨ 4.1 (v4.1)</string>
     <string name="about_desc">ਭਾਰਤ ਦੇ ਨਾਗਰਿਕਾਂ ਅਤੇ ਯਾਤਰੀਆਂ ਲਈ ਤਿਆਰ ਕੀਤੀ ਗਈ ਆਫ਼ਲਾਈਨ ਐਮਰਜੈਂਸੀ ਮਦਦ ਐਪ। ਸੰਕਟ ਵੇਲੇ ਸਾਫ਼ ਦਿਖਣ ਲਈ ਡਾਰਕ ਡਿਜ਼ਾਈਨ।\n\nਸਾਰੇ ਜ਼ਰੂਰੀ ਨੰਬਰ (112, 100, 101, 108, 1091, 1098, 1930) ਇੰਟਰਨੈੱਟ ਤੋਂ ਬਿਨਾਂ ਵੀ ਉਪਲਬਧ ਹਨ।</string>
     <string name="about_highlights_title">ਮੁੱਖ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ (ਵਰਜ਼ਨ 4.0)</string>
     <string name="about_highlights_body">• 8 ਕੇਂਦਰੀ ਮੰਤਰਾਲਿਆਂ ਦੀਆਂ 47 ਆਲ-ਇੰਡੀਆ ਹੈਲਪਲਾਈਨਾਂ\n• 36 ਰਾਜਾਂ ਅਤੇ UT ਦੇ 9 ਵਿਭਾਗਾਂ ਦੀ ਡਾਇਰੈਕਟਰੀ\n• 780+ ਜ਼ਿਲ੍ਹਿਆਂ ਲਈ ਡਾਇਨਾਮਿਕ STD ਕੋਡ ਅਤੇ ਜ਼ਿਲ੍ਹਾ ਪੋਰਟਲ\n• 18 ਮੈਟਰੋ ਅਤੇ 5 ਐਕਸਪ੍ਰੈਸਵੇ ਕੰਟਰੋਲ ਰੂਮ\n• ਫ਼ੋਨ ਕਾਂਟੈਕਟ ਪਿਕਰ ਅਤੇ GPS SMS ਨਾਲ ICE ਸੰਪਰਕ\n• ਆਫ਼ਲਾਈਨ ਸਾਇਰਨ, SOS ਟਾਰਚ ਅਤੇ ਮੁੱਢਲੀ ਸਹਾਇਤਾ ਗਾਈਡ</string>
-    <string name="language_label">ਐਪ ਭਾਸ਼ਾ (ਭਾਰਤੀ ਰੁਪਏ ਦੇ ਨੋਟ ਦੀਆਂ ਭਾਸ਼ਾਵਾਂ)</string>
+    <string name="language_label">ਐਪ ਭਾਸ਼ਾ</string>
     <string name="language_hint">ਆਪਣੀ ਮਨਪਸੰਦ ਭਾਸ਼ਾ ਚੁਣੋ ਅਤੇ ਪੂਰੀ ਐਪ \'ਤੇ ਲਾਗੂ ਕਰਨ ਲਈ \'ਹੋ ਗਿਆ\' ਦਬਾਓ।</string>
     <string name="action_done">ਹੋ ਗਿਆ</string>
 

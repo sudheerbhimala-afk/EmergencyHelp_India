@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">জৰুৰীকালীন সহায় - ভাৰত</string>
     <string name="app_tagline">ৰাষ্ট্ৰীয় হেল্পলাইন আৰু ব্যক্তিগত সুৰক্ষা</string>
-    <string name="app_version_label">সংস্কৰণ 4.0 (v4)</string>
-    <string name="app_version_name">v4.0</string>
+    <string name="app_version_label">সংস্কৰণ 4.1 (v4.1)</string>
+    <string name="app_version_name">v4.1</string>
 
     <string name="sos_title">জৰুৰী SOS</string>
     <string name="sos_sub">112 কল আৰু GPS বাৰ্তা পঠিয়াবলৈ তৎক্ষণাত টেপ কৰক</string>
@@ -67,11 +67,11 @@
 
     <string name="settings_title">এপ তথ্য আৰু ভাষা</string>
     <string name="about_title">জৰুৰীকালীন সহায় - ভাৰত</string>
-    <string name="about_version">সংস্কৰণ 4.0 (v4)</string>
+    <string name="about_version">সংস্কৰণ 4.1 (v4.1)</string>
     <string name="about_desc">ভাৰতৰ নাগৰিক আৰু ভ্ৰমণকাৰীসকলৰ বাবে নিৰ্মিত অফলাইন জৰুৰীকালীন সহায় এপ। সংকটৰ সময়ত স্পষ্ট দেখা পাবলৈ ডাৰ্ক ডিজাইন।\n\nসকলো জৰুৰী নম্বৰ (112, 100, 101, 108, 1091, 1098, 1930) ইণ্টাৰনেট নোহোৱাকৈও উপলব্ধ।</string>
     <string name="about_highlights_title">মুখ্য বৈশিষ্ট্যসমূহ (সংস্কৰণ 4.0)</string>
     <string name="about_highlights_body">• 8টা কেন্দ্ৰীয় মন্ত্ৰালয়ৰ 47টা সৰ্বভাৰতীয় হেল্পলাইন\n• 36খন ৰাজ্য আৰু UTৰ 9টা বিভাগৰ নিৰ্দেশিকা\n• 780+ জিলাৰ বাবে ডাইনেমিক STD ক\'ড আৰু জিলা প\'ৰ্টেল\n• 18টা মেট্ৰো আৰু 5টা এক্সপ্ৰেছৱে নিয়ন্ত্ৰণ কক্ষ\n• ফোন কণ্টেক্ট পিকাৰ আৰু GPS SMS সহ ICE যোগাযোগ\n• অফলাইন চাইৰেন, SOS টৰ্চ আৰু প্ৰাথমিক চিকিৎসা</string>
-    <string name="language_label">এপৰ ভাষা (ভাৰতীয় টকাৰ নোটৰ ভাষাসমূহ)</string>
+    <string name="language_label">এপৰ ভাষা</string>
     <string name="language_hint">আপোনাৰ পছন্দৰ ভাষা বাছনি কৰক আৰু সমগ্ৰ এপত প্ৰয়োগ কৰিবলৈ \'সম্পূৰ্ণ\' টেপ কৰক।</string>
     <string name="action_done">সম্পূৰ্ণ</string>
 

@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">ଜରୁରୀକାଳୀନ ସହାୟତା - ଭାରତ</string>
     <string name="app_tagline">ଜାତୀୟ ହେଲ୍ପଲାଇନ୍ ଏବଂ ବ୍ୟକ୍ତିଗତ ସୁରକ୍ଷା</string>
-    <string name="app_version_label">ସଂସ୍କରଣ 4.0 (v4)</string>
-    <string name="app_version_name">v4.0</string>
+    <string name="app_version_label">ସଂସ୍କରଣ 4.1 (v4.1)</string>
+    <string name="app_version_name">v4.1</string>
 
     <string name="sos_title">ଜରୁରୀ SOS</string>
     <string name="sos_sub">112 କଲ୍ ଏବଂ GPS ସନ୍ଦେଶ ପାଇଁ ତୁରନ୍ତ ଟ୍ୟାପ୍ କରନ୍ତୁ</string>
@@ -67,11 +67,11 @@
 
     <string name="settings_title">ଆପ୍ ସୂଚନା ଏବଂ ଭାଷା</string>
     <string name="about_title">ଜରୁରୀକାଳୀନ ସହାୟତା - ଭାରତ</string>
-    <string name="about_version">ସଂସ୍କରଣ 4.0 (v4)</string>
+    <string name="about_version">ସଂସ୍କରଣ 4.1 (v4.1)</string>
     <string name="about_desc">ଭାରତର ନାଗରିକ ଏବଂ ଯାତ୍ରୀମାନଙ୍କ ପାଇଁ ପ୍ରସ୍ତୁତ ଅଫଲାଇନ୍ ଜରୁରୀ ସହାୟତା ଆପ୍। ସଙ୍କଟ ସମୟରେ ସ୍ପଷ୍ଟ ଦେଖାଯିବା ପାଇଁ ଡାର୍କ ଡିଜାଇନ୍।\n\nସମସ୍ତ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ନମ୍ବର (112, 100, 101, 108, 1091, 1098, 1930) ଇଣ୍ଟରନେଟ୍ ବିନା ମଧ୍ୟ ଉପଲବ୍ଧ।</string>
     <string name="about_highlights_title">ମୁଖ୍ୟ ବୈଶିଷ୍ଟ୍ୟ (ସଂସ୍କରଣ 4.0)</string>
     <string name="about_highlights_body">• 8ଟି କେନ୍ଦ୍ର ମନ୍ତ୍ରଣାଳୟର 47ଟି ସର୍ବଭାରତୀୟ ହେଲ୍ପଲାଇନ୍\n• 36ଟି ରାଜ୍ୟ ଏବଂ UTର 9ଟି ବିଭାଗର ତାଲିକା\n• 780+ ଜିଲ୍ଲା ପାଇଁ ଡାଇନାମିକ୍ STD କୋଡ୍ ଏବଂ ଜିଲ୍ଲା ପୋର୍ଟାଲ୍\n• 18ଟି ମେଟ୍ରୋ ଏବଂ 5ଟି ଏକ୍ସପ୍ରେସୱେ କଣ୍ଟ୍ରୋଲ୍ ରୁମ୍\n• ଫୋନ୍ କଣ୍ଟାକ୍ଟ ପିକର୍ ଏବଂ GPS SMS ସହ ICE ଯୋଗାଯୋଗ\n• ଅଫଲାଇନ୍ ସାଇରନ୍, SOS ଟର୍ଚ୍ଚ ଏବଂ ପ୍ରାଥମିକ ଚିକିତ୍ସା</string>
-    <string name="language_label">ଆପ୍ ଭାଷା (ଭାରତୀୟ ଟଙ୍କା ନୋଟର ଭାଷାସମୂହ)</string>
+    <string name="language_label">ଆପ୍ ଭାଷା</string>
     <string name="language_hint">ଆପଣଙ୍କ ପସନ୍ଦର ଭାଷା ବାଛନ୍ତୁ ଏବଂ ସମଗ୍ର ଆପ୍‌ରେ ଲାଗୁ କରିବାକୁ \'ସମ୍ପୂର୍ଣ୍ଣ\' ଟ୍ୟାପ୍ କରନ୍ତୁ।</string>
     <string name="action_done">ସମ୍ପୂର୍ଣ୍ଣ</string>
 

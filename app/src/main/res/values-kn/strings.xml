@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">ತುರ್ತು ಸಹಾಯ - ಭಾರತ</string>
     <string name="app_tagline">ರಾಷ್ಟ್ರೀಯ ಸಹಾಯವಾಣಿ ಮತ್ತು ವೈಯಕ್ತಿಕ ಸುರಕ್ಷತೆ</string>
-    <string name="app_version_label">ಆವೃತ್ತಿ 4.0 (v4)</string>
-    <string name="app_version_name">v4.0</string>
+    <string name="app_version_label">ಆವೃತ್ತಿ 4.1 (v4.1)</string>
+    <string name="app_version_name">v4.1</string>
 
     <string name="sos_title">ತುರ್ತು SOS</string>
     <string name="sos_sub">112 ಕರೆ ಮತ್ತು GPS ಸಂದೇಶಕ್ಕಾಗಿ ತಕ್ಷಣ ಒತ್ತಿರಿ</string>
@@ -67,11 +67,11 @@
 
     <string name="settings_title">ಆ್ಯಪ್ ಮಾಹಿತಿ ಮತ್ತು ಭಾಷೆ</string>
     <string name="about_title">ತುರ್ತು ಸಹಾಯ - ಭಾರತ</string>
-    <string name="about_version">ಆವೃತ್ತಿ 4.0 (v4)</string>
+    <string name="about_version">ಆವೃತ್ತಿ 4.1 (v4.1)</string>
     <string name="about_desc">ಭಾರತದ ನಾಗರಿಕರು ಮತ್ತು ಪ್ರಯಾಣಿಕರಿಗಾಗಿ ಸಿದ್ಧಪಡಿಸಿದ ಆಫ್‌ಲೈನ್ ತುರ್ತು ಸಹಾಯ ಆ್ಯಪ್. ತುರ್ತು ಸಂದರ್ಭದಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ಕಾಣಲು ಡಾರ್ಕ್ ವಿನ್ಯಾಸ.\n\nಎಲ್ಲಾ ಪ್ರಮುಖ ಸಂಖ್ಯೆಗಳು (112, 100, 101, 108, 1091, 1098, 1930) ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದೆಯೂ ಲಭ್ಯವಿವೆ.</string>
     <string name="about_highlights_title">ಮುಖ್ಯಾಂಶಗಳು (ಆವೃತ್ತಿ 4.0)</string>
     <string name="about_highlights_body">• 8 ಕೇಂದ್ರ ಸಚಿವಾಲಯಗಳ 47 ಅಖಿಲ ಭಾರತ ಸಹಾಯವಾಣಿಗಳು\n• 36 ರಾಜ್ಯಗಳು ಮತ್ತು UTಗಳ 9 ಇಲಾಖೆಗಳ ಮಾಹಿತಿ\n• 780+ ಜಿಲ್ಲೆಗಳಿಗೆ ಡೈನಾಮಿಕ್ STD ಕೋಡ್ ಮತ್ತು ಜಿಲ್ಲಾ ಪೋರ್ಟಲ್\n• 18 ಮೆಟ್ರೋ ಮತ್ತು 5 ಎಕ್ಸ್‌ಪ್ರೆಸ್‌ವೇ 24x7 ನಿಯಂತ್ರಣ ಕೊಠಡಿ\n• ಫೋನ್ ಸಂಪರ್ಕ ಆಯ್ಕೆ ಮತ್ತು GPS SMS ಸಹಿತ ICE ಸಂಪರ್ಕಗಳು\n• ಆಫ್‌ಲೈನ್ ಸೈರನ್, SOS ಟಾರ್ಚ್ ಮತ್ತು ಪ್ರಥಮ ಚಿಕಿತ್ಸೆ</string>
-    <string name="language_label">ಆ್ಯಪ್ ಭಾಷೆ (ಭಾರತೀಯ ನೋಟಿನ ಭಾಷೆಗಳು)</string>
+    <string name="language_label">ಆ್ಯಪ್ ಭಾಷೆ</string>
     <string name="language_hint">ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಮತ್ತು ಆ್ಯಪ್‌ಗೆ ಅನ್ವಯಿಸಲು \'ಮುಗಿದಿದೆ\' ಒತ್ತಿರಿ.</string>
     <string name="action_done">ಮುಗಿದಿದೆ</string>
 

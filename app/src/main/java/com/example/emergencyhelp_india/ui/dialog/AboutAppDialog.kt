@@ -12,6 +12,7 @@ import androidx.fragment.app.DialogFragment
 import com.example.emergencyhelp_india.R
 import com.example.emergencyhelp_india.data.repository.AppStatePreferences
 import com.example.emergencyhelp_india.databinding.DialogAboutBinding
+import com.example.emergencyhelp_india.util.EmergencyActionHelper
 
 class AboutAppDialog : DialogFragment() {
 
@@ -96,6 +97,8 @@ class AboutAppDialog : DialogFragment() {
             }
             dismiss()
         }
+
+        EmergencyActionHelper.makeLinksClickable(binding.tvAboutEmail)
     }
 
     override fun onDestroyView() {

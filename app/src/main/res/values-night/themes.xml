@@ -16,10 +16,10 @@
         <item name="android:windowLightStatusBar">false</item>
         <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
 
-        <!-- System Splash Screen (Unclipped full logo inside safe zone) -->
-        <item name="android:windowSplashScreenBackground" tools:targetApi="s">@color/v4_bg_primary</item>
+        <!-- System Splash Screen (Unclipped full logo inside safe zone, pitch black background) -->
+        <item name="android:windowSplashScreenBackground" tools:targetApi="s">@android:color/black</item>
         <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="s">@drawable/splash_logo_full</item>
-        <item name="android:windowSplashScreenIconBackgroundColor" tools:targetApi="s">@android:color/transparent</item>
+        <item name="android:windowSplashScreenIconBackgroundColor" tools:targetApi="s">@android:color/black</item>
 
         <!-- Material Component Overrides -->
         <item name="colorSurface">@color/v4_surface_charcoal</item>

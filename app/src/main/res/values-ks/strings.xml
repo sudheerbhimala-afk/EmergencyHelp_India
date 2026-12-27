@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">ہنگامی مدد - بھارت</string>
     <string name="app_tagline">قومی ہیلپ لائن تہٕ ذاتی حفاظت</string>
-    <string name="app_version_label">ورژن 4.0 (v4)</string>
-    <string name="app_version_name">v4.0</string>
+    <string name="app_version_label">ورژن 4.1 (v4.1)</string>
+    <string name="app_version_name">v4.1</string>
 
     <string name="sos_title">ہنگامی SOS</string>
     <string name="sos_sub">112 کال تہٕ GPS پیغام باپتھ فوری ٹَیپ کٔریو</string>
@@ -67,11 +67,11 @@
 
     <string name="settings_title">ایپ جانکٲری تہٕ زبان</string>
     <string name="about_title">ہنگامی مدد - بھارت</string>
-    <string name="about_version">ورژن 4.0 (v4)</string>
+    <string name="about_version">ورژن 4.1 (v4.1)</string>
     <string name="about_desc">بھارتکؠن شہرین تہٕ مسافرن باپتھ تیار کٔرمٕژ آف لائن ہنگامی مدد ایپ۔ مشکل وقتس منز صاف دِشنہٕ باپتھ ڈارک انٹرفیس۔\n\nتمام ضروری نمبر (112, 100, 101, 108, 1091, 1098, 1930) انٹرنیٹ بغٲر تہِ دستیاب چھِ۔</string>
     <string name="about_highlights_title">اہم خصوصیات (ورژن 4.0)</string>
     <string name="about_highlights_body">• 8 مرکزی وزارتن ہنز 47 آل انڈیا ہیلپ لائنہٕ\n• 36 ریاستن تہٕ UT ہنز 9 محکمن ہنز ڈائریکٹری\n• 780+ ضلعن باپتھ ڈائنامک STD کوڈ تہٕ ضلعی پورٹل\n• 18 میٹرو تہٕ 5 ایکسپریس وے کنٹرول روم\n• فون کانٹیکٹ پکر تہٕ GPS SMS سٟتؠ ICE رابطہٕ\n• آف لائن سائرن، SOS ٹارچ تہٕ ابتدائی طبی امداد</string>
-    <string name="language_label">ایپ زبان (بھارتی روپیہ نوٹن ہنز زبانہٕ)</string>
+    <string name="language_label">ایپ زبان</string>
     <string name="language_hint">پانن پسندیدہ زبان ژٲریو تہٕ پورٕ ایپ پؠٹھ لاگو کرنہٕ باپتھ \'مکمل\' دباویو۔</string>
     <string name="action_done">مکمل</string>
 

@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">জরুরি সহায়তা - ভারত</string>
     <string name="app_tagline">জাতীয় হেল্পলাইন ও ব্যক্তিগত সুরক্ষা</string>
-    <string name="app_version_label">সংস্করণ 4.0 (v4)</string>
-    <string name="app_version_name">v4.0</string>
+    <string name="app_version_label">সংস্করণ 4.1 (v4.1)</string>
+    <string name="app_version_name">v4.1</string>
 
     <string name="sos_title">জরুরি SOS</string>
     <string name="sos_sub">112 কল ও GPS বার্তা পাঠাতে দ্রুত ট্যাপ করুন</string>
@@ -67,11 +67,11 @@
 
     <string name="settings_title">অ্যাপ তথ্য ও ভাষা</string>
     <string name="about_title">জরুরি সহায়তা - ভারত</string>
-    <string name="about_version">সংস্করণ 4.0 (v4)</string>
+    <string name="about_version">সংস্করণ 4.1 (v4.1)</string>
     <string name="about_desc">ভারতের নাগরিক ও ভ্রমণকারীদের জন্য তৈরি অফলাইন জরুরি সহায়তা অ্যাপ। জরুরি মুহূর্তে স্পষ্ট দেখার জন্য ডার্ক ইন্টারফেস।\n\nসকল গুরুত্বপূর্ণ নম্বর (112, 100, 101, 108, 1091, 1098, 1930) ইন্টারনেট ছাড়াই ব্যবহারযোগ্য।</string>
     <string name="about_highlights_title">মূল বৈশিষ্ট্য (সংস্করণ 4.0)</string>
     <string name="about_highlights_body">• ৮টি কেন্দ্রীয় মন্ত্রকের ৪৭টি সর্বভারতীয় হেল্পলাইন\n• ৩৬টি রাজ্য ও কেন্দ্রশাসিত অঞ্চলের ৯টি দপ্তরের তালিকা\n• ৭৮০+ জেলার জন্য ডায়নামিক STD কোড ও জেলা পোর্টাল\n• ১৮টি মেট্রো ও ৫টি এক্সপ্রেসওয়ে কন্ট্রোল রুম\n• ফোন কন্টাক্ট পিকার ও GPS SMS সহ ICE পরিচিতি\n• অফলাইন সাইরেন, SOS টর্চ ও প্রাথমিক চিকিৎসা গাইড</string>
-    <string name="language_label">অ্যাপের ভাষা (ভারতীয় টাকার নোটের ভাষাসমূহ)</string>
+    <string name="language_label">অ্যাপের ভাষা</string>
     <string name="language_hint">আপনার পছন্দের ভাষা নির্বাচন করুন এবং পুরো অ্যাপে প্রয়োগ করতে \'সম্পন্ন\' ট্যাপ করুন।</string>
     <string name="action_done">সম্পন্ন</string>
 

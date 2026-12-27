@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">आपातकालीन सहायता - भारतम्</string>
     <string name="app_tagline">राष्ट्रिय-सहायवाणी व्यक्तिगत-सुरक्षा च</string>
-    <string name="app_version_label">संस्करणम् 4.0 (v4)</string>
-    <string name="app_version_name">v4.0</string>
+    <string name="app_version_label">संस्करणम् 4.1 (v4.1)</string>
+    <string name="app_version_name">v4.1</string>
 
     <string name="sos_title">आपातकालीन SOS</string>
     <string name="sos_sub">112 आह्वानाय GPS सन्देशाय च स्पृशतु</string>
@@ -67,11 +67,11 @@
 
     <string name="settings_title">अनुप्रयोग-सूचना भाषा च</string>
     <string name="about_title">आपातकालीन सहायता - भारतम्</string>
-    <string name="about_version">संस्करणम् 4.0 (v4)</string>
+    <string name="about_version">संस्करणम् 4.1 (v4.1)</string>
     <string name="about_desc">भारतस्य नागरिकेभ्यः यात्रिभ्यश्च निर्मितः अन्तर्जाल-रहितः आपातकालीन-सहायता-अनुप्रयोगः।\n\nसर्वाः प्रमुख-संख्याः (112, 100, 101, 108, 1091, 1098, 1930) अन्तर्जालं विनापि उपलब्धाः सन्ति।</string>
     <string name="about_highlights_title">प्रमुख-विशेषताः (संस्करणम् 4.0)</string>
     <string name="about_highlights_body">• 8 केन्द्र-मन्त्रालयानां 47 अखिल-भारतीय-सहायवाण्यः\n• 36 राज्यानां 9 विभागानां निर्देशिका\n• 780+ मण्डलेभ्यः STD कूटः मण्डल-जालपुटं च\n• 18 मेट्रो 5 द्रुतमार्ग-नियन्त्रण-कक्षाणि\n• दूरवाणी-सम्पर्क-चयनेन GPS सन्देशेन च ICE सम्पर्काः\n• ध्वनि-सङ्केतः, SOS दीपः प्राथमिकोपचारश्च</string>
-    <string name="language_label">अनुप्रयोग-भाषा (भारतीय-रूप्यक-पत्र-भाषाः)</string>
+    <string name="language_label">अनुप्रयोग-भाषा</string>
     <string name="language_hint">स्वकीयां भाषां चिनोतु, अनुप्रयोगे प्रयोक्तुं \'समाप्तम्\' इति स्पृशतु।</string>
     <string name="action_done">समाप्तम्</string>
 

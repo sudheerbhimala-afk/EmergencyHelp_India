@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">അടിയന്തര സഹായം - ഇന്ത്യ</string>
     <string name="app_tagline">ദേശീയ ഹെൽപ്പ്‌ലൈനും വ്യക്തിഗത സുരക്ഷയും</string>
-    <string name="app_version_label">പതിപ്പ് 4.0 (v4)</string>
-    <string name="app_version_name">v4.0</string>
+    <string name="app_version_label">പതിപ്പ് 4.1 (v4.1)</string>
+    <string name="app_version_name">v4.1</string>
 
     <string name="sos_title">അടിയന്തര SOS</string>
     <string name="sos_sub">112 കോളിനും GPS സന്ദേശത്തിനുമായി ഉടൻ ടാപ്പ് ചെയ്യുക</string>
@@ -67,11 +67,11 @@
 
     <string name="settings_title">ആപ്പ് വിവരങ്ങളും ഭാഷയും</string>
     <string name="about_title">അടിയന്തര സഹായം - ഇന്ത്യ</string>
-    <string name="about_version">പതിപ്പ് 4.0 (v4)</string>
+    <string name="about_version">പതിപ്പ് 4.1 (v4.1)</string>
     <string name="about_desc">ഇന്ത്യയിലെ പൗരന്മാർക്കും യാത്രക്കാർക്കുമായി പ്രത്യേകം തയ്യാറാക്കിയ ഓഫ്‌ലൈൻ അടിയന്തര സഹായ ആപ്പ്. അടിയന്തര ഘട്ടങ്ങളിൽ വ്യക്തമായി കാണുന്നതിനായി ഡാർക്ക് ഡിസൈനിൽ നിർമ്മിച്ചത്.\n\nഎല്ലാ പ്രധാന നമ്പറുകളും (112, 100, 101, 108, 1091, 1098, 1930) ഇന്റർനെറ്റ് ഇല്ലാതെ തന്നെ ലഭ്യമാണ്.</string>
     <string name="about_highlights_title">പ്രധാന സവിശേഷതകൾ (പതിപ്പ് 4.0)</string>
     <string name="about_highlights_body">• 8 കേന്ദ്ര മന്ത്രാലയങ്ങളിലെ 47 അഖിലേന്ത്യ ഹെൽപ്പ്‌ലൈനുകൾ\n• 36 സംസ്ഥാനങ്ങളിലെയും UTകളിലെയും 9 വകുപ്പുകളുടെ ഡയറക്ടറി\n• 780+ ജില്ലകൾക്കായി ഡൈനാമിക് STD കോഡുകളും ജില്ലാ പോർട്ടലും\n• 18 മെട്രോകളും 5 എക്സ്പ്രസ്‌വേ കൺട്രോൾ റൂമുകളും\n• ഫോൺ കോൺടാക്റ്റ് പിക്കറും GPS SMS ഉം ഉള്ള ICE കോൺടാക്റ്റുകൾ\n• ഓഫ്‌ലൈൻ സൈറൺ, SOS ടോർച്ച് &amp; പ്രഥമശുശ്രൂഷ</string>
-    <string name="language_label">ആപ്പ് ഭാഷ (ഇന്ത്യൻ രൂപ നോട്ടിലെ ഭാഷകൾ)</string>
+    <string name="language_label">ആപ്പ് ഭാഷ</string>
     <string name="language_hint">നിങ്ങളുടെ ഭാഷ തിരഞ്ഞെടുത്ത് ആപ്പിൽ മുഴുവൻ മാറ്റാൻ \'പൂർത്തിയായി\' ടാപ്പ് ചെയ്യുക.</string>
     <string name="action_done">പൂർത്തിയായി</string>
 

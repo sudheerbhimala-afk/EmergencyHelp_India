@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">அவசர உதவி - இந்தியா</string>
     <string name="app_tagline">தேசிய உதவி எண் &amp; தனிநபர் பாதுகாப்பு</string>
-    <string name="app_version_label">பதிப்பு 4.0 (v4)</string>
-    <string name="app_version_name">v4.0</string>
+    <string name="app_version_label">பதிப்பு 4.1 (v4.1)</string>
+    <string name="app_version_name">v4.1</string>
 
     <string name="sos_title">அவசர SOS</string>
     <string name="sos_sub">112 அழைப்பு &amp; GPS தகவலுக்கு உடனே தட்டவும்</string>
@@ -67,11 +67,11 @@
 
     <string name="settings_title">செயலி தகவல் &amp; மொழி</string>
     <string name="about_title">அவசர உதவி - இந்தியா</string>
-    <string name="about_version">பதிப்பு 4.0 (v4)</string>
+    <string name="about_version">பதிப்பு 4.1 (v4.1)</string>
     <string name="about_desc">இந்திய குடிமக்கள் மற்றும் பயணிகளுக்காக உருவாக்கப்பட்ட ஆஃப்லைன் அவசர உதவி செயலி. அவசர நேரங்களில் தெளிவாகப் பயன்படுத்த இருண்ட திரை வடிவமைப்பு.\n\nமுக்கிய எண்கள் (112, 100, 101, 108, 1091, 1098, 1930) இணையம் இல்லாமலும் செயல்படும்.</string>
     <string name="about_highlights_title">சிறப்பம்சங்கள் (பதிப்பு 4.0)</string>
     <string name="about_highlights_body">• 8 மத்திய அமைச்சகங்களின் 47 அகில இந்திய எண்கள்\n• 36 மாநிலங்கள் &amp; UT-களின் 9 துறை விவரங்கள்\n• 780+ மாவட்டங்களுக்கான STD குறியீடுகள் &amp; இணையதளங்கள்\n• 18 மெட்ரோ &amp; 5 விரைவுச்சாலை கட்டுப்பாட்டு அறைகள்\n• தொலைபேசி தொடர்புத் தேர்வு &amp; GPS SMS உடன் ICE தொடர்புகள்\n• ஆஃப்லைன் சைரன், SOS டார்ச் &amp; முதலுதவி கையேடு</string>
-    <string name="language_label">செயலி மொழி (இந்திய ரூபாய் நோட்டு மொழிகள்)</string>
+    <string name="language_label">செயலி மொழி</string>
     <string name="language_hint">உங்கள் மொழியைத் தேர்ந்தெடுத்து, முழு செயலியிலும் மாற்ற \'முடிந்தது\' என்பதைத் தட்டவும்.</string>
     <string name="action_done">முடிந்தது</string>
 

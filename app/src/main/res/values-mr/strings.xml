@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">आपत्कालीन मदत - भारत</string>
     <string name="app_tagline">राष्ट्रीय हेल्पलाइन आणि वैयक्तिक सुरक्षा</string>
-    <string name="app_version_label">आवृत्ती 4.0 (v4)</string>
-    <string name="app_version_name">v4.0</string>
+    <string name="app_version_label">आवृत्ती 4.1 (v4.1)</string>
+    <string name="app_version_name">v4.1</string>
 
     <string name="sos_title">आपत्कालीन SOS</string>
     <string name="sos_sub">112 कॉल आणि GPS संदेशासाठी त्वरित टॅप करा</string>
@@ -67,11 +67,11 @@
 
     <string name="settings_title">ॲप माहिती आणि भाषा</string>
     <string name="about_title">आपत्कालीन मदत - भारत</string>
-    <string name="about_version">आवृत्ती 4.0 (v4)</string>
+    <string name="about_version">आवृत्ती 4.1 (v4.1)</string>
     <string name="about_desc">भारतातील नागरिक आणि प्रवाशांसाठी खास तयार केलेले ऑफलाइन आपत्कालीन मदत ॲप. संकटाच्या वेळी स्पष्ट दिसण्यासाठी गडद इंटरफेस.\n\nसर्व महत्त्वाचे क्रमांक (112, 100, 101, 108, 1091, 1098, 1930) इंटरनेटशिवायही उपलब्ध आहेत.</string>
     <string name="about_highlights_title">मुख्य वैशिष्ट्ये (आवृत्ती 4.0)</string>
     <string name="about_highlights_body">• 8 केंद्रीय मंत्रालयांच्या 47 अखिल भारतीय हेल्पलाइन्स\n• 36 राज्ये व UT ची 9 विभागांची निर्देशिका\n• 780+ जिल्ह्यांसाठी डायनॅमिक STD कोड आणि जिल्हा पोर्टल\n• 18 मेट्रो आणि 5 द्रुतगती मार्ग 24x7 नियंत्रण कक्ष\n• फोन कॉन्टॅक्ट पिकर आणि GPS SMS सह ICE संपर्क\n• ऑफलाइन सायरन, SOS टॉर्च आणि प्रथमोपचार मार्गदर्शक</string>
-    <string name="language_label">ॲप भाषा (भारतीय रुपयाच्या नोटेवरील भाषा)</string>
+    <string name="language_label">ॲप भाषा</string>
     <string name="language_hint">तुमची पसंतीची भाषा निवडा आणि संपूर्ण ॲपवर लागू करण्यासाठी \'झाले\' वर टॅप करा.</string>
     <string name="action_done">झाले</string>
 

@@ -1,7 +1,7 @@
 # Privacy Policy for Emergency Help - India
 
 **Effective Date:** October 31, 2026  
-**Last Updated:** October 31, 2026
+**Last Updated:** December 27, 2026
 
 **Emergency Help - India** ("the App", "we", "our", or "us") is dedicated to protecting your privacy. This Privacy Policy explains how our application handles user data, device permissions, and emergency operations.
 
@@ -19,8 +19,12 @@ The App operates on a **privacy-first, offline-first** principle:
 The App requests only necessary permissions strictly required to provide emergency assistance:
 
 - **Location (`ACCESS_FINE_LOCATION`, `ACCESS_COARSE_LOCATION`):**
-  - **Purpose:** To acquire accurate GPS coordinates so you can read your exact location during an emergency and send your coordinates to your trusted family contacts during an SOS beacon.
-  - **Data Handling:** Location data is processed entirely on-device and is **never logged, uploaded, or tracked** on external servers.
+  - **Purpose:** To acquire accurate GPS coordinates so you can read your exact location during an emergency, automatically resolve your local Indian district portal and STD dialing code, and send your coordinates to your trusted family contacts during an SOS beacon.
+  - **Data Handling:** Location data is processed entirely on-device (using Android's Geocoder and our offline India STD directory) and is **never logged, uploaded, or tracked** on external servers.
+
+- **Phone Contacts Picker (No `READ_CONTACTS` Permission Required):**
+  - **Purpose:** When adding an ICE contact, you may optionally tap **Pick from Phone Contacts** to launch Android's system Contacts Picker (`ACTION_PICK`).
+  - **Data Handling:** The App only receives the single contact name and phone number you explicitly select and stores it locally on your device. It never scans or uploads your address book.
 
 - **Phone Calls (`CALL_PHONE`):**
   - **Purpose:** To allow instant 1-tap calling to public emergency lifelines (such as 112, 100, 101, 108, 1091) and your designated ICE contacts directly from the dialer.
@@ -56,4 +60,5 @@ Because personal contacts and location fixes reside solely inside your device's 
 
 ### 6. Contact Us
 If you have any questions or concerns regarding this Privacy Policy, please contact us at:  
-**Email:** support@emergencyhelp-india.app
+**Developer:** CreatorsEngineLabs (Made in Bhimavaram)  
+**Email:** creators.engine@gmail.com

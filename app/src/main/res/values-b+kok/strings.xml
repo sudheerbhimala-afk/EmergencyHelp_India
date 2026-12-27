@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">आपत्कालीन मदत - भारत</string>
     <string name="app_tagline">राष्ट्रीय हेल्पलाइन आनी वैयक्तिक सुरक्षा</string>
-    <string name="app_version_label">आवृत्ती 4.0 (v4)</string>
-    <string name="app_version_name">v4.0</string>
+    <string name="app_version_label">आवृत्ती 4.1 (v4.1)</string>
+    <string name="app_version_name">v4.1</string>
 
     <string name="sos_title">आपत्कालीन SOS</string>
     <string name="sos_sub">112 कॉल आनी GPS संदेशा खातीर रोखडेंच टॅप करात</string>
@@ -67,11 +67,11 @@
 
     <string name="settings_title">ॲप म्हायती आनी भास</string>
     <string name="about_title">आपत्कालीन मदत - भारत</string>
-    <string name="about_version">आवृत्ती 4.0 (v4)</string>
+    <string name="about_version">आवृत्ती 4.1 (v4.1)</string>
     <string name="about_desc">भारतांतल्या नागरिकां आनी प्रवाशां खातीर तयार केल्लें ऑफलाइन आपत्कालीन मदत ॲप. संकश्टा वेळार स्पश्ट दिसपा खातीर गडद इंटरफेस.\n\nसगळे म्हत्वाचे नंबर (112, 100, 101, 108, 1091, 1098, 1930) इंटरनेट नासतना लेगीत उपलब्ध आसात.</string>
     <string name="about_highlights_title">मुखेल वैशिष्ट्यां (आवृत्ती 4.0)</string>
     <string name="about_highlights_body">• 8 केंद्रीय मंत्रालयांच्यो 47 अखिल भारतीय हेल्पलाइन्स\n• 36 राज्यां आनी UT च्या 9 विभागांची वळेरी\n• 780+ जिल्ह्यां खातीर डायनॅमिक STD कोड आनी जिल्लो पोर्टल\n• 18 मेट्रो आनी 5 द्रुतगती मार्ग नियंत्रण कक्ष\n• फोन कॉन्टॅक्ट पिकर आनी GPS SMS सयत ICE संपर्क\n• ऑफलाइन सायरन, SOS टॉर्च आनी प्रथमोपचार मार्गदर्शक</string>
-    <string name="language_label">ॲप भास (भारतीय रुपयाच्या नोटांच्यो भासो)</string>
+    <string name="language_label">ॲप भास</string>
     <string name="language_hint">तुमची आवडटी भास निवडात आनी पुराय ॲपार लागू करपाक \'जालें\' टॅप करात.</string>
     <string name="action_done">जालें</string>
 

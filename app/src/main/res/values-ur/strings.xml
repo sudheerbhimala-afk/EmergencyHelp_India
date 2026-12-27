@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">ہنگامی امداد - بھارت</string>
     <string name="app_tagline">قومی ہیلپ لائن اور ذاتی تحفظ</string>
-    <string name="app_version_label">ورژن 4.0 (v4)</string>
-    <string name="app_version_name">v4.0</string>
+    <string name="app_version_label">ورژن 4.1 (v4.1)</string>
+    <string name="app_version_name">v4.1</string>
 
     <string name="sos_title">ہنگامی SOS</string>
     <string name="sos_sub">112 کال اور GPS پیغام کے لیے فوراً ٹیپ کریں</string>
@@ -67,11 +67,11 @@
 
     <string name="settings_title">ایپ کی معلومات اور زبان</string>
     <string name="about_title">ہنگامی امداد - بھارت</string>
-    <string name="about_version">ورژن 4.0 (v4)</string>
+    <string name="about_version">ورژن 4.1 (v4.1)</string>
     <string name="about_desc">بھارت کے شہریوں اور مسافروں کے لیے تیار کردہ آف لائن ہنگامی امدادی ایپ۔ مشکل حالات میں واضح نظر آنے کے لیے ڈارک انٹرفیس۔\n\nتمام اہم نمبرز (112, 100, 101, 108, 1091, 1098, 1930) انٹرنیٹ کے بغیر بھی دستیاب ہیں۔</string>
     <string name="about_highlights_title">اہم خصوصیات (ورژن 4.0)</string>
     <string name="about_highlights_body">• 8 مرکزی وزارتوں کی 47 کل بھارتی ہیلپ لائنز\n• 36 ریاستوں اور UT کے 9 محکموں کی ڈائریکٹری\n• 780+ اضلاع کے لیے ڈائنامک STD کوڈز اور ضلعی پورٹلز\n• 18 میٹرو اور 5 ایکسپریس وے کنٹرول رومز\n• فون کانٹیکٹ پکر اور GPS SMS کے ساتھ ICE رابطے\n• آف لائن سائرن، SOS ٹارچ اور ابتدائی طبی امداد</string>
-    <string name="language_label">ایپ کی زبان (بھارتی روپے کے نوٹ کی زبانیں)</string>
+    <string name="language_label">ایپ کی زبان</string>
     <string name="language_hint">اپنی پسندیدہ زبان منتخب کریں اور پوری ایپ پر لاگو کرنے کے لیے \'مکمل\' پر ٹیپ کریں۔</string>
     <string name="action_done">مکمل</string>
 

@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">आपातकालीन सहायता - भारत</string>
     <string name="app_tagline">राष्ट्रीय हेल्पलाइन एवं व्यक्तिगत सुरक्षा नेटवर्क</string>
-    <string name="app_version_label">संस्करण 4.0 (v4)</string>
-    <string name="app_version_name">v4.0</string>
+    <string name="app_version_label">संस्करण 4.1 (v4.1)</string>
+    <string name="app_version_name">v4.1</string>
 
     <string name="sos_title">आपातकालीन SOS</string>
     <string name="sos_sub">112 कॉल और GPS संदेश तुरंत भेजने के लिए टैप करें</string>
@@ -67,11 +67,11 @@
 
     <string name="settings_title">ऐप जानकारी एवं भाषा</string>
     <string name="about_title">आपातकालीन सहायता - भारत</string>
-    <string name="about_version">संस्करण 4.0 (v4)</string>
+    <string name="about_version">संस्करण 4.1 (v4.1)</string>
     <string name="about_desc">भारत के नागरिकों और यात्रियों के लिए विशेष रूप से तैयार ऑफ़लाइन-सक्षम आपातकालीन सहायता ऐप। संकट के समय स्पष्ट और शांत उपयोग के लिए उच्च-कंट्रास्ट डार्क डिज़ाइन।\n\nसभी प्रमुख नंबर (112, 100, 101, 108, 1091, 1098, 1930) बिना इंटरनेट के भी उपलब्ध हैं।</string>
     <string name="about_highlights_title">मुख्य विशेषताएं (संस्करण 4.0)</string>
     <string name="about_highlights_body">• 8 केंद्रीय मंत्रालयों और श्रेणियों की 47 अखिल भारतीय हेल्पलाइन\n• 36 राज्यों और केंद्र शासित प्रदेशों की 9 विभागों की निर्देशिका\n• 780+ ज़िलों के लिए डायनामिक STD कोड और ज़िला पोर्टल\n• 18 मेट्रो और 5 एक्सप्रेसवे 24x7 नियंत्रण कक्ष\n• फ़ोन कॉन्टैक्ट पिकर और GPS SMS के साथ ICE संपर्क\n• ऑफ़लाइन सायरन, SOS टॉर्च और प्राथमिक उपचार गाइड</string>
-    <string name="language_label">ऐप की भाषा (भारतीय रुपये के नोट की भाषाएं)</string>
+    <string name="language_label">ऐप की भाषा</string>
     <string name="language_hint">अपनी पसंदीदा भाषा चुनें और पूरे ऐप में लागू करने के लिए \'हो गया\' दबाएं।</string>
     <string name="action_done">हो गया</string>
 

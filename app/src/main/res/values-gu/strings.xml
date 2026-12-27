@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">કટોકટી સહાય - ભારત</string>
     <string name="app_tagline">રાષ્ટ્રીય હેલ્પલાઇન અને વ્યક્તિગત સુરક્ષા</string>
-    <string name="app_version_label">આવૃત્તિ 4.0 (v4)</string>
-    <string name="app_version_name">v4.0</string>
+    <string name="app_version_label">આવૃત્તિ 4.1 (v4.1)</string>
+    <string name="app_version_name">v4.1</string>
 
     <string name="sos_title">કટોકટી SOS</string>
     <string name="sos_sub">112 કૉલ અને GPS સંદેશ માટે તરત ટૅપ કરો</string>
@@ -67,11 +67,11 @@
 
     <string name="settings_title">એપ માહિતી અને ભાષા</string>
     <string name="about_title">કટોકટી સહાય - ભારત</string>
-    <string name="about_version">આવૃત્તિ 4.0 (v4)</string>
+    <string name="about_version">આવૃત્તિ 4.1 (v4.1)</string>
     <string name="about_desc">ભારતના નાગરિકો અને પ્રવાસીઓ માટે ખાસ બનાવેલ ઓફલાઇન કટોકટી સહાય એપ. કટોકટીમાં સ્પષ્ટ દેખાય તે માટે ડાર્ક ડિઝાઇન.\n\nબધા મહત્વના નંબરો (112, 100, 101, 108, 1091, 1098, 1930) ઇન્ટરનેટ વગર પણ ઉપલબ્ધ છે.</string>
     <string name="about_highlights_title">મુખ્ય વિશેષતાઓ (આવૃત્તિ 4.0)</string>
     <string name="about_highlights_body">• 8 કેન્દ્રીય મંત્રાલયોની 47 અખિલ ભારતીય હેલ્પલાઇન\n• 36 રાજ્યો અને UTની 9 વિભાગોની ડિરેક્ટરી\n• 780+ જિલ્લાઓ માટે ડાયનેમિક STD કોડ અને જિલ્લા પોર્ટલ\n• 18 મેટ્રો અને 5 એક્સપ્રેસવે 24x7 કંટ્રોલ રૂમ\n• ફોન કોન્ટેક્ટ પિકર અને GPS SMS સાથે ICE સંપર્કો\n• ઓફલાઇન સાયરન, SOS ટોર્ચ અને પ્રાથમિક સારવાર</string>
-    <string name="language_label">એપ ભાષા (ભારતીય ચલણી નોટની ભાષાઓ)</string>
+    <string name="language_label">એપ ભાષા</string>
     <string name="language_hint">તમારી પસંદગીની ભાષા પસંદ કરો અને સમગ્ર એપમાં લાગુ કરવા \'પૂર્ણ\' દબાવો.</string>
     <string name="action_done">પૂર્ણ</string>
 
